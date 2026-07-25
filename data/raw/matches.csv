@@ -1,0 +1,917 @@
+id,city,date,player_of_match,venue,neutral_venue,team1,team2,toss_winner,toss_decision,winner,result,result_margin,eliminator,method,umpire1,umpire2,season
+335989,Ahmedabad,2008-03-22,Shane Watson,Narendra Modi Stadium,0,Delhi Capitals,Royal Challengers Bangalore,Delhi Capitals,field,Royal Challengers Bangalore,runs,26,N,,Kumar Dharmasena,CB Gaffaney,2008
+336030,Mohali,2008-03-23,Deepak Chahar,Punjab Cricket Association IS Bindra Stadium,0,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,field,Chennai Super Kings,runs,89,N,,Sundaram Ravi,Rod Tucker,2008
+335993,Jaipur,2008-03-24,Rohit Sharma,Sawai Mansingh Stadium,0,Delhi Capitals,Mumbai Indians,Delhi Capitals,bat,Mumbai Indians,wickets,2,N,,Kumar Dharmasena,Nitin Menon,2008
+336009,Mohali,2008-03-25,Rashid Khan,Punjab Cricket Association IS Bindra Stadium,0,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,runs,36,N,,Sundaram Ravi,K Ananthapadmanabhan,2008
+336006,Visakhapatnam,2008-03-26,Rashid Khan,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Punjab Kings,Chennai Super Kings,Chennai Super Kings,bat,Punjab Kings,wickets,1,N,,Paul Reiffel,Sundaram Ravi,2008
+336035,Hyderabad,2008-03-28,Glenn Maxwell,Rajiv Gandhi International Cricket Stadium,0,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,bat,Rajasthan Royals,wickets,7,N,,VK Sharma,Sundaram Ravi,2008
+335999,Chennai,2008-03-29,Lasith Malinga,MA Chidambaram Stadium,0,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,bat,Kolkata Knight Riders,runs,68,N,,S Ravi,K Ananthapadmanabhan,2008
+336002,Mohali,2008-03-31,Hardik Pandya,Punjab Cricket Association IS Bindra Stadium,0,Mumbai Indians,Deccan Chargers,Mumbai Indians,field,Deccan Chargers,runs,48,N,,CB Gaffaney,Rod Tucker,2008
+335991,Sharjah,2008-04-01,Sunil Narine,Sharjah Cricket Stadium,0,Deccan Chargers,Kolkata Knight Riders,Deccan Chargers,bat,Kolkata Knight Riders,runs,22,N,,K Ananthapadmanabhan,VK Sharma,2008
+336031,Lucknow,2008-04-02,Cameron Green,BRSABV Ekana Cricket Stadium,0,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,bat,Kolkata Knight Riders,runs,61,N,,K Ananthapadmanabhan,Kumar Dharmasena,2008
+335997,Chennai,2008-04-03,Devon Conway,MA Chidambaram Stadium,0,Royal Challengers Bangalore,Delhi Capitals,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,runs,28,N,,S Ravi,CB Gaffaney,2008
+335996,Jaipur,2008-04-04,Andre Russell,Sawai Mansingh Stadium,0,Deccan Chargers,Mumbai Indians,Deccan Chargers,field,Deccan Chargers,wickets,8,N,,Nitin Menon,Rod Tucker,2008
+336010,Ahmedabad,2008-04-05,Sanju Samson,Narendra Modi Stadium,0,Deccan Chargers,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Deccan Chargers,wickets,6,N,,VK Sharma,K Ananthapadmanabhan,2008
+336027,Chennai,2008-04-06,Nicholas Pooran,MA Chidambaram Stadium,0,Royal Challengers Bangalore,Punjab Kings,Punjab Kings,field,Royal Challengers Bangalore,runs,2,N,,Rod Tucker,Nitin Menon,2008
+336025,Sharjah,2008-04-07,Glenn Maxwell,Sharjah Cricket Stadium,0,Punjab Kings,Rajasthan Royals,Punjab Kings,field,Rajasthan Royals,runs,22,N,,VK Sharma,Nitin Menon,2008
+336020,Mohali,2008-04-10,Dwayne Bravo,Punjab Cricket Association IS Bindra Stadium,0,Chennai Super Kings,Deccan Chargers,Deccan Chargers,field,Chennai Super Kings,runs,8,N,,Ian Gould,Sundaram Ravi,2008
+335983,Visakhapatnam,2008-04-11,Glenn Maxwell,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,field,Kolkata Knight Riders,runs,10,N,,Sundaram Ravi,CB Gaffaney,2008
+336000,Kolkata,2008-04-14,Jos Buttler,Eden Gardens,0,Deccan Chargers,Delhi Capitals,Deccan Chargers,field,Deccan Chargers,runs,32,N,,VK Sharma,S Ravi,2008
+335995,Bengaluru,2008-04-15,KL Rahul,M. Chinnaswamy Stadium,0,Deccan Chargers,Chennai Super Kings,Chennai Super Kings,field,Deccan Chargers,runs,7,N,,S Ravi,Ian Gould,2008
+336015,Hyderabad,2008-04-16,Trent Boult,Rajiv Gandhi International Cricket Stadium,0,Rajasthan Royals,Royal Challengers Bangalore,Rajasthan Royals,bat,Royal Challengers Bangalore,runs,10,N,,Ian Gould,VK Sharma,2008
+336036,Mohali,2008-04-17,MS Dhoni,Punjab Cricket Association IS Bindra Stadium,0,Deccan Chargers,Rajasthan Royals,Deccan Chargers,bat,Deccan Chargers,runs,21,N,,Ian Gould,Rod Tucker,2008
+335992,Mohali,2008-04-18,Andre Russell,Punjab Cricket Association IS Bindra Stadium,0,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,field,Chennai Super Kings,runs,16,N,,Paul Reiffel,Nitin Menon,2008
+335987,Hyderabad,2008-04-19,Sanju Samson,Rajiv Gandhi International Cricket Stadium,0,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,bat,Chennai Super Kings,wickets,3,N,,VK Sharma,Nitin Menon,2008
+335985,Chennai,2008-04-20,Quinton de Kock,MA Chidambaram Stadium,0,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,field,Delhi Capitals,runs,73,N,,Paul Reiffel,Rod Tucker,2008
+335994,Ahmedabad,2008-04-21,Deepak Chahar,Sardar Patel Stadium,0,Delhi Capitals,Punjab Kings,Delhi Capitals,bat,Punjab Kings,runs,74,N,,Paul Reiffel,Rod Tucker,2008
+335984,Delhi,2008-04-22,Jasprit Bumrah,Feroz Shah Kotla,0,Chennai Super Kings,Delhi Capitals,Delhi Capitals,field,Delhi Capitals,runs,72,N,,Sundaram Ravi,Kumar Dharmasena,2008
+336011,Chennai,2008-04-23,Mitchell Starc,MA Chidambaram Stadium,0,Kolkata Knight Riders,Deccan Chargers,Kolkata Knight Riders,bat,Kolkata Knight Riders,wickets,6,N,,Kumar Dharmasena,Nitin Menon,2008
+336037,Mohali,2008-04-24,David Warner,Punjab Cricket Association IS Bindra Stadium,0,Punjab Kings,Delhi Capitals,Punjab Kings,bat,Delhi Capitals,runs,19,N,,S Ravi,CB Gaffaney,2008
+336008,Delhi,2008-04-25,Rashid Khan,Arun Jaitley Stadium,0,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,bat,Kolkata Knight Riders,wickets,8,N,,AK Chaudhary,Paul Reiffel,2008
+336024,Dubai,2008-04-26,Jasprit Bumrah,Dubai International Cricket Stadium,0,Deccan Chargers,Punjab Kings,Deccan Chargers,field,Deccan Chargers,runs,45,N,,Sundaram Ravi,Nitin Menon,2008
+336034,Sharjah,2008-04-27,Suresh Raina,Sharjah Cricket Stadium,0,Delhi Capitals,Deccan Chargers,Deccan Chargers,field,Delhi Capitals,wickets,8,N,,Nitin Menon,Ian Gould,2008
+336033,Jaipur,2008-04-28,Rohit Sharma,Sawai Mansingh Stadium,0,Punjab Kings,Kolkata Knight Riders,Punjab Kings,field,Punjab Kings,runs,36,N,,S Ravi,K Ananthapadmanabhan,2008
+336003,Mumbai,2008-04-29,Shane Watson,Wankhede Stadium,0,Rajasthan Royals,Delhi Capitals,Rajasthan Royals,bat,Rajasthan Royals,runs,71,N,,AK Chaudhary,Sundaram Ravi,2008
+336026,Bengaluru,2008-04-30,Jos Buttler,M. Chinnaswamy Stadium,0,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Mumbai Indians,runs,10,N,,Sundaram Ravi,Paul Reiffel,2008
+336032,Bengaluru,2008-05-01,Marco Jansen,M. Chinnaswamy Stadium,0,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,bat,Kolkata Knight Riders,wickets,10,N,,VK Sharma,AK Chaudhary,2008
+335990,Sharjah,2008-05-02,Andre Russell,Sharjah Cricket Stadium,0,Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore,field,Mumbai Indians,runs,40,N,,S Ravi,Paul Reiffel,2008
+336005,Hyderabad,2008-05-03,Suresh Raina,Rajiv Gandhi International Cricket Stadium,0,Kolkata Knight Riders,Delhi Capitals,Kolkata Knight Riders,field,Delhi Capitals,wickets,1,N,,Nitin Menon,CB Gaffaney,2008
+336004,Mohali,2008-05-04,Sanju Samson,Punjab Cricket Association IS Bindra Stadium,0,Punjab Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,runs,12,N,,AK Chaudhary,S Ravi,2008
+336007,Dubai,2008-05-06,Virat Kohli,Dubai International Cricket Stadium,0,Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders,bat,Royal Challengers Bangalore,runs,53,N,,CB Gaffaney,Kumar Dharmasena,2008
+335982,Mohali,2008-05-07,KL Rahul,Punjab Cricket Association IS Bindra Stadium,0,Mumbai Indians,Chennai Super Kings,Mumbai Indians,bat,Chennai Super Kings,runs,30,N,,Ian Gould,AK Chaudhary,2008
+335988,Abu Dhabi,2008-05-09,Faf du Plessis,Sheikh Zayed Stadium,0,Delhi Capitals,Chennai Super Kings,Delhi Capitals,bat,Chennai Super Kings,runs,35,N,,Nitin Menon,AK Chaudhary,2008
+335998,Ahmedabad,2008-05-10,Washington Sundar,Sardar Patel Stadium,0,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,runs,72,N,,CB Gaffaney,Paul Reiffel,2008
+336023,Mumbai,2008-05-11,Ruturaj Gaikwad,Wankhede Stadium,0,Punjab Kings,Mumbai Indians,Mumbai Indians,bat,Mumbai Indians,wickets,5,N,,Kumar Dharmasena,Paul Reiffel,2008
+336013,Mumbai,2008-05-12,Quinton de Kock,Wankhede Stadium,0,Punjab Kings,Deccan Chargers,Deccan Chargers,bat,Punjab Kings,runs,84,N,,Rod Tucker,Sundaram Ravi,2008
+336001,Pune,2008-05-14,Trent Boult,Maharashtra Cricket Association Stadium,0,Rajasthan Royals,Punjab Kings,Rajasthan Royals,field,Rajasthan Royals,wickets,5,N,,Kumar Dharmasena,Nitin Menon,2008
+336018,Abu Dhabi,2008-05-15,Marco Jansen,Sheikh Zayed Stadium,0,Royal Challengers Bangalore,Deccan Chargers,Deccan Chargers,field,Royal Challengers Bangalore,wickets,5,N,,Rod Tucker,Paul Reiffel,2008
+336028,Delhi,2008-05-16,Quinton de Kock,Feroz Shah Kotla,0,Rajasthan Royals,Deccan Chargers,Deccan Chargers,field,Rajasthan Royals,runs,35,N,,Paul Reiffel,Nitin Menon,2008
+336019,Kolkata,2008-05-17,Yusuf Pathan,Eden Gardens,0,Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore,field,Royal Challengers Bangalore,runs,11,N,,CB Gaffaney,Paul Reiffel,2008
+336029,Jaipur,2008-05-18,Washington Sundar,Sawai Mansingh Stadium,0,Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Chennai Super Kings,runs,24,N,,Paul Reiffel,Kumar Dharmasena,2008
+335986,Hyderabad,2008-05-19,Sanju Samson,Rajiv Gandhi International Cricket Stadium,0,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,bat,Punjab Kings,runs,75,N,,VK Sharma,Ian Gould,2008
+336017,Chennai,2008-05-20,Cameron Green,MA Chidambaram Stadium,0,Mumbai Indians,Delhi Capitals,Mumbai Indians,field,Mumbai Indians,runs,68,N,,VK Sharma,Kumar Dharmasena,2008
+336021,Mumbai,2008-05-22,Tim David,Wankhede Stadium,0,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,runs,54,N,,K Ananthapadmanabhan,VK Sharma,2008
+336022,Jaipur,2008-05-23,Lasith Malinga,Sawai Mansingh Stadium,0,Rajasthan Royals,Mumbai Indians,Mumbai Indians,field,Rajasthan Royals,wickets,7,N,,Rod Tucker,CB Gaffaney,2008
+336016,Dharamsala,2008-05-24,Sanju Samson,HPCA Stadium,0,Chennai Super Kings,Punjab Kings,Chennai Super Kings,bat,Punjab Kings,runs,14,N,,Paul Reiffel,CB Gaffaney,2008
+336012,Lucknow,2008-05-25,Nicholas Pooran,BRSABV Ekana Cricket Stadium,0,Chennai Super Kings,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,runs,25,N,,Sundaram Ravi,Ian Gould,2008
+336014,Sharjah,2008-05-26,Chris Gayle,Sharjah Cricket Stadium,0,Mumbai Indians,Punjab Kings,Mumbai Indians,field,Mumbai Indians,runs,43,N,,Paul Reiffel,AK Chaudhary,2008
+336091,Kolkata,2009-03-22,Marco Jansen,Eden Gardens,0,Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,runs,78,N,,Ian Gould,Nitin Menon,2009
+336053,Chennai,2009-03-23,Mitchell Starc,MA Chidambaram Stadium,0,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,bat,Delhi Capitals,wickets,4,N,,AK Chaudhary,CB Gaffaney,2009
+336064,Delhi,2009-03-24,Deepak Chahar,Feroz Shah Kotla,0,Delhi Capitals,Chennai Super Kings,Delhi Capitals,bat,Chennai Super Kings,runs,9,N,,Rod Tucker,Kumar Dharmasena,2009
+336090,Dubai,2009-03-25,Jasprit Bumrah,Dubai International Cricket Stadium,0,Punjab Kings,Deccan Chargers,Deccan Chargers,field,Punjab Kings,runs,48,N,,S Ravi,Kumar Dharmasena,2009
+336087,Pune,2009-03-26,Lasith Malinga,Maharashtra Cricket Association Stadium,0,Deccan Chargers,Rajasthan Royals,Rajasthan Royals,bat,Deccan Chargers,runs,80,N,,Rod Tucker,S Ravi,2009
+336045,Pune,2009-03-27,Shane Watson,Maharashtra Cricket Association Stadium,0,Deccan Chargers,Delhi Capitals,Delhi Capitals,field,Delhi Capitals,runs,84,N,,Rod Tucker,S Ravi,2009
+336062,Pune,2009-03-28,Jos Buttler,Maharashtra Cricket Association Stadium,0,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,bat,Rajasthan Royals,runs,27,N,,Paul Reiffel,Sundaram Ravi,2009
+336093,Mumbai,2009-03-30,Virat Kohli,Wankhede Stadium,0,Punjab Kings,Chennai Super Kings,Chennai Super Kings,bat,Chennai Super Kings,runs,33,N,,Kumar Dharmasena,Nitin Menon,2009
+336082,Lucknow,2009-03-31,Chris Gayle,BRSABV Ekana Cricket Stadium,0,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,bat,Royal Challengers Bangalore,runs,10,N,,VK Sharma,Sundaram Ravi,2009
+336069,Kolkata,2009-04-01,Cameron Green,Eden Gardens,0,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,field,Mumbai Indians,runs,76,N,,K Ananthapadmanabhan,Kumar Dharmasena,2009
+336041,Jaipur,2009-04-02,Yuzvendra Chahal,Sawai Mansingh Stadium,0,Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,wickets,5,N,,AK Chaudhary,Ian Gould,2009
+336085,Dharamsala,2009-04-03,Rashid Khan,HPCA Stadium,0,Deccan Chargers,Chennai Super Kings,Chennai Super Kings,bat,Deccan Chargers,runs,19,N,,AK Chaudhary,Ian Gould,2009
+336065,Abu Dhabi,2009-04-04,Deepak Chahar,Sheikh Zayed Stadium,0,Royal Challengers Bangalore,Chennai Super Kings,Royal Challengers Bangalore,field,Chennai Super Kings,runs,8,N,,Ian Gould,Sundaram Ravi,2009
+336071,Ahmedabad,2009-04-05,Rishabh Pant,Narendra Modi Stadium,0,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,bat,Rajasthan Royals,runs,89,N,,S Ravi,CB Gaffaney,2009
+336092,Chennai,2009-04-06,Glenn Maxwell,MA Chidambaram Stadium,0,Delhi Capitals,Deccan Chargers,Deccan Chargers,field,Delhi Capitals,runs,64,N,,K Ananthapadmanabhan,S Ravi,2009
+336040,Lucknow,2009-04-07,Lasith Malinga,BRSABV Ekana Cricket Stadium,0,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Rajasthan Royals,runs,31,N,,AK Chaudhary,K Ananthapadmanabhan,2009
+336059,Dharamsala,2009-04-08,KL Rahul,HPCA Stadium,0,Chennai Super Kings,Deccan Chargers,Deccan Chargers,field,Deccan Chargers,runs,54,N,,Rod Tucker,VK Sharma,2009
+336063,Mumbai,2009-04-09,Virat Kohli,Wankhede Stadium,0,Chennai Super Kings,Punjab Kings,Chennai Super Kings,bat,Chennai Super Kings,runs,15,N,,CB Gaffaney,S Ravi,2009
+336074,Chennai,2009-04-11,Nicholas Pooran,MA Chidambaram Stadium,0,Punjab Kings,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,runs,57,N,,AK Chaudhary,Paul Reiffel,2009
+336050,Kolkata,2009-04-13,Sunil Narine,Eden Gardens,0,Rajasthan Royals,Deccan Chargers,Rajasthan Royals,field,Deccan Chargers,wickets,8,N,,Rod Tucker,AK Chaudhary,2009
+336086,Mohali,2009-04-14,Hardik Pandya,Punjab Cricket Association IS Bindra Stadium,0,Deccan Chargers,Mumbai Indians,Mumbai Indians,bat,Deccan Chargers,wickets,2,N,,Nitin Menon,K Ananthapadmanabhan,2009
+336088,Visakhapatnam,2009-04-15,Lasith Malinga,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Mumbai Indians,Deccan Chargers,Deccan Chargers,field,Deccan Chargers,runs,54,N,,Paul Reiffel,VK Sharma,2009
+336076,Hyderabad,2009-04-18,Harbhajan Singh,Rajiv Gandhi International Cricket Stadium,0,Punjab Kings,Rajasthan Royals,Rajasthan Royals,field,Punjab Kings,runs,56,N,,CB Gaffaney,Ian Gould,2009
+336056,Dharamsala,2009-04-19,Shubman Gill,HPCA Stadium,0,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,field,Mumbai Indians,runs,59,N,,Sundaram Ravi,AK Chaudhary,2009
+336077,Visakhapatnam,2009-04-20,Quinton de Kock,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Chennai Super Kings,Delhi Capitals,Delhi Capitals,bat,Chennai Super Kings,runs,10,N,,VK Sharma,Ian Gould,2009
+336048,Lucknow,2009-04-21,Kagiso Rabada,BRSABV Ekana Cricket Stadium,0,Royal Challengers Bangalore,Deccan Chargers,Royal Challengers Bangalore,field,Deccan Chargers,runs,13,N,,CB Gaffaney,AK Chaudhary,2009
+336079,Dubai,2009-04-22,Faf du Plessis,Dubai International Cricket Stadium,0,Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians,field,Royal Challengers Bangalore,runs,29,N,,CB Gaffaney,Nitin Menon,2009
+336089,Chennai,2009-04-23,Hardik Pandya,MA Chidambaram Stadium,0,Kolkata Knight Riders,Deccan Chargers,Deccan Chargers,bat,Deccan Chargers,runs,16,N,,Nitin Menon,CB Gaffaney,2009
+336060,Chennai,2009-04-26,KL Rahul,MA Chidambaram Stadium,0,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,field,Chennai Super Kings,wickets,6,N,,Sundaram Ravi,Kumar Dharmasena,2009
+336051,Delhi,2009-04-27,Sunil Narine,Arun Jaitley Stadium,0,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,wickets,7,N,,Rod Tucker,AK Chaudhary,2009
+336078,Bengaluru,2009-04-28,Shubman Gill,M. Chinnaswamy Stadium,0,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,field,Chennai Super Kings,runs,59,N,,Nitin Menon,Ian Gould,2009
+336058,Dubai,2009-04-29,Suresh Raina,Dubai International Cricket Stadium,0,Delhi Capitals,Mumbai Indians,Delhi Capitals,bat,Mumbai Indians,wickets,8,N,,Nitin Menon,Paul Reiffel,2009
+336054,Abu Dhabi,2009-04-30,Harbhajan Singh,Sheikh Zayed Stadium,0,Punjab Kings,Delhi Capitals,Delhi Capitals,bat,Punjab Kings,wickets,7,N,,Paul Reiffel,CB Gaffaney,2009
+336049,Chennai,2009-05-02,Jason Roy,MA Chidambaram Stadium,0,Rajasthan Royals,Delhi Capitals,Delhi Capitals,field,Rajasthan Royals,wickets,7,N,,Sundaram Ravi,CB Gaffaney,2009
+336046,Bengaluru,2009-05-03,David Warner,M. Chinnaswamy Stadium,0,Delhi Capitals,Rajasthan Royals,Delhi Capitals,field,Delhi Capitals,wickets,3,N,,Rod Tucker,AK Chaudhary,2009
+336068,Abu Dhabi,2009-05-04,Shubman Gill,Sheikh Zayed Stadium,0,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,bat,Mumbai Indians,wickets,5,N,,CB Gaffaney,Rod Tucker,2009
+336072,Mumbai,2009-05-05,Chris Gayle,Wankhede Stadium,0,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,field,Kolkata Knight Riders,runs,4,N,,K Ananthapadmanabhan,Paul Reiffel,2009
+336061,Chennai,2009-05-06,Chris Gayle,MA Chidambaram Stadium,0,Deccan Chargers,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,runs,59,N,,Sundaram Ravi,Paul Reiffel,2009
+336055,Ahmedabad,2009-05-07,Suresh Raina,Narendra Modi Stadium,0,Delhi Capitals,Punjab Kings,Punjab Kings,field,Punjab Kings,wickets,6,N,,Rod Tucker,Nitin Menon,2009
+336057,Bengaluru,2009-05-08,Mitchell Starc,M. Chinnaswamy Stadium,0,Punjab Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,runs,42,N,,Paul Reiffel,Nitin Menon,2009
+336067,Lucknow,2009-05-09,Dwayne Bravo,BRSABV Ekana Cricket Stadium,0,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,bat,Kolkata Knight Riders,wickets,9,N,,Ian Gould,Rod Tucker,2009
+336052,Sharjah,2009-05-10,Hardik Pandya,Sharjah Cricket Stadium,0,Deccan Chargers,Punjab Kings,Deccan Chargers,field,Punjab Kings,runs,90,N,,S Ravi,Ian Gould,2009
+336047,Kolkata,2009-05-11,Tim David,Eden Gardens,0,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,runs,63,N,,S Ravi,VK Sharma,2009
+336038,Sharjah,2009-05-13,Suresh Raina,Sharjah Cricket Stadium,0,Rajasthan Royals,Punjab Kings,Punjab Kings,bat,Rajasthan Royals,wickets,6,N,,Ian Gould,K Ananthapadmanabhan,2009
+336073,Abu Dhabi,2009-05-14,Glenn Maxwell,Sheikh Zayed Stadium,0,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,field,Kolkata Knight Riders,wickets,10,N,,Nitin Menon,S Ravi,2009
+336070,Chennai,2009-05-15,Deepak Chahar,MA Chidambaram Stadium,0,Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,field,Royal Challengers Bangalore,runs,20,N,,Paul Reiffel,Nitin Menon,2009
+336075,Bengaluru,2009-05-16,AB de Villiers,M. Chinnaswamy Stadium,0,Rajasthan Royals,Mumbai Indians,Mumbai Indians,field,Rajasthan Royals,wickets,10,N,,S Ravi,Paul Reiffel,2009
+336084,Abu Dhabi,2009-05-17,Glenn Maxwell,Sheikh Zayed Stadium,0,Deccan Chargers,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,wickets,6,N,,S Ravi,Kumar Dharmasena,2009
+336083,Mohali,2009-05-18,Chris Gayle,Punjab Cricket Association IS Bindra Stadium,0,Delhi Capitals,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,runs,44,N,,K Ananthapadmanabhan,CB Gaffaney,2009
+336039,Dubai,2009-05-20,AB de Villiers,Dubai International Cricket Stadium,0,Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore,field,Rajasthan Royals,runs,57,N,,Paul Reiffel,AK Chaudhary,2009
+336042,Jaipur,2009-05-21,David Warner,Sawai Mansingh Stadium,0,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,field,Delhi Capitals,runs,18,N,,AK Chaudhary,Ian Gould,2009
+336044,Visakhapatnam,2009-05-22,Andre Russell,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,runs,90,N,,VK Sharma,Ian Gould,2009
+336066,Abu Dhabi,2009-05-23,Mitchell Starc,Sheikh Zayed Stadium,0,Mumbai Indians,Punjab Kings,Mumbai Indians,field,Punjab Kings,wickets,5,N,,Sundaram Ravi,VK Sharma,2009
+336081,Abu Dhabi,2009-05-24,Pat Cummins,Sheikh Zayed Stadium,0,Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,Punjab Kings,wickets,8,N,,AK Chaudhary,VK Sharma,2009
+336043,Ahmedabad,2009-05-25,Washington Sundar,Narendra Modi Stadium,0,Royal Challengers Bangalore,Punjab Kings,Punjab Kings,field,Punjab Kings,runs,85,N,,CB Gaffaney,Rod Tucker,2009
+336080,Mohali,2009-05-26,Harbhajan Singh,Punjab Cricket Association IS Bindra Stadium,0,Mumbai Indians,Delhi Capitals,Delhi Capitals,bat,Mumbai Indians,wickets,4,N,,VK Sharma,CB Gaffaney,2009
+336148,Dubai,2010-03-22,Sanju Samson,Dubai International Cricket Stadium,0,Deccan Chargers,Delhi Capitals,Deccan Chargers,field,Delhi Capitals,wickets,9,N,,CB Gaffaney,Nitin Menon,2010
+336129,Ahmedabad,2010-03-23,Devon Conway,Sardar Patel Stadium,0,Rajasthan Royals,Punjab Kings,Rajasthan Royals,bat,Punjab Kings,runs,21,N,,Sundaram Ravi,K Ananthapadmanabhan,2010
+336111,Kolkata,2010-03-24,Hardik Pandya,Eden Gardens,0,Royal Challengers Bangalore,Punjab Kings,Punjab Kings,bat,Royal Challengers Bangalore,wickets,1,N,,Rod Tucker,VK Sharma,2010
+336097,Hyderabad,2010-03-26,Glenn Maxwell,Rajiv Gandhi International Cricket Stadium,0,Delhi Capitals,Mumbai Indians,Delhi Capitals,field,Delhi Capitals,runs,5,N,,CB Gaffaney,Rod Tucker,2010
+336144,Jaipur,2010-03-27,Hardik Pandya,Sawai Mansingh Stadium,0,Royal Challengers Bangalore,Deccan Chargers,Royal Challengers Bangalore,field,Deccan Chargers,runs,54,N,,CB Gaffaney,Paul Reiffel,2010
+336123,Jaipur,2010-03-28,Yusuf Pathan,Sawai Mansingh Stadium,0,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,runs,13,N,,S Ravi,K Ananthapadmanabhan,2010
+336119,Hyderabad,2010-03-29,Trent Boult,Rajiv Gandhi International Cricket Stadium,0,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,field,Chennai Super Kings,wickets,3,N,,K Ananthapadmanabhan,Kumar Dharmasena,2010
+336147,Hyderabad,2010-03-30,Mitchell Starc,Rajiv Gandhi International Cricket Stadium,0,Punjab Kings,Royal Challengers Bangalore,Punjab Kings,field,Punjab Kings,runs,86,N,,Rod Tucker,Sundaram Ravi,2010
+336100,Abu Dhabi,2010-03-31,Rashid Khan,Sheikh Zayed Stadium,0,Deccan Chargers,Chennai Super Kings,Chennai Super Kings,bat,Chennai Super Kings,runs,41,N,,Nitin Menon,K Ananthapadmanabhan,2010
+336095,Pune,2010-04-01,Rashid Khan,Maharashtra Cricket Association Stadium,0,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,wickets,8,N,,Rod Tucker,S Ravi,2010
+336142,Mohali,2010-04-02,Ravindra Jadeja,Punjab Cricket Association IS Bindra Stadium,0,Delhi Capitals,Deccan Chargers,Deccan Chargers,field,Deccan Chargers,runs,10,N,,VK Sharma,K Ananthapadmanabhan,2010
+336114,Dharamsala,2010-04-03,Devon Conway,HPCA Stadium,0,Punjab Kings,Deccan Chargers,Deccan Chargers,field,Deccan Chargers,wickets,9,N,,K Ananthapadmanabhan,S Ravi,2010
+336109,Pune,2010-04-04,AB de Villiers,Maharashtra Cricket Association Stadium,0,Deccan Chargers,Kolkata Knight Riders,Kolkata Knight Riders,bat,Deccan Chargers,wickets,2,N,,AK Chaudhary,Ian Gould,2010
+336118,Mohali,2010-04-05,Nicholas Pooran,Punjab Cricket Association IS Bindra Stadium,0,Kolkata Knight Riders,Punjab Kings,Punjab Kings,field,Kolkata Knight Riders,wickets,4,N,,K Ananthapadmanabhan,VK Sharma,2010
+336130,Lucknow,2010-04-06,Glenn Maxwell,BRSABV Ekana Cricket Stadium,0,Delhi Capitals,Royal Challengers Bangalore,Delhi Capitals,bat,Royal Challengers Bangalore,runs,59,N,,Kumar Dharmasena,Ian Gould,2010
+336103,Pune,2010-04-07,Jos Buttler,Maharashtra Cricket Association Stadium,0,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,wickets,9,N,,CB Gaffaney,Sundaram Ravi,2010
+336115,Pune,2010-04-08,Mitchell Starc,Maharashtra Cricket Association Stadium,0,Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,bat,Delhi Capitals,runs,42,N,,Kumar Dharmasena,CB Gaffaney,2010
+336137,Ahmedabad,2010-04-10,Andre Russell,Narendra Modi Stadium,0,Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians,bat,Royal Challengers Bangalore,wickets,1,N,,Paul Reiffel,Nitin Menon,2010
+336146,Hyderabad,2010-04-12,AB de Villiers,Rajiv Gandhi International Cricket Stadium,0,Punjab Kings,Delhi Capitals,Punjab Kings,bat,Delhi Capitals,runs,10,N,,S Ravi,Ian Gould,2010
+336125,Dubai,2010-04-13,Rohit Sharma,Dubai International Cricket Stadium,0,Rajasthan Royals,Royal Challengers Bangalore,Rajasthan Royals,field,Royal Challengers Bangalore,wickets,5,N,,S Ravi,AK Chaudhary,2010
+336127,Mumbai,2010-04-14,Sanju Samson,Wankhede Stadium,0,Chennai Super Kings,Deccan Chargers,Deccan Chargers,bat,Chennai Super Kings,runs,52,N,,K Ananthapadmanabhan,Kumar Dharmasena,2010
+336113,Visakhapatnam,2010-04-15,Mitchell Starc,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Punjab Kings,Mumbai Indians,Punjab Kings,field,Mumbai Indians,runs,36,N,,Sundaram Ravi,VK Sharma,2010
+336132,Hyderabad,2010-04-16,Washington Sundar,Rajiv Gandhi International Cricket Stadium,0,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,field,Mumbai Indians,wickets,10,N,,Nitin Menon,K Ananthapadmanabhan,2010
+336108,Pune,2010-04-17,Yusuf Pathan,Maharashtra Cricket Association Stadium,0,Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,runs,52,N,,Kumar Dharmasena,K Ananthapadmanabhan,2010
+336134,Kolkata,2010-04-18,David Warner,Eden Gardens,0,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,runs,8,N,,Rod Tucker,S Ravi,2010
+336145,Dharamsala,2010-04-20,Washington Sundar,HPCA Stadium,0,Rajasthan Royals,Deccan Chargers,Deccan Chargers,field,Rajasthan Royals,runs,83,N,,Rod Tucker,CB Gaffaney,2010
+336141,Jaipur,2010-04-21,Cameron Green,Sawai Mansingh Stadium,0,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,field,Kolkata Knight Riders,runs,54,N,,K Ananthapadmanabhan,CB Gaffaney,2010
+336110,Delhi,2010-04-22,Trent Boult,Feroz Shah Kotla,0,Chennai Super Kings,Delhi Capitals,Delhi Capitals,bat,Delhi Capitals,runs,66,N,,Rod Tucker,AK Chaudhary,2010
+336105,Mohali,2010-04-23,Jos Buttler,Punjab Cricket Association IS Bindra Stadium,0,Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore,field,Mumbai Indians,wickets,3,N,,VK Sharma,CB Gaffaney,2010
+336117,Jaipur,2010-04-24,Shane Watson,Sawai Mansingh Stadium,0,Chennai Super Kings,Mumbai Indians,Mumbai Indians,bat,Mumbai Indians,runs,49,N,,Sundaram Ravi,Paul Reiffel,2010
+336149,Dharamsala,2010-04-25,Pat Cummins,HPCA Stadium,0,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,field,Mumbai Indians,wickets,4,N,,Sundaram Ravi,Nitin Menon,2010
+336112,Mumbai,2010-04-27,Shubman Gill,Wankhede Stadium,0,Mumbai Indians,Deccan Chargers,Deccan Chargers,bat,Deccan Chargers,runs,52,N,,S Ravi,Ian Gould,2010
+336101,Lucknow,2010-04-28,Yusuf Pathan,BRSABV Ekana Cricket Stadium,0,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,field,Chennai Super Kings,wickets,4,N,,Paul Reiffel,Rod Tucker,2010
+336107,Sharjah,2010-04-29,Kagiso Rabada,Sharjah Cricket Stadium,0,Mumbai Indians,Punjab Kings,Punjab Kings,field,Mumbai Indians,runs,21,N,,Ian Gould,Rod Tucker,2010
+336139,Pune,2010-05-01,Pat Cummins,Maharashtra Cricket Association Stadium,0,Rajasthan Royals,Mumbai Indians,Mumbai Indians,bat,Mumbai Indians,runs,53,N,,AK Chaudhary,S Ravi,2010
+336143,Lucknow,2010-05-02,Trent Boult,BRSABV Ekana Cricket Stadium,0,Deccan Chargers,Punjab Kings,Punjab Kings,field,Deccan Chargers,wickets,8,N,,Nitin Menon,Rod Tucker,2010
+336126,Lucknow,2010-05-03,Suresh Raina,BRSABV Ekana Cricket Stadium,0,Kolkata Knight Riders,Deccan Chargers,Deccan Chargers,bat,Deccan Chargers,runs,25,N,,Kumar Dharmasena,CB Gaffaney,2010
+336106,Chennai,2010-05-04,Dwayne Bravo,MA Chidambaram Stadium,0,Punjab Kings,Rajasthan Royals,Punjab Kings,bat,Rajasthan Royals,runs,34,N,,VK Sharma,Ian Gould,2010
+336122,Abu Dhabi,2010-05-05,Rishabh Pant,Sheikh Zayed Stadium,0,Delhi Capitals,Chennai Super Kings,Chennai Super Kings,bat,Delhi Capitals,runs,72,N,,CB Gaffaney,Nitin Menon,2010
+336120,Ahmedabad,2010-05-06,Hardik Pandya,Sardar Patel Stadium,0,Rajasthan Royals,Delhi Capitals,Rajasthan Royals,bat,Rajasthan Royals,wickets,5,N,,Paul Reiffel,Rod Tucker,2010
+336102,Visakhapatnam,2010-05-07,Marco Jansen,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Mumbai Indians,Delhi Capitals,Mumbai Indians,bat,Mumbai Indians,wickets,8,N,,Ian Gould,Sundaram Ravi,2010
+336098,Abu Dhabi,2010-05-08,Suresh Raina,Sheikh Zayed Stadium,0,Deccan Chargers,Rajasthan Royals,Deccan Chargers,field,Deccan Chargers,runs,32,N,,S Ravi,CB Gaffaney,2010
+336099,Bengaluru,2010-05-10,Washington Sundar,M. Chinnaswamy Stadium,0,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,field,Mumbai Indians,runs,89,N,,Paul Reiffel,Nitin Menon,2010
+336136,Hyderabad,2010-05-11,Sanju Samson,Rajiv Gandhi International Cricket Stadium,0,Deccan Chargers,Royal Challengers Bangalore,Deccan Chargers,bat,Royal Challengers Bangalore,runs,70,N,,K Ananthapadmanabhan,Ian Gould,2010
+336128,Bengaluru,2010-05-12,Ruturaj Gaikwad,M. Chinnaswamy Stadium,0,Chennai Super Kings,Punjab Kings,Chennai Super Kings,field,Chennai Super Kings,wickets,5,N,,Paul Reiffel,Rod Tucker,2010
+336124,Sharjah,2010-05-13,Jason Roy,Sharjah Cricket Stadium,0,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,field,Kolkata Knight Riders,runs,12,N,,Paul Reiffel,K Ananthapadmanabhan,2010
+336135,Visakhapatnam,2010-05-14,Tim David,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Delhi Capitals,Punjab Kings,Punjab Kings,field,Delhi Capitals,runs,85,N,,CB Gaffaney,Kumar Dharmasena,2010
+336140,Sharjah,2010-05-15,Nicholas Pooran,Sharjah Cricket Stadium,0,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,wickets,7,N,,CB Gaffaney,AK Chaudhary,2010
+336096,Ahmedabad,2010-05-16,Lasith Malinga,Narendra Modi Stadium,0,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,field,Rajasthan Royals,runs,87,N,,S Ravi,CB Gaffaney,2010
+336138,Chennai,2010-05-18,Yusuf Pathan,MA Chidambaram Stadium,0,Kolkata Knight Riders,Delhi Capitals,Kolkata Knight Riders,field,Kolkata Knight Riders,runs,8,N,,K Ananthapadmanabhan,AK Chaudhary,2010
+336133,Hyderabad,2010-05-19,Virat Kohli,Rajiv Gandhi International Cricket Stadium,0,Deccan Chargers,Mumbai Indians,Mumbai Indians,bat,Mumbai Indians,runs,40,N,,Ian Gould,AK Chaudhary,2010
+336131,Mohali,2010-05-21,Suresh Raina,Punjab Cricket Association IS Bindra Stadium,0,Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings,field,Chennai Super Kings,wickets,10,N,,S Ravi,K Ananthapadmanabhan,2010
+336121,Visakhapatnam,2010-05-22,Rashid Khan,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Punjab Kings,Chennai Super Kings,Chennai Super Kings,bat,Chennai Super Kings,runs,51,N,,CB Gaffaney,AK Chaudhary,2010
+336094,Visakhapatnam,2010-05-24,Tim David,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders,field,Kolkata Knight Riders,runs,24,N,,AK Chaudhary,Kumar Dharmasena,2010
+336104,Chennai,2010-05-25,Rashid Khan,MA Chidambaram Stadium,0,Royal Challengers Bangalore,Chennai Super Kings,Royal Challengers Bangalore,field,Royal Challengers Bangalore,wickets,4,N,,K Ananthapadmanabhan,AK Chaudhary,2010
+336116,Sharjah,2010-05-26,Jos Buttler,Sharjah Cricket Stadium,0,Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders,bat,Punjab Kings,runs,54,N,,AK Chaudhary,S Ravi,2010
+336166,Mohali,2011-03-22,Harbhajan Singh,Punjab Cricket Association IS Bindra Stadium,0,Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,bat,Delhi Capitals,runs,69,N,,Kumar Dharmasena,Sundaram Ravi,2011
+336182,Mumbai,2011-03-23,Ruturaj Gaikwad,Wankhede Stadium,0,Rajasthan Royals,Delhi Capitals,Rajasthan Royals,field,Delhi Capitals,runs,30,N,,Nitin Menon,Sundaram Ravi,2011
+336164,Pune,2011-03-24,Cameron Green,Maharashtra Cricket Association Stadium,0,Punjab Kings,Royal Challengers Bangalore,Punjab Kings,bat,Royal Challengers Bangalore,runs,43,N,,Ian Gould,Rod Tucker,2011
+336208,Visakhapatnam,2011-03-25,Chris Gayle,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,field,Chennai Super Kings,wickets,1,N,,S Ravi,Paul Reiffel,2011
+336205,Jaipur,2011-03-26,Rishabh Pant,Sawai Mansingh Stadium,0,Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,runs,12,N,,Ian Gould,CB Gaffaney,2011
+336193,Mumbai,2011-03-27,Rohit Sharma,Wankhede Stadium,0,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,field,Chennai Super Kings,runs,23,N,,K Ananthapadmanabhan,Ian Gould,2011
+336204,Delhi,2011-03-28,Rashid Khan,Feroz Shah Kotla,0,Kochi Tuskers Kerala,Deccan Chargers,Deccan Chargers,field,Kochi Tuskers Kerala,runs,23,N,,Paul Reiffel,CB Gaffaney,2011
+336192,Sharjah,2011-03-29,Suresh Raina,Sharjah Cricket Stadium,0,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Mumbai Indians,wickets,10,N,,Paul Reiffel,K Ananthapadmanabhan,2011
+336189,Lucknow,2011-03-30,Trent Boult,BRSABV Ekana Cricket Stadium,0,Rajasthan Royals,Punjab Kings,Rajasthan Royals,bat,Rajasthan Royals,runs,15,N,,VK Sharma,Sundaram Ravi,2011
+336154,Visakhapatnam,2011-03-31,Yusuf Pathan,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Deccan Chargers,Kochi Tuskers Kerala,Deccan Chargers,field,Kochi Tuskers Kerala,wickets,2,N,,AK Chaudhary,S Ravi,2011
+336185,Jaipur,2011-04-01,Devon Conway,Sawai Mansingh Stadium,0,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,field,Kolkata Knight Riders,runs,25,N,,AK Chaudhary,S Ravi,2011
+336152,Pune,2011-04-02,Andre Russell,Maharashtra Cricket Association Stadium,0,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,field,Kolkata Knight Riders,runs,72,N,,VK Sharma,K Ananthapadmanabhan,2011
+336180,Abu Dhabi,2011-04-03,Ravindra Jadeja,Sheikh Zayed Stadium,0,Royal Challengers Bangalore,Punjab Kings,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,wickets,7,N,,CB Gaffaney,AK Chaudhary,2011
+336202,Hyderabad,2011-04-04,Ravindra Jadeja,Rajiv Gandhi International Cricket Stadium,0,Punjab Kings,Mumbai Indians,Punjab Kings,bat,Mumbai Indians,runs,17,N,,Ian Gould,Kumar Dharmasena,2011
+336151,Kolkata,2011-04-07,Virat Kohli,Eden Gardens,0,Chennai Super Kings,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,runs,14,N,,Nitin Menon,Kumar Dharmasena,2011
+336175,Mohali,2011-04-08,Quinton de Kock,Punjab Cricket Association IS Bindra Stadium,0,Punjab Kings,Delhi Capitals,Punjab Kings,field,Delhi Capitals,runs,22,N,,AK Chaudhary,Sundaram Ravi,2011
+336201,Kolkata,2011-04-09,Harbhajan Singh,Eden Gardens,0,Punjab Kings,Pune Warriors India,Pune Warriors India,field,Pune Warriors India,runs,34,N,,S Ravi,Ian Gould,2011
+336184,Dubai,2011-04-10,Jos Buttler,Dubai International Cricket Stadium,0,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,bat,Mumbai Indians,wickets,2,N,,Ian Gould,Kumar Dharmasena,2011
+336207,Bengaluru,2011-04-11,Jasprit Bumrah,M. Chinnaswamy Stadium,0,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,field,Mumbai Indians,runs,8,N,,VK Sharma,Ian Gould,2011
+336153,Hyderabad,2011-04-12,Rishabh Pant,Rajiv Gandhi International Cricket Stadium,0,Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,field,Royal Challengers Bangalore,wickets,7,N,,Ian Gould,AK Chaudhary,2011
+336168,Lucknow,2011-04-13,Shubman Gill,BRSABV Ekana Cricket Stadium,0,Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders,field,Kolkata Knight Riders,wickets,3,N,,CB Gaffaney,K Ananthapadmanabhan,2011
+336156,Sharjah,2011-04-16,Jason Roy,Sharjah Cricket Stadium,0,Rajasthan Royals,Royal Challengers Bangalore,Rajasthan Royals,field,Royal Challengers Bangalore,wickets,8,N,,Paul Reiffel,Kumar Dharmasena,2011
+336163,Sharjah,2011-04-17,David Warner,Sharjah Cricket Stadium,0,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,bat,Rajasthan Royals,runs,41,N,,AK Chaudhary,S Ravi,2011
+336179,Sharjah,2011-04-18,Washington Sundar,Sharjah Cricket Stadium,0,Mumbai Indians,Kochi Tuskers Kerala,Kochi Tuskers Kerala,field,Mumbai Indians,runs,73,N,,Kumar Dharmasena,S Ravi,2011
+336161,Jaipur,2011-04-19,Yuzvendra Chahal,Sawai Mansingh Stadium,0,Kochi Tuskers Kerala,Delhi Capitals,Delhi Capitals,field,Kochi Tuskers Kerala,runs,89,N,,CB Gaffaney,Kumar Dharmasena,2011
+336199,Kolkata,2011-04-20,Quinton de Kock,Eden Gardens,0,Kolkata Knight Riders,Pune Warriors India,Kolkata Knight Riders,bat,Kolkata Knight Riders,wickets,8,N,,Ian Gould,Nitin Menon,2011
+336197,Dubai,2011-04-21,Marco Jansen,Dubai International Cricket Stadium,0,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,bat,Mumbai Indians,wickets,4,N,,Ian Gould,Kumar Dharmasena,2011
+336160,Visakhapatnam,2011-04-22,KL Rahul,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Pune Warriors India,Kolkata Knight Riders,Pune Warriors India,field,Kolkata Knight Riders,wickets,7,N,,S Ravi,Nitin Menon,2011
+336203,Kolkata,2011-04-24,Chris Gayle,Eden Gardens,0,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,bat,Kolkata Knight Riders,wickets,3,N,,Kumar Dharmasena,Nitin Menon,2011
+336173,Visakhapatnam,2011-04-25,Pat Cummins,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Pune Warriors India,Delhi Capitals,Delhi Capitals,bat,Delhi Capitals,wickets,4,N,,S Ravi,Rod Tucker,2011
+336157,Dharamsala,2011-04-26,Cameron Green,HPCA Stadium,0,Delhi Capitals,Pune Warriors India,Delhi Capitals,bat,Pune Warriors India,runs,88,N,,S Ravi,Rod Tucker,2011
+336170,Hyderabad,2011-04-27,Washington Sundar,Rajiv Gandhi International Cricket Stadium,0,Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,runs,2,N,,CB Gaffaney,Paul Reiffel,2011
+336172,Chennai,2011-04-28,Cameron Green,MA Chidambaram Stadium,0,Rajasthan Royals,Pune Warriors India,Rajasthan Royals,field,Rajasthan Royals,runs,64,N,,K Ananthapadmanabhan,Nitin Menon,2011
+336190,Delhi,2011-04-30,Marco Jansen,Arun Jaitley Stadium,0,Kolkata Knight Riders,Delhi Capitals,Kolkata Knight Riders,bat,Delhi Capitals,wickets,6,N,,K Ananthapadmanabhan,AK Chaudhary,2011
+336183,Visakhapatnam,2011-05-01,Shane Watson,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Delhi Capitals,Chennai Super Kings,Delhi Capitals,field,Chennai Super Kings,runs,18,N,,Nitin Menon,K Ananthapadmanabhan,2011
+336194,Jaipur,2011-05-02,Yuzvendra Chahal,Sawai Mansingh Stadium,0,Pune Warriors India,Punjab Kings,Punjab Kings,field,Punjab Kings,runs,16,N,,Sundaram Ravi,S Ravi,2011
+336155,Dharamsala,2011-05-03,Glenn Maxwell,HPCA Stadium,0,Deccan Chargers,Kolkata Knight Riders,Kolkata Knight Riders,field,Deccan Chargers,runs,84,N,,CB Gaffaney,AK Chaudhary,2011
+336209,Delhi,2011-05-04,Suresh Raina,Feroz Shah Kotla,0,Deccan Chargers,Royal Challengers Bangalore,Deccan Chargers,bat,Deccan Chargers,runs,19,N,,K Ananthapadmanabhan,Kumar Dharmasena,2011
+336174,Kolkata,2011-05-05,Rashid Khan,Eden Gardens,0,Pune Warriors India,Chennai Super Kings,Pune Warriors India,bat,Pune Warriors India,runs,89,N,,VK Sharma,Ian Gould,2011
+336200,Mohali,2011-05-06,Pat Cummins,Punjab Cricket Association IS Bindra Stadium,0,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,field,Mumbai Indians,wickets,3,N,,VK Sharma,S Ravi,2011
+336181,Ahmedabad,2011-05-07,Jasprit Bumrah,Narendra Modi Stadium,0,Kochi Tuskers Kerala,Punjab Kings,Punjab Kings,bat,Kochi Tuskers Kerala,runs,90,N,,Ian Gould,Nitin Menon,2011
+336191,Hyderabad,2011-05-08,David Warner,Rajiv Gandhi International Cricket Stadium,0,Deccan Chargers,Delhi Capitals,Deccan Chargers,bat,Deccan Chargers,wickets,9,N,,AK Chaudhary,VK Sharma,2011
+336150,Hyderabad,2011-05-09,Kagiso Rabada,Rajiv Gandhi International Cricket Stadium,0,Kochi Tuskers Kerala,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Kochi Tuskers Kerala,wickets,5,N,,Kumar Dharmasena,AK Chaudhary,2011
+336206,Ahmedabad,2011-05-10,AB de Villiers,Narendra Modi Stadium,0,Mumbai Indians,Delhi Capitals,Mumbai Indians,field,Delhi Capitals,wickets,5,N,,Rod Tucker,K Ananthapadmanabhan,2011
+336177,Sharjah,2011-05-11,Devon Conway,Sharjah Cricket Stadium,0,Deccan Chargers,Punjab Kings,Punjab Kings,field,Deccan Chargers,wickets,2,N,,K Ananthapadmanabhan,AK Chaudhary,2011
+336165,Delhi,2011-05-12,Kagiso Rabada,Arun Jaitley Stadium,0,Delhi Capitals,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Delhi Capitals,runs,26,N,,VK Sharma,Ian Gould,2011
+336196,Mumbai,2011-05-13,Pat Cummins,Wankhede Stadium,0,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,bat,Rajasthan Royals,wickets,7,N,,Nitin Menon,Paul Reiffel,2011
+336169,Hyderabad,2011-05-14,Harbhajan Singh,Rajiv Gandhi International Cricket Stadium,0,Delhi Capitals,Kochi Tuskers Kerala,Kochi Tuskers Kerala,bat,Delhi Capitals,runs,83,N,,K Ananthapadmanabhan,CB Gaffaney,2011
+336188,Dharamsala,2011-05-15,Shane Watson,HPCA Stadium,0,Chennai Super Kings,Punjab Kings,Chennai Super Kings,field,Chennai Super Kings,wickets,4,N,,K Ananthapadmanabhan,Kumar Dharmasena,2011
+336198,Hyderabad,2011-05-16,Quinton de Kock,Rajiv Gandhi International Cricket Stadium,0,Chennai Super Kings,Deccan Chargers,Deccan Chargers,field,Deccan Chargers,runs,51,N,,Kumar Dharmasena,Rod Tucker,2011
+336158,Lucknow,2011-05-17,Shane Watson,BRSABV Ekana Cricket Stadium,0,Mumbai Indians,Deccan Chargers,Deccan Chargers,field,Mumbai Indians,wickets,5,N,,Ian Gould,Sundaram Ravi,2011
+336159,Sharjah,2011-05-18,Glenn Maxwell,Sharjah Cricket Stadium,0,Pune Warriors India,Deccan Chargers,Deccan Chargers,bat,Deccan Chargers,wickets,9,N,,Sundaram Ravi,Nitin Menon,2011
+336167,Bengaluru,2011-05-19,Suresh Raina,M. Chinnaswamy Stadium,0,Royal Challengers Bangalore,Deccan Chargers,Deccan Chargers,field,Deccan Chargers,runs,76,N,,Kumar Dharmasena,Sundaram Ravi,2011
+336195,Lucknow,2011-05-20,Hardik Pandya,BRSABV Ekana Cricket Stadium,0,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,bat,Kolkata Knight Riders,wickets,4,N,,VK Sharma,AK Chaudhary,2011
+336187,Kolkata,2011-05-21,Devon Conway,Eden Gardens,0,Pune Warriors India,Royal Challengers Bangalore,Pune Warriors India,bat,Pune Warriors India,wickets,1,N,,K Ananthapadmanabhan,AK Chaudhary,2011
+336162,Bengaluru,2011-05-22,Rashid Khan,M. Chinnaswamy Stadium,0,Mumbai Indians,Pune Warriors India,Pune Warriors India,bat,Mumbai Indians,runs,19,N,,AK Chaudhary,Kumar Dharmasena,2011
+336178,Pune,2011-05-23,Tim David,Maharashtra Cricket Association Stadium,0,Kolkata Knight Riders,Deccan Chargers,Kolkata Knight Riders,field,Deccan Chargers,runs,9,N,,Ian Gould,Paul Reiffel,2011
+336186,Dharamsala,2011-05-24,Shubman Gill,HPCA Stadium,0,Deccan Chargers,Chennai Super Kings,Deccan Chargers,field,Chennai Super Kings,wickets,1,N,,Kumar Dharmasena,CB Gaffaney,2011
+336171,Sharjah,2011-05-25,Chris Gayle,Sharjah Cricket Stadium,0,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,wickets,3,N,,VK Sharma,S Ravi,2011
+336176,Bengaluru,2011-05-26,Yusuf Pathan,M. Chinnaswamy Stadium,0,Royal Challengers Bangalore,Pune Warriors India,Pune Warriors India,bat,Pune Warriors India,runs,17,N,,Paul Reiffel,CB Gaffaney,2011
+336246,Mumbai,2012-03-22,David Warner,Wankhede Stadium,0,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,field,Rajasthan Royals,wickets,9,N,,Nitin Menon,AK Chaudhary,2012
+336230,Jaipur,2012-03-23,Trent Boult,Sawai Mansingh Stadium,0,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,field,Royal Challengers Bangalore,wickets,6,N,,AK Chaudhary,Paul Reiffel,2012
+336240,Mumbai,2012-03-24,Jos Buttler,Wankhede Stadium,0,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,field,Rajasthan Royals,wickets,9,N,,AK Chaudhary,CB Gaffaney,2012
+336268,Visakhapatnam,2012-03-25,Yuzvendra Chahal,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Deccan Chargers,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Deccan Chargers,runs,42,N,,Nitin Menon,Sundaram Ravi,2012
+336211,Lucknow,2012-03-26,Ruturaj Gaikwad,BRSABV Ekana Cricket Stadium,0,Punjab Kings,Pune Warriors India,Pune Warriors India,field,Pune Warriors India,wickets,3,N,,CB Gaffaney,Nitin Menon,2012
+336241,Lucknow,2012-03-27,Faf du Plessis,BRSABV Ekana Cricket Stadium,0,Deccan Chargers,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,runs,18,N,,Rod Tucker,Kumar Dharmasena,2012
+336214,Visakhapatnam,2012-03-28,Deepak Chahar,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,bat,Delhi Capitals,runs,77,N,,Paul Reiffel,Nitin Menon,2012
+336250,Delhi,2012-03-29,Mitchell Starc,Arun Jaitley Stadium,0,Rajasthan Royals,Pune Warriors India,Pune Warriors India,field,Pune Warriors India,runs,24,N,,Ian Gould,Kumar Dharmasena,2012
+336232,Pune,2012-03-30,Pat Cummins,Maharashtra Cricket Association Stadium,0,Kolkata Knight Riders,Deccan Chargers,Deccan Chargers,field,Kolkata Knight Riders,runs,84,N,,Paul Reiffel,CB Gaffaney,2012
+336269,Hyderabad,2012-03-31,Sunil Narine,Rajiv Gandhi International Cricket Stadium,0,Chennai Super Kings,Delhi Capitals,Delhi Capitals,field,Chennai Super Kings,wickets,3,N,,K Ananthapadmanabhan,Nitin Menon,2012
+336254,Abu Dhabi,2012-04-01,Washington Sundar,Sheikh Zayed Stadium,0,Punjab Kings,Chennai Super Kings,Chennai Super Kings,bat,Chennai Super Kings,wickets,2,N,,Sundaram Ravi,S Ravi,2012
+336212,Pune,2012-04-02,Lasith Malinga,Maharashtra Cricket Association Stadium,0,Punjab Kings,Delhi Capitals,Punjab Kings,field,Delhi Capitals,wickets,7,N,,S Ravi,Nitin Menon,2012
+336244,Ahmedabad,2012-04-03,Suresh Raina,Narendra Modi Stadium,0,Punjab Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,runs,37,N,,Nitin Menon,Rod Tucker,2012
+336257,Ahmedabad,2012-04-04,Ravindra Jadeja,Narendra Modi Stadium,0,Delhi Capitals,Punjab Kings,Delhi Capitals,bat,Punjab Kings,wickets,8,N,,Kumar Dharmasena,Nitin Menon,2012
+336248,Bengaluru,2012-04-05,Kagiso Rabada,M. Chinnaswamy Stadium,0,Chennai Super Kings,Pune Warriors India,Chennai Super Kings,bat,Pune Warriors India,wickets,6,N,,VK Sharma,AK Chaudhary,2012
+336219,Abu Dhabi,2012-04-06,Chris Gayle,Sheikh Zayed Stadium,0,Royal Challengers Bangalore,Chennai Super Kings,Royal Challengers Bangalore,bat,Chennai Super Kings,wickets,7,N,,Sundaram Ravi,Ian Gould,2012
+336235,Ahmedabad,2012-04-07,Nicholas Pooran,Narendra Modi Stadium,0,Delhi Capitals,Deccan Chargers,Deccan Chargers,bat,Delhi Capitals,wickets,5,N,,Kumar Dharmasena,Sundaram Ravi,2012
+336258,Sharjah,2012-04-08,Harbhajan Singh,Sharjah Cricket Stadium,0,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,field,Kolkata Knight Riders,runs,66,N,,VK Sharma,CB Gaffaney,2012
+336220,Ahmedabad,2012-04-09,Rishabh Pant,Sardar Patel Stadium,0,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,bat,Kolkata Knight Riders,wickets,6,N,,K Ananthapadmanabhan,Rod Tucker,2012
+336217,Bengaluru,2012-04-10,AB de Villiers,M. Chinnaswamy Stadium,0,Pune Warriors India,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,runs,71,N,,Ian Gould,K Ananthapadmanabhan,2012
+336229,Mohali,2012-04-11,MS Dhoni,Punjab Cricket Association IS Bindra Stadium,0,Mumbai Indians,Chennai Super Kings,Mumbai Indians,bat,Mumbai Indians,wickets,1,N,,Rod Tucker,CB Gaffaney,2012
+336215,Lucknow,2012-04-12,Sunil Narine,BRSABV Ekana Cricket Stadium,0,Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,bat,Royal Challengers Bangalore,wickets,8,N,,Nitin Menon,K Ananthapadmanabhan,2012
+336216,Visakhapatnam,2012-04-14,Sunil Narine,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Chennai Super Kings,wickets,8,N,,Paul Reiffel,AK Chaudhary,2012
+336225,Abu Dhabi,2012-04-15,Yuzvendra Chahal,Sheikh Zayed Stadium,0,Kolkata Knight Riders,Punjab Kings,Punjab Kings,field,Punjab Kings,runs,8,N,,CB Gaffaney,Nitin Menon,2012
+336245,Ahmedabad,2012-04-16,Dwayne Bravo,Narendra Modi Stadium,0,Royal Challengers Bangalore,Punjab Kings,Punjab Kings,field,Royal Challengers Bangalore,wickets,8,N,,Rod Tucker,Kumar Dharmasena,2012
+336213,Mohali,2012-04-17,Jason Roy,Punjab Cricket Association IS Bindra Stadium,0,Deccan Chargers,Rajasthan Royals,Rajasthan Royals,field,Deccan Chargers,wickets,7,N,,K Ananthapadmanabhan,Rod Tucker,2012
+336267,Pune,2012-04-18,Deepak Chahar,Maharashtra Cricket Association Stadium,0,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,field,Chennai Super Kings,runs,68,N,,K Ananthapadmanabhan,S Ravi,2012
+336256,Mumbai,2012-04-19,Rohit Sharma,Wankhede Stadium,0,Pune Warriors India,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,wickets,2,N,,CB Gaffaney,Rod Tucker,2012
+336233,Chennai,2012-04-21,Sunil Narine,MA Chidambaram Stadium,0,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,bat,Rajasthan Royals,runs,38,N,,Ian Gould,Sundaram Ravi,2012
+336252,Sharjah,2012-04-22,AB de Villiers,Sharjah Cricket Stadium,0,Rajasthan Royals,Deccan Chargers,Deccan Chargers,bat,Deccan Chargers,runs,79,N,,S Ravi,CB Gaffaney,2012
+336243,Chennai,2012-04-23,Ruturaj Gaikwad,MA Chidambaram Stadium,0,Punjab Kings,Deccan Chargers,Punjab Kings,bat,Punjab Kings,wickets,8,N,,Nitin Menon,K Ananthapadmanabhan,2012
+336262,Delhi,2012-04-25,Dwayne Bravo,Feroz Shah Kotla,0,Deccan Chargers,Delhi Capitals,Delhi Capitals,bat,Delhi Capitals,runs,38,N,,K Ananthapadmanabhan,S Ravi,2012
+336263,Chennai,2012-04-27,Cameron Green,MA Chidambaram Stadium,0,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,runs,41,N,,S Ravi,Sundaram Ravi,2012
+336236,Abu Dhabi,2012-04-28,David Warner,Sheikh Zayed Stadium,0,Punjab Kings,Rajasthan Royals,Rajasthan Royals,bat,Rajasthan Royals,runs,80,N,,Rod Tucker,Paul Reiffel,2012
+336231,Dharamsala,2012-04-29,Pat Cummins,HPCA Stadium,0,Delhi Capitals,Pune Warriors India,Delhi Capitals,field,Pune Warriors India,runs,37,N,,Sundaram Ravi,Nitin Menon,2012
+336260,Mohali,2012-05-01,Harbhajan Singh,Punjab Cricket Association IS Bindra Stadium,0,Rajasthan Royals,Royal Challengers Bangalore,Rajasthan Royals,field,Royal Challengers Bangalore,runs,17,N,,K Ananthapadmanabhan,Sundaram Ravi,2012
+336266,Chennai,2012-05-02,Jasprit Bumrah,MA Chidambaram Stadium,0,Deccan Chargers,Mumbai Indians,Mumbai Indians,field,Deccan Chargers,runs,68,N,,CB Gaffaney,K Ananthapadmanabhan,2012
+336238,Delhi,2012-05-03,Jason Roy,Feroz Shah Kotla,0,Deccan Chargers,Pune Warriors India,Deccan Chargers,bat,Deccan Chargers,wickets,3,N,,CB Gaffaney,Rod Tucker,2012
+336234,Jaipur,2012-05-04,Harbhajan Singh,Sawai Mansingh Stadium,0,Royal Challengers Bangalore,Pune Warriors India,Pune Warriors India,field,Pune Warriors India,runs,72,N,,AK Chaudhary,Nitin Menon,2012
+336222,Dubai,2012-05-05,Rishabh Pant,Dubai International Cricket Stadium,0,Pune Warriors India,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,runs,23,N,,Ian Gould,CB Gaffaney,2012
+336261,Sharjah,2012-05-06,Ruturaj Gaikwad,Sharjah Cricket Stadium,0,Pune Warriors India,Deccan Chargers,Deccan Chargers,field,Deccan Chargers,runs,4,N,,CB Gaffaney,S Ravi,2012
+336227,Mohali,2012-05-07,Virat Kohli,Punjab Cricket Association IS Bindra Stadium,0,Chennai Super Kings,Deccan Chargers,Deccan Chargers,field,Chennai Super Kings,runs,16,N,,Paul Reiffel,Kumar Dharmasena,2012
+336249,Pune,2012-05-08,Deepak Chahar,Maharashtra Cricket Association Stadium,0,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,field,Kolkata Knight Riders,runs,50,N,,Ian Gould,CB Gaffaney,2012
+336210,Visakhapatnam,2012-05-09,Jasprit Bumrah,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Pune Warriors India,Delhi Capitals,Pune Warriors India,field,Delhi Capitals,runs,88,N,,CB Gaffaney,Rod Tucker,2012
+336259,Pune,2012-05-10,Kagiso Rabada,Maharashtra Cricket Association Stadium,0,Mumbai Indians,Punjab Kings,Punjab Kings,bat,Mumbai Indians,runs,38,N,,CB Gaffaney,Sundaram Ravi,2012
+336223,Pune,2012-05-11,Faf du Plessis,Maharashtra Cricket Association Stadium,0,Delhi Capitals,Chennai Super Kings,Delhi Capitals,field,Chennai Super Kings,runs,3,N,,AK Chaudhary,Sundaram Ravi,2012
+336242,Mumbai,2012-05-12,Lasith Malinga,Wankhede Stadium,0,Rajasthan Royals,Punjab Kings,Rajasthan Royals,bat,Rajasthan Royals,wickets,9,N,,Nitin Menon,Kumar Dharmasena,2012
+336237,Chennai,2012-05-13,Shane Watson,MA Chidambaram Stadium,0,Mumbai Indians,Delhi Capitals,Mumbai Indians,bat,Mumbai Indians,runs,59,N,,Kumar Dharmasena,CB Gaffaney,2012
+336221,Bengaluru,2012-05-14,KL Rahul,M. Chinnaswamy Stadium,0,Pune Warriors India,Royal Challengers Bangalore,Pune Warriors India,bat,Royal Challengers Bangalore,runs,13,N,,VK Sharma,Nitin Menon,2012
+336265,Ahmedabad,2012-05-15,Trent Boult,Sardar Patel Stadium,0,Deccan Chargers,Kolkata Knight Riders,Deccan Chargers,bat,Kolkata Knight Riders,wickets,6,N,,CB Gaffaney,S Ravi,2012
+336239,Dubai,2012-05-16,Shubman Gill,Dubai International Cricket Stadium,0,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,field,Rajasthan Royals,wickets,4,N,,S Ravi,Kumar Dharmasena,2012
+336264,Jaipur,2012-05-17,Harbhajan Singh,Sawai Mansingh Stadium,0,Mumbai Indians,Deccan Chargers,Mumbai Indians,bat,Mumbai Indians,wickets,2,N,,CB Gaffaney,K Ananthapadmanabhan,2012
+336228,Delhi,2012-05-18,Chris Gayle,Feroz Shah Kotla,0,Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,Punjab Kings,runs,89,N,,AK Chaudhary,S Ravi,2012
+336247,Lucknow,2012-05-19,Hardik Pandya,BRSABV Ekana Cricket Stadium,0,Deccan Chargers,Punjab Kings,Punjab Kings,bat,Deccan Chargers,wickets,1,N,,Kumar Dharmasena,Sundaram Ravi,2012
+336218,Jaipur,2012-05-21,Yuzvendra Chahal,Sawai Mansingh Stadium,0,Royal Challengers Bangalore,Deccan Chargers,Deccan Chargers,bat,Royal Challengers Bangalore,runs,5,N,,VK Sharma,K Ananthapadmanabhan,2012
+336251,Sharjah,2012-05-22,MS Dhoni,Sharjah Cricket Stadium,0,Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,field,Royal Challengers Bangalore,wickets,6,N,,Sundaram Ravi,K Ananthapadmanabhan,2012
+336224,Bengaluru,2012-05-23,Rishabh Pant,M. Chinnaswamy Stadium,0,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,field,Rajasthan Royals,wickets,6,N,,Ian Gould,VK Sharma,2012
+336253,Delhi,2012-05-24,Yuzvendra Chahal,Arun Jaitley Stadium,0,Pune Warriors India,Mumbai Indians,Mumbai Indians,field,Pune Warriors India,runs,7,N,,Paul Reiffel,K Ananthapadmanabhan,2012
+336226,Dharamsala,2012-05-25,Andre Russell,HPCA Stadium,0,Delhi Capitals,Mumbai Indians,Delhi Capitals,bat,Delhi Capitals,runs,8,N,,S Ravi,Rod Tucker,2012
+336255,Mohali,2012-05-26,Faf du Plessis,Punjab Cricket Association IS Bindra Stadium,0,Mumbai Indians,Pune Warriors India,Pune Warriors India,field,Pune Warriors India,runs,59,N,,K Ananthapadmanabhan,VK Sharma,2012
+336281,Hyderabad,2013-03-22,Shane Watson,Rajiv Gandhi International Cricket Stadium,0,Rajasthan Royals,Delhi Capitals,Rajasthan Royals,bat,Rajasthan Royals,runs,28,N,,CB Gaffaney,Sundaram Ravi,2013
+336300,Ahmedabad,2013-03-23,David Warner,Narendra Modi Stadium,0,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,bat,Mumbai Indians,runs,44,N,,K Ananthapadmanabhan,CB Gaffaney,2013
+336312,Hyderabad,2013-03-24,David Warner,Rajiv Gandhi International Cricket Stadium,0,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,bat,Kolkata Knight Riders,wickets,2,N,,Rod Tucker,K Ananthapadmanabhan,2013
+336313,Dharamsala,2013-03-25,Pat Cummins,HPCA Stadium,0,Mumbai Indians,Pune Warriors India,Mumbai Indians,field,Pune Warriors India,wickets,7,N,,Paul Reiffel,Sundaram Ravi,2013
+336276,Ahmedabad,2013-03-26,Hardik Pandya,Sardar Patel Stadium,0,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,field,Delhi Capitals,runs,76,N,,CB Gaffaney,Rod Tucker,2013
+336325,Sharjah,2013-03-27,Mitchell Starc,Sharjah Cricket Stadium,0,Rajasthan Royals,Mumbai Indians,Mumbai Indians,bat,Rajasthan Royals,runs,88,N,,Kumar Dharmasena,S Ravi,2013
+336329,Visakhapatnam,2013-03-28,Chris Gayle,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Rajasthan Royals,Pune Warriors India,Rajasthan Royals,bat,Pune Warriors India,wickets,8,N,,Rod Tucker,S Ravi,2013
+336294,Delhi,2013-03-29,Hardik Pandya,Feroz Shah Kotla,0,Delhi Capitals,Punjab Kings,Punjab Kings,bat,Delhi Capitals,runs,67,N,,Paul Reiffel,S Ravi,2013
+336293,Ahmedabad,2013-03-30,Mitchell Starc,Narendra Modi Stadium,0,Pune Warriors India,Delhi Capitals,Delhi Capitals,bat,Delhi Capitals,runs,52,N,,Sundaram Ravi,K Ananthapadmanabhan,2013
+336271,Lucknow,2013-03-31,Rashid Khan,BRSABV Ekana Cricket Stadium,0,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,bat,Delhi Capitals,runs,43,N,,CB Gaffaney,Paul Reiffel,2013
+336302,Sharjah,2013-04-01,Rishabh Pant,Sharjah Cricket Stadium,0,Rajasthan Royals,Punjab Kings,Rajasthan Royals,field,Rajasthan Royals,wickets,10,N,,Rod Tucker,CB Gaffaney,2013
+336287,Sharjah,2013-04-02,Marco Jansen,Sharjah Cricket Stadium,0,Royal Challengers Bangalore,Punjab Kings,Royal Challengers Bangalore,field,Punjab Kings,wickets,1,N,,Ian Gould,Paul Reiffel,2013
+336292,Mohali,2013-04-03,Chris Gayle,Punjab Cricket Association IS Bindra Stadium,0,Chennai Super Kings,Pune Warriors India,Pune Warriors India,bat,Chennai Super Kings,runs,1,N,,CB Gaffaney,Rod Tucker,2013
+336286,Mumbai,2013-04-04,Glenn Maxwell,Wankhede Stadium,0,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,bat,Chennai Super Kings,wickets,10,N,,S Ravi,K Ananthapadmanabhan,2013
+336299,Ahmedabad,2013-04-05,Nicholas Pooran,Narendra Modi Stadium,0,Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders,bat,Kolkata Knight Riders,wickets,6,N,,Kumar Dharmasena,K Ananthapadmanabhan,2013
+336282,Jaipur,2013-04-06,Jos Buttler,Sawai Mansingh Stadium,0,Punjab Kings,Pune Warriors India,Pune Warriors India,bat,Punjab Kings,runs,27,N,,CB Gaffaney,Ian Gould,2013
+336326,Sharjah,2013-04-07,Virat Kohli,Sharjah Cricket Stadium,0,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,wickets,4,N,,Ian Gould,Kumar Dharmasena,2013
+336315,Delhi,2013-04-08,Chris Gayle,Feroz Shah Kotla,0,Pune Warriors India,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,runs,30,N,,Rod Tucker,AK Chaudhary,2013
+336285,Delhi,2013-04-09,Jasprit Bumrah,Feroz Shah Kotla,0,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,field,Rajasthan Royals,runs,9,N,,Ian Gould,Sundaram Ravi,2013
+336290,Dubai,2013-04-10,Devon Conway,Dubai International Cricket Stadium,0,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,runs,88,N,,Paul Reiffel,Ian Gould,2013
+336270,Delhi,2013-04-11,AB de Villiers,Arun Jaitley Stadium,0,Pune Warriors India,Kolkata Knight Riders,Kolkata Knight Riders,bat,Pune Warriors India,runs,73,N,,K Ananthapadmanabhan,Rod Tucker,2013
+336278,Hyderabad,2013-04-13,Sunil Narine,Rajiv Gandhi International Cricket Stadium,0,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Chennai Super Kings,runs,9,N,,Kumar Dharmasena,Paul Reiffel,2013
+336284,Dharamsala,2013-04-14,Deepak Chahar,HPCA Stadium,0,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Mumbai Indians,runs,61,N,,CB Gaffaney,Paul Reiffel,2013
+336320,Pune,2013-04-15,Hardik Pandya,Maharashtra Cricket Association Stadium,0,Mumbai Indians,Punjab Kings,Mumbai Indians,bat,Punjab Kings,wickets,2,N,,AK Chaudhary,CB Gaffaney,2013
+336275,Ahmedabad,2013-04-16,Jos Buttler,Narendra Modi Stadium,0,Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad,bat,Punjab Kings,runs,75,N,,Ian Gould,VK Sharma,2013
+336279,Visakhapatnam,2013-04-17,KL Rahul,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Punjab Kings,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,wickets,6,N,,K Ananthapadmanabhan,AK Chaudhary,2013
+336297,Mohali,2013-04-19,Cameron Green,Punjab Cricket Association IS Bindra Stadium,0,Kolkata Knight Riders,Pune Warriors India,Pune Warriors India,bat,Kolkata Knight Riders,wickets,2,N,,Nitin Menon,K Ananthapadmanabhan,2013
+336295,Delhi,2013-04-20,Rishabh Pant,Arun Jaitley Stadium,0,Pune Warriors India,Chennai Super Kings,Chennai Super Kings,bat,Chennai Super Kings,runs,12,N,,Ian Gould,Kumar Dharmasena,2013
+336328,Pune,2013-04-21,Shane Watson,Maharashtra Cricket Association Stadium,0,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,bat,Kolkata Knight Riders,runs,71,N,,VK Sharma,AK Chaudhary,2013
+336283,Chennai,2013-04-22,Shane Watson,MA Chidambaram Stadium,0,Royal Challengers Bangalore,Delhi Capitals,Royal Challengers Bangalore,bat,Delhi Capitals,wickets,10,N,,S Ravi,CB Gaffaney,2013
+336289,Mohali,2013-04-23,Quinton de Kock,Punjab Cricket Association IS Bindra Stadium,0,Royal Challengers Bangalore,Chennai Super Kings,Royal Challengers Bangalore,bat,Chennai Super Kings,wickets,4,N,,Ian Gould,Kumar Dharmasena,2013
+336305,Jaipur,2013-04-24,Nicholas Pooran,Sawai Mansingh Stadium,0,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,field,Kolkata Knight Riders,runs,27,N,,Kumar Dharmasena,Sundaram Ravi,2013
+336319,Lucknow,2013-04-25,Suresh Raina,BRSABV Ekana Cricket Stadium,0,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,bat,Delhi Capitals,wickets,5,N,,Sundaram Ravi,Rod Tucker,2013
+336303,Dharamsala,2013-04-26,Rohit Sharma,HPCA Stadium,0,Rajasthan Royals,Royal Challengers Bangalore,Rajasthan Royals,bat,Royal Challengers Bangalore,wickets,9,N,,K Ananthapadmanabhan,Kumar Dharmasena,2013
+336272,Kolkata,2013-04-27,Jos Buttler,Eden Gardens,0,Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,field,Royal Challengers Bangalore,runs,40,N,,CB Gaffaney,VK Sharma,2013
+336311,Ahmedabad,2013-04-28,Marco Jansen,Sardar Patel Stadium,0,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,runs,76,N,,Rod Tucker,Ian Gould,2013
+336308,Ahmedabad,2013-04-29,Deepak Chahar,Narendra Modi Stadium,0,Pune Warriors India,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,wickets,5,N,,Sundaram Ravi,Nitin Menon,2013
+336273,Dubai,2013-05-01,Rishabh Pant,Dubai International Cricket Stadium,0,Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings,field,Chennai Super Kings,wickets,7,N,,Kumar Dharmasena,CB Gaffaney,2013
+336310,Sharjah,2013-05-02,Lasith Malinga,Sharjah Cricket Stadium,0,Punjab Kings,Mumbai Indians,Punjab Kings,field,Mumbai Indians,runs,19,N,,Sundaram Ravi,Kumar Dharmasena,2013
+336309,Ahmedabad,2013-05-03,Glenn Maxwell,Sardar Patel Stadium,0,Pune Warriors India,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Pune Warriors India,wickets,6,N,,Paul Reiffel,VK Sharma,2013
+336298,Bengaluru,2013-05-04,Faf du Plessis,M. Chinnaswamy Stadium,0,Delhi Capitals,Pune Warriors India,Pune Warriors India,field,Pune Warriors India,runs,32,N,,Rod Tucker,Sundaram Ravi,2013
+336288,Bengaluru,2013-05-05,Hardik Pandya,M. Chinnaswamy Stadium,0,Chennai Super Kings,Delhi Capitals,Chennai Super Kings,field,Chennai Super Kings,wickets,2,N,,VK Sharma,K Ananthapadmanabhan,2013
+336301,Mohali,2013-05-06,Sunil Narine,Punjab Cricket Association IS Bindra Stadium,0,Delhi Capitals,Royal Challengers Bangalore,Delhi Capitals,bat,Royal Challengers Bangalore,wickets,4,N,,Paul Reiffel,Sundaram Ravi,2013
+336324,Chennai,2013-05-07,Rishabh Pant,MA Chidambaram Stadium,0,Mumbai Indians,Delhi Capitals,Mumbai Indians,bat,Delhi Capitals,wickets,3,N,,VK Sharma,Nitin Menon,2013
+336291,Sharjah,2013-05-08,Suresh Raina,Sharjah Cricket Stadium,0,Royal Challengers Bangalore,Pune Warriors India,Pune Warriors India,field,Pune Warriors India,wickets,3,N,,Paul Reiffel,Rod Tucker,2013
+336280,Dharamsala,2013-05-09,Devon Conway,HPCA Stadium,0,Sunrisers Hyderabad,Royal Challengers Bangalore,Sunrisers Hyderabad,field,Sunrisers Hyderabad,runs,67,N,,Kumar Dharmasena,Sundaram Ravi,2013
+336323,Lucknow,2013-05-10,Sunil Narine,BRSABV Ekana Cricket Stadium,0,Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad,bat,Mumbai Indians,runs,16,N,,Rod Tucker,AK Chaudhary,2013
+336322,Kolkata,2013-05-11,MS Dhoni,Eden Gardens,0,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,bat,Kolkata Knight Riders,wickets,7,N,,Nitin Menon,Paul Reiffel,2013
+336296,Mohali,2013-05-12,Jos Buttler,Punjab Cricket Association IS Bindra Stadium,0,Punjab Kings,Rajasthan Royals,Punjab Kings,bat,Rajasthan Royals,runs,72,N,,Kumar Dharmasena,Sundaram Ravi,2013
+336316,Ahmedabad,2013-05-13,Rashid Khan,Narendra Modi Stadium,0,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,bat,Rajasthan Royals,runs,18,N,,AK Chaudhary,Rod Tucker,2013
+336318,Dharamsala,2013-05-16,Sanju Samson,HPCA Stadium,0,Pune Warriors India,Punjab Kings,Pune Warriors India,field,Punjab Kings,wickets,2,N,,Sundaram Ravi,Paul Reiffel,2013
+336314,Hyderabad,2013-05-17,Deepak Chahar,Rajiv Gandhi International Cricket Stadium,0,Punjab Kings,Delhi Capitals,Punjab Kings,bat,Punjab Kings,wickets,6,N,,Rod Tucker,K Ananthapadmanabhan,2013
+336306,Delhi,2013-05-18,Sanju Samson,Arun Jaitley Stadium,0,Pune Warriors India,Rajasthan Royals,Pune Warriors India,bat,Rajasthan Royals,runs,72,N,,Ian Gould,Paul Reiffel,2013
+336304,Bengaluru,2013-05-19,KL Rahul,M. Chinnaswamy Stadium,0,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Rajasthan Royals,wickets,10,N,,Kumar Dharmasena,Sundaram Ravi,2013
+336327,Ahmedabad,2013-05-20,Shubman Gill,Narendra Modi Stadium,0,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,bat,Mumbai Indians,runs,70,N,,Rod Tucker,S Ravi,2013
+336307,Mumbai,2013-05-21,Marco Jansen,Wankhede Stadium,0,Sunrisers Hyderabad,Pune Warriors India,Pune Warriors India,field,Sunrisers Hyderabad,runs,81,N,,K Ananthapadmanabhan,Kumar Dharmasena,2013
+336274,Abu Dhabi,2013-05-22,Chris Gayle,Sheikh Zayed Stadium,0,Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,wickets,10,N,,AK Chaudhary,CB Gaffaney,2013
+336317,Sharjah,2013-05-23,Cameron Green,Sharjah Cricket Stadium,0,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,field,Chennai Super Kings,runs,1,N,,Kumar Dharmasena,Paul Reiffel,2013
+336321,Mohali,2013-05-24,Trent Boult,Punjab Cricket Association IS Bindra Stadium,0,Punjab Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,runs,48,N,,S Ravi,Kumar Dharmasena,2013
+336277,Kolkata,2013-05-26,Lasith Malinga,Eden Gardens,0,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,runs,79,N,,K Ananthapadmanabhan,CB Gaffaney,2013
+336331,Chennai,2014-03-22,Jasprit Bumrah,MA Chidambaram Stadium,0,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,bat,Chennai Super Kings,wickets,5,N,,Paul Reiffel,Kumar Dharmasena,2014
+336383,Dharamsala,2014-03-23,MS Dhoni,HPCA Stadium,0,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,bat,Mumbai Indians,runs,7,N,,K Ananthapadmanabhan,Kumar Dharmasena,2014
+336345,Chennai,2014-03-24,Rashid Khan,MA Chidambaram Stadium,0,Mumbai Indians,Punjab Kings,Punjab Kings,field,Mumbai Indians,runs,3,N,,Sundaram Ravi,Kumar Dharmasena,2014
+336384,Jaipur,2014-03-25,Tim David,Sawai Mansingh Stadium,0,Delhi Capitals,Punjab Kings,Punjab Kings,field,Punjab Kings,wickets,7,N,,Paul Reiffel,CB Gaffaney,2014
+336334,Dharamsala,2014-03-26,Suresh Raina,HPCA Stadium,0,Delhi Capitals,Chennai Super Kings,Delhi Capitals,field,Delhi Capitals,runs,54,N,,Paul Reiffel,VK Sharma,2014
+336360,Delhi,2014-03-27,Nicholas Pooran,Feroz Shah Kotla,0,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,bat,Punjab Kings,wickets,1,N,,AK Chaudhary,Sundaram Ravi,2014
+336377,Hyderabad,2014-03-28,Devon Conway,Rajiv Gandhi International Cricket Stadium,0,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,bat,Sunrisers Hyderabad,wickets,7,N,,CB Gaffaney,VK Sharma,2014
+336366,Bengaluru,2014-03-29,Marco Jansen,M. Chinnaswamy Stadium,0,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,field,Kolkata Knight Riders,runs,34,N,,VK Sharma,Sundaram Ravi,2014
+336381,Pune,2014-03-30,Harbhajan Singh,Maharashtra Cricket Association Stadium,0,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,wickets,4,N,,Sundaram Ravi,Nitin Menon,2014
+336378,Abu Dhabi,2014-04-01,Deepak Chahar,Sheikh Zayed Stadium,0,Mumbai Indians,Rajasthan Royals,Mumbai Indians,field,Mumbai Indians,wickets,8,N,,Paul Reiffel,Sundaram Ravi,2014
+336364,Chennai,2014-04-02,Jason Roy,MA Chidambaram Stadium,0,Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Kolkata Knight Riders,wickets,10,N,,K Ananthapadmanabhan,CB Gaffaney,2014
+336374,Hyderabad,2014-04-03,MS Dhoni,Rajiv Gandhi International Cricket Stadium,0,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,field,Rajasthan Royals,runs,15,N,,AK Chaudhary,S Ravi,2014
+336355,Abu Dhabi,2014-04-04,Cameron Green,Sheikh Zayed Stadium,0,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,bat,Mumbai Indians,wickets,1,N,,Ian Gould,K Ananthapadmanabhan,2014
+336369,Pune,2014-04-05,Deepak Chahar,Maharashtra Cricket Association Stadium,0,Royal Challengers Bangalore,Punjab Kings,Punjab Kings,bat,Punjab Kings,wickets,6,N,,Rod Tucker,S Ravi,2014
+336351,Delhi,2014-04-07,Rashid Khan,Arun Jaitley Stadium,0,Punjab Kings,Mumbai Indians,Mumbai Indians,bat,Mumbai Indians,wickets,1,N,,Nitin Menon,Rod Tucker,2014
+336349,Dubai,2014-04-08,Harbhajan Singh,Dubai International Cricket Stadium,0,Delhi Capitals,Rajasthan Royals,Delhi Capitals,field,Delhi Capitals,runs,16,N,,Kumar Dharmasena,CB Gaffaney,2014
+336340,Abu Dhabi,2014-04-09,Suresh Raina,Sheikh Zayed Stadium,0,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,bat,Kolkata Knight Riders,wickets,2,N,,S Ravi,Paul Reiffel,2014
+336359,Bengaluru,2014-04-11,Yuzvendra Chahal,M. Chinnaswamy Stadium,0,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,field,Sunrisers Hyderabad,wickets,7,N,,VK Sharma,CB Gaffaney,2014
+336373,Bengaluru,2014-04-13,Deepak Chahar,M. Chinnaswamy Stadium,0,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,bat,Chennai Super Kings,wickets,1,N,,K Ananthapadmanabhan,CB Gaffaney,2014
+336361,Bengaluru,2014-04-14,Washington Sundar,M. Chinnaswamy Stadium,0,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,bat,Kolkata Knight Riders,wickets,8,N,,Rod Tucker,K Ananthapadmanabhan,2014
+336356,Lucknow,2014-04-15,Sanju Samson,BRSABV Ekana Cricket Stadium,0,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,wickets,3,N,,AK Chaudhary,VK Sharma,2014
+336343,Ahmedabad,2014-04-16,Shubman Gill,Narendra Modi Stadium,0,Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Punjab Kings,runs,85,N,,Nitin Menon,S Ravi,2014
+336363,Chennai,2014-04-17,Jason Roy,MA Chidambaram Stadium,0,Rajasthan Royals,Royal Challengers Bangalore,Rajasthan Royals,bat,Royal Challengers Bangalore,wickets,1,N,,VK Sharma,AK Chaudhary,2014
+336382,Hyderabad,2014-04-18,Jason Roy,Rajiv Gandhi International Cricket Stadium,0,Sunrisers Hyderabad,Royal Challengers Bangalore,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,wickets,10,N,,Rod Tucker,Paul Reiffel,2014
+336367,Lucknow,2014-04-20,Dwayne Bravo,BRSABV Ekana Cricket Stadium,0,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,bat,Chennai Super Kings,runs,16,N,,VK Sharma,Ian Gould,2014
+336346,Ahmedabad,2014-04-21,Cameron Green,Narendra Modi Stadium,0,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,field,Delhi Capitals,runs,4,N,,AK Chaudhary,Paul Reiffel,2014
+336354,Dubai,2014-04-22,Glenn Maxwell,Dubai International Cricket Stadium,0,Chennai Super Kings,Delhi Capitals,Chennai Super Kings,field,Delhi Capitals,wickets,10,N,,K Ananthapadmanabhan,Sundaram Ravi,2014
+336342,Sharjah,2014-04-24,Sunil Narine,Sharjah Cricket Stadium,0,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,field,Sunrisers Hyderabad,runs,6,N,,CB Gaffaney,S Ravi,2014
+336353,Dubai,2014-04-25,Mitchell Starc,Dubai International Cricket Stadium,0,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,runs,57,N,,Rod Tucker,Kumar Dharmasena,2014
+336332,Hyderabad,2014-04-26,Jos Buttler,Rajiv Gandhi International Cricket Stadium,0,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,field,Kolkata Knight Riders,wickets,6,N,,Paul Reiffel,Sundaram Ravi,2014
+336341,Mumbai,2014-04-27,Tim David,Wankhede Stadium,0,Punjab Kings,Chennai Super Kings,Punjab Kings,field,Chennai Super Kings,wickets,4,N,,Paul Reiffel,Sundaram Ravi,2014
+336333,Kolkata,2014-04-29,Washington Sundar,Eden Gardens,0,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,bat,Rajasthan Royals,runs,23,N,,VK Sharma,Nitin Menon,2014
+336372,Pune,2014-04-30,Kagiso Rabada,Maharashtra Cricket Association Stadium,0,Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,Punjab Kings,runs,48,N,,AK Chaudhary,Paul Reiffel,2014
+336350,Dubai,2014-05-01,Rishabh Pant,Dubai International Cricket Stadium,0,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,runs,82,N,,CB Gaffaney,Paul Reiffel,2014
+336358,Abu Dhabi,2014-05-02,Trent Boult,Sheikh Zayed Stadium,0,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,field,Rajasthan Royals,runs,26,N,,Nitin Menon,AK Chaudhary,2014
+336368,Visakhapatnam,2014-05-03,Pat Cummins,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Rajasthan Royals,Punjab Kings,Rajasthan Royals,bat,Punjab Kings,wickets,2,N,,AK Chaudhary,K Ananthapadmanabhan,2014
+336347,Dharamsala,2014-05-04,Jasprit Bumrah,HPCA Stadium,0,Royal Challengers Bangalore,Delhi Capitals,Royal Challengers Bangalore,field,Delhi Capitals,runs,81,N,,Ian Gould,Paul Reiffel,2014
+336376,Pune,2014-05-05,Mitchell Starc,Maharashtra Cricket Association Stadium,0,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,field,Kolkata Knight Riders,wickets,5,N,,Kumar Dharmasena,K Ananthapadmanabhan,2014
+336371,Kolkata,2014-05-06,Lasith Malinga,Eden Gardens,0,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,bat,Royal Challengers Bangalore,wickets,9,N,,VK Sharma,Sundaram Ravi,2014
+336339,Visakhapatnam,2014-05-07,Lasith Malinga,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,wickets,5,N,,Kumar Dharmasena,VK Sharma,2014
+336365,Dharamsala,2014-05-08,Faf du Plessis,HPCA Stadium,0,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Mumbai Indians,wickets,5,N,,K Ananthapadmanabhan,Ian Gould,2014
+336335,Chennai,2014-05-09,Jasprit Bumrah,MA Chidambaram Stadium,0,Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings,field,Chennai Super Kings,wickets,9,N,,CB Gaffaney,S Ravi,2014
+336344,Jaipur,2014-05-10,Harbhajan Singh,Sawai Mansingh Stadium,0,Mumbai Indians,Delhi Capitals,Mumbai Indians,field,Mumbai Indians,runs,12,N,,Paul Reiffel,K Ananthapadmanabhan,2014
+336338,Mohali,2014-05-11,Chris Gayle,Punjab Cricket Association IS Bindra Stadium,0,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,wickets,10,N,,Nitin Menon,Ian Gould,2014
+336337,Ahmedabad,2014-05-12,Deepak Chahar,Narendra Modi Stadium,0,Punjab Kings,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,wickets,3,N,,K Ananthapadmanabhan,Paul Reiffel,2014
+336385,Hyderabad,2014-05-14,Washington Sundar,Rajiv Gandhi International Cricket Stadium,0,Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,runs,19,N,,Sundaram Ravi,Ian Gould,2014
+336348,Lucknow,2014-05-15,Ravindra Jadeja,BRSABV Ekana Cricket Stadium,0,Chennai Super Kings,Punjab Kings,Punjab Kings,bat,Chennai Super Kings,wickets,9,N,,CB Gaffaney,AK Chaudhary,2014
+336330,Pune,2014-05-16,Shubman Gill,Maharashtra Cricket Association Stadium,0,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,field,Kolkata Knight Riders,runs,33,N,,Rod Tucker,Sundaram Ravi,2014
+336375,Bengaluru,2014-05-17,Cameron Green,M. Chinnaswamy Stadium,0,Delhi Capitals,Mumbai Indians,Delhi Capitals,bat,Delhi Capitals,wickets,10,N,,K Ananthapadmanabhan,Nitin Menon,2014
+336336,Kolkata,2014-05-18,Chris Gayle,Eden Gardens,0,Rajasthan Royals,Delhi Capitals,Delhi Capitals,field,Delhi Capitals,wickets,6,N,,Rod Tucker,VK Sharma,2014
+336379,Sharjah,2014-05-19,Hardik Pandya,Sharjah Cricket Stadium,0,Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad,field,Sunrisers Hyderabad,runs,22,N,,Kumar Dharmasena,VK Sharma,2014
+336357,Abu Dhabi,2014-05-20,Tim David,Sheikh Zayed Stadium,0,Punjab Kings,Delhi Capitals,Punjab Kings,bat,Delhi Capitals,runs,90,N,,CB Gaffaney,Ian Gould,2014
+336370,Hyderabad,2014-05-22,Marco Jansen,Rajiv Gandhi International Cricket Stadium,0,Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,wickets,1,N,,AK Chaudhary,VK Sharma,2014
+336362,Jaipur,2014-05-24,MS Dhoni,Sawai Mansingh Stadium,0,Delhi Capitals,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Delhi Capitals,wickets,10,N,,Paul Reiffel,K Ananthapadmanabhan,2014
+336352,Sharjah,2014-05-25,Jasprit Bumrah,Sharjah Cricket Stadium,0,Punjab Kings,Royal Challengers Bangalore,Punjab Kings,field,Royal Challengers Bangalore,wickets,4,N,,S Ravi,Ian Gould,2014
+336380,Bengaluru,2014-05-26,Tim David,M. Chinnaswamy Stadium,0,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,field,Delhi Capitals,wickets,5,N,,Rod Tucker,Ian Gould,2014
+336400,Chennai,2015-03-22,MS Dhoni,MA Chidambaram Stadium,0,Punjab Kings,Rajasthan Royals,Rajasthan Royals,bat,Rajasthan Royals,runs,74,N,,K Ananthapadmanabhan,Rod Tucker,2015
+336422,Dubai,2015-03-23,Virat Kohli,Dubai International Cricket Stadium,0,Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad,field,Sunrisers Hyderabad,runs,12,N,,Rod Tucker,AK Chaudhary,2015
+336405,Chennai,2015-03-24,Dwayne Bravo,MA Chidambaram Stadium,0,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,field,Kolkata Knight Riders,wickets,2,N,,Sundaram Ravi,K Ananthapadmanabhan,2015
+336403,Dharamsala,2015-03-27,Washington Sundar,HPCA Stadium,0,Rajasthan Royals,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,runs,46,N,,Nitin Menon,Rod Tucker,2015
+336407,Lucknow,2015-03-28,Suresh Raina,BRSABV Ekana Cricket Stadium,0,Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,wickets,2,N,,Rod Tucker,VK Sharma,2015
+336425,Visakhapatnam,2015-03-29,Shubman Gill,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders,field,Kolkata Knight Riders,runs,47,N,,CB Gaffaney,K Ananthapadmanabhan,2015
+336408,Mohali,2015-03-30,Tim David,Punjab Cricket Association IS Bindra Stadium,0,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,field,Royal Challengers Bangalore,runs,74,N,,CB Gaffaney,Kumar Dharmasena,2015
+336388,Hyderabad,2015-04-01,MS Dhoni,Rajiv Gandhi International Cricket Stadium,0,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,field,Sunrisers Hyderabad,wickets,5,N,,Nitin Menon,VK Sharma,2015
+336396,Hyderabad,2015-04-02,David Warner,Rajiv Gandhi International Cricket Stadium,0,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,bat,Rajasthan Royals,wickets,8,N,,Sundaram Ravi,Rod Tucker,2015
+336410,Dharamsala,2015-04-03,Jos Buttler,HPCA Stadium,0,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,field,Royal Challengers Bangalore,wickets,2,N,,AK Chaudhary,Ian Gould,2015
+336429,Delhi,2015-04-04,Virat Kohli,Feroz Shah Kotla,0,Mumbai Indians,Delhi Capitals,Mumbai Indians,bat,Mumbai Indians,runs,67,N,,AK Chaudhary,Ian Gould,2015
+336435,Sharjah,2015-04-05,Kagiso Rabada,Sharjah Cricket Stadium,0,Punjab Kings,Sunrisers Hyderabad,Punjab Kings,bat,Punjab Kings,wickets,4,N,,Kumar Dharmasena,Nitin Menon,2015
+336409,Ahmedabad,2015-04-06,Andre Russell,Narendra Modi Stadium,0,Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,runs,57,N,,VK Sharma,S Ravi,2015
+336411,Mohali,2015-04-07,Rohit Sharma,Punjab Cricket Association IS Bindra Stadium,0,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,field,Kolkata Knight Riders,runs,79,N,,VK Sharma,CB Gaffaney,2015
+336404,Chennai,2015-04-08,Pat Cummins,MA Chidambaram Stadium,0,Punjab Kings,Royal Challengers Bangalore,Punjab Kings,bat,Royal Challengers Bangalore,wickets,9,N,,Rod Tucker,K Ananthapadmanabhan,2015
+336390,Hyderabad,2015-04-09,Dwayne Bravo,Rajiv Gandhi International Cricket Stadium,0,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Mumbai Indians,wickets,3,N,,VK Sharma,Kumar Dharmasena,2015
+336389,Abu Dhabi,2015-04-10,Marco Jansen,Sheikh Zayed Stadium,0,Chennai Super Kings,Delhi Capitals,Chennai Super Kings,field,Delhi Capitals,wickets,3,N,,S Ravi,Kumar Dharmasena,2015
+336415,Mumbai,2015-04-11,Jos Buttler,Wankhede Stadium,0,Royal Challengers Bangalore,Punjab Kings,Royal Challengers Bangalore,bat,Punjab Kings,runs,76,N,,Kumar Dharmasena,Ian Gould,2015
+336432,Delhi,2015-04-12,Shane Watson,Feroz Shah Kotla,0,Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,bat,Chennai Super Kings,runs,86,N,,CB Gaffaney,Paul Reiffel,2015
+336398,Abu Dhabi,2015-04-13,KL Rahul,Sheikh Zayed Stadium,0,Punjab Kings,Delhi Capitals,Delhi Capitals,bat,Delhi Capitals,wickets,8,N,,CB Gaffaney,K Ananthapadmanabhan,2015
+336394,Pune,2015-04-14,Kagiso Rabada,Maharashtra Cricket Association Stadium,0,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,bat,Kolkata Knight Riders,wickets,2,N,,Kumar Dharmasena,Paul Reiffel,2015
+336436,Jaipur,2015-04-15,Chris Gayle,Sawai Mansingh Stadium,0,Punjab Kings,Mumbai Indians,Punjab Kings,bat,Punjab Kings,runs,87,N,,K Ananthapadmanabhan,Ian Gould,2015
+336426,Hyderabad,2015-04-17,Dwayne Bravo,Rajiv Gandhi International Cricket Stadium,0,Mumbai Indians,Punjab Kings,Mumbai Indians,bat,Punjab Kings,runs,75,N,,Paul Reiffel,Kumar Dharmasena,2015
+336399,Bengaluru,2015-04-18,Kagiso Rabada,M. Chinnaswamy Stadium,0,Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders,bat,Punjab Kings,wickets,5,N,,S Ravi,Rod Tucker,2015
+336413,Abu Dhabi,2015-04-19,Deepak Chahar,Sheikh Zayed Stadium,0,Kolkata Knight Riders,Punjab Kings,Punjab Kings,bat,Kolkata Knight Riders,runs,88,N,,Rod Tucker,CB Gaffaney,2015
+336406,Kolkata,2015-04-20,Rohit Sharma,Eden Gardens,0,Mumbai Indians,Rajasthan Royals,Mumbai Indians,field,Rajasthan Royals,runs,80,N,,Paul Reiffel,CB Gaffaney,2015
+336441,Mumbai,2015-04-22,Jos Buttler,Wankhede Stadium,0,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,wickets,6,N,,Rod Tucker,VK Sharma,2015
+336395,Mohali,2015-04-23,Glenn Maxwell,Punjab Cricket Association IS Bindra Stadium,0,Rajasthan Royals,Royal Challengers Bangalore,Rajasthan Royals,bat,Rajasthan Royals,runs,28,N,,Sundaram Ravi,Nitin Menon,2015
+336391,Bengaluru,2015-04-24,Jasprit Bumrah,M. Chinnaswamy Stadium,0,Rajasthan Royals,Punjab Kings,Rajasthan Royals,field,Rajasthan Royals,wickets,9,N,,Ian Gould,Sundaram Ravi,2015
+336393,Pune,2015-04-25,Andre Russell,Maharashtra Cricket Association Stadium,0,Punjab Kings,Chennai Super Kings,Chennai Super Kings,bat,Punjab Kings,runs,60,N,,Sundaram Ravi,VK Sharma,2015
+336438,Delhi,2015-04-27,Dwayne Bravo,Feroz Shah Kotla,0,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,runs,19,N,,AK Chaudhary,Rod Tucker,2015
+336428,Abu Dhabi,2015-04-28,Devon Conway,Sheikh Zayed Stadium,0,Delhi Capitals,Punjab Kings,Delhi Capitals,bat,Punjab Kings,runs,11,N,,CB Gaffaney,AK Chaudhary,2015
+336387,Ahmedabad,2015-04-29,Mitchell Starc,Narendra Modi Stadium,0,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,bat,Chennai Super Kings,runs,38,N,,S Ravi,AK Chaudhary,2015
+336431,Delhi,2015-04-30,Shane Watson,Feroz Shah Kotla,0,Delhi Capitals,Rajasthan Royals,Delhi Capitals,field,Delhi Capitals,wickets,1,N,,Kumar Dharmasena,AK Chaudhary,2015
+336433,Hyderabad,2015-05-01,Quinton de Kock,Rajiv Gandhi International Cricket Stadium,0,Chennai Super Kings,Mumbai Indians,Mumbai Indians,field,Chennai Super Kings,runs,5,N,,Kumar Dharmasena,CB Gaffaney,2015
+336416,Jaipur,2015-05-02,Ruturaj Gaikwad,Sawai Mansingh Stadium,0,Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,bat,Royal Challengers Bangalore,runs,26,N,,Paul Reiffel,Nitin Menon,2015
+336402,Lucknow,2015-05-03,Chris Gayle,BRSABV Ekana Cricket Stadium,0,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,bat,Rajasthan Royals,runs,44,N,,Rod Tucker,AK Chaudhary,2015
+336386,Mumbai,2015-05-04,Hardik Pandya,Wankhede Stadium,0,Rajasthan Royals,Delhi Capitals,Delhi Capitals,field,Delhi Capitals,wickets,6,N,,AK Chaudhary,CB Gaffaney,2015
+336412,Dubai,2015-05-05,Mitchell Starc,Dubai International Cricket Stadium,0,Chennai Super Kings,Punjab Kings,Chennai Super Kings,bat,Chennai Super Kings,runs,13,N,,Kumar Dharmasena,K Ananthapadmanabhan,2015
+336418,Ahmedabad,2015-05-06,Yusuf Pathan,Narendra Modi Stadium,0,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,bat,Mumbai Indians,runs,36,N,,Nitin Menon,Rod Tucker,2015
+336414,Lucknow,2015-05-07,Rohit Sharma,BRSABV Ekana Cricket Stadium,0,Delhi Capitals,Mumbai Indians,Mumbai Indians,field,Delhi Capitals,runs,59,N,,Nitin Menon,S Ravi,2015
+336439,Kolkata,2015-05-09,Yusuf Pathan,Eden Gardens,0,Delhi Capitals,Chennai Super Kings,Chennai Super Kings,field,Delhi Capitals,runs,73,N,,Paul Reiffel,CB Gaffaney,2015
+336424,Pune,2015-05-10,Tim David,Maharashtra Cricket Association Stadium,0,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,field,Delhi Capitals,runs,79,N,,VK Sharma,Paul Reiffel,2015
+336401,Kolkata,2015-05-12,Suresh Raina,Eden Gardens,0,Delhi Capitals,Royal Challengers Bangalore,Delhi Capitals,field,Royal Challengers Bangalore,runs,62,N,,VK Sharma,K Ananthapadmanabhan,2015
+336420,Sharjah,2015-05-13,Andre Russell,Sharjah Cricket Stadium,0,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,field,Rajasthan Royals,runs,32,N,,Kumar Dharmasena,Ian Gould,2015
+336419,Delhi,2015-05-14,Mitchell Starc,Feroz Shah Kotla,0,Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad,field,Mumbai Indians,runs,82,N,,CB Gaffaney,VK Sharma,2015
+336397,Pune,2015-05-15,Faf du Plessis,Maharashtra Cricket Association Stadium,0,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,bat,Mumbai Indians,wickets,7,N,,S Ravi,AK Chaudhary,2015
+336392,Mumbai,2015-05-16,Rohit Sharma,Wankhede Stadium,0,Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,field,Delhi Capitals,runs,88,N,,Nitin Menon,K Ananthapadmanabhan,2015
+336430,Mumbai,2015-05-17,Faf du Plessis,Wankhede Stadium,0,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,runs,67,N,,Ian Gould,VK Sharma,2015
+336434,Delhi,2015-05-18,Trent Boult,Feroz Shah Kotla,0,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,bat,Chennai Super Kings,runs,19,N,,Kumar Dharmasena,CB Gaffaney,2015
+336423,Mumbai,2015-05-19,Trent Boult,Wankhede Stadium,0,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,bat,Mumbai Indians,wickets,6,N,,Sundaram Ravi,S Ravi,2015
+336421,Chennai,2015-05-21,Kagiso Rabada,MA Chidambaram Stadium,0,Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,runs,13,N,,Rod Tucker,Paul Reiffel,2015
+336417,Chennai,2015-05-23,Shubman Gill,MA Chidambaram Stadium,0,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,bat,Kolkata Knight Riders,runs,50,N,,CB Gaffaney,Rod Tucker,2015
+336440,Abu Dhabi,2015-05-24,Suresh Raina,Sheikh Zayed Stadium,0,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,bat,Rajasthan Royals,wickets,8,N,,Sundaram Ravi,AK Chaudhary,2015
+336427,Dubai,2015-05-25,Marco Jansen,Dubai International Cricket Stadium,0,Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,runs,65,N,,Nitin Menon,Rod Tucker,2015
+336437,Chennai,2015-05-26,Shubman Gill,MA Chidambaram Stadium,0,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,bat,Chennai Super Kings,wickets,7,N,,S Ravi,AK Chaudhary,2015
+336480,Dharamsala,2016-03-22,Marco Jansen,HPCA Stadium,0,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,wickets,4,N,,Sundaram Ravi,CB Gaffaney,2016
+336486,Sharjah,2016-03-23,Glenn Maxwell,Sharjah Cricket Stadium,0,Kolkata Knight Riders,Rising Pune Supergiants,Rising Pune Supergiants,field,Rising Pune Supergiants,runs,55,N,,AK Chaudhary,Nitin Menon,2016
+336458,Chennai,2016-03-24,Trent Boult,MA Chidambaram Stadium,0,Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians,field,Mumbai Indians,runs,57,N,,S Ravi,Sundaram Ravi,2016
+336456,Bengaluru,2016-03-25,Glenn Maxwell,M. Chinnaswamy Stadium,0,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,field,Sunrisers Hyderabad,runs,49,N,,Sundaram Ravi,Kumar Dharmasena,2016
+336476,Chennai,2016-03-26,Suresh Raina,MA Chidambaram Stadium,0,Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Chennai Super Kings,runs,47,N,,K Ananthapadmanabhan,Paul Reiffel,2016
+336461,Hyderabad,2016-03-27,KL Rahul,Rajiv Gandhi International Cricket Stadium,0,Chennai Super Kings,Rising Pune Supergiants,Rising Pune Supergiants,bat,Rising Pune Supergiants,runs,49,N,,Ian Gould,Kumar Dharmasena,2016
+336487,Pune,2016-03-28,Rohit Sharma,Maharashtra Cricket Association Stadium,0,Chennai Super Kings,Punjab Kings,Punjab Kings,field,Punjab Kings,runs,77,N,,S Ravi,AK Chaudhary,2016
+336472,Kolkata,2016-03-29,Chris Gayle,Eden Gardens,0,Royal Challengers Bangalore,Rising Pune Supergiants,Rising Pune Supergiants,bat,Rising Pune Supergiants,wickets,6,N,,Ian Gould,CB Gaffaney,2016
+336479,Visakhapatnam,2016-03-30,Harbhajan Singh,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Punjab Kings,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,runs,83,N,,Sundaram Ravi,Rod Tucker,2016
+336451,Pune,2016-04-01,Kagiso Rabada,Maharashtra Cricket Association Stadium,0,Delhi Capitals,Punjab Kings,Delhi Capitals,field,Delhi Capitals,runs,40,N,,Paul Reiffel,K Ananthapadmanabhan,2016
+336497,Dubai,2016-04-02,Faf du Plessis,Dubai International Cricket Stadium,0,Royal Challengers Bangalore,Delhi Capitals,Royal Challengers Bangalore,field,Delhi Capitals,wickets,9,N,,Rod Tucker,Paul Reiffel,2016
+336464,Sharjah,2016-04-03,Faf du Plessis,Sharjah Cricket Stadium,0,Rising Pune Supergiants,Mumbai Indians,Rising Pune Supergiants,field,Mumbai Indians,runs,86,N,,CB Gaffaney,VK Sharma,2016
+336474,Delhi,2016-04-04,Washington Sundar,Arun Jaitley Stadium,0,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,Chennai Super Kings,runs,8,N,,K Ananthapadmanabhan,Kumar Dharmasena,2016
+336443,Dubai,2016-04-05,Rashid Khan,Dubai International Cricket Stadium,0,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,bat,Punjab Kings,runs,62,N,,AK Chaudhary,Kumar Dharmasena,2016
+336453,Hyderabad,2016-04-06,David Warner,Rajiv Gandhi International Cricket Stadium,0,Rising Pune Supergiants,Chennai Super Kings,Chennai Super Kings,bat,Chennai Super Kings,runs,22,N,,Kumar Dharmasena,Paul Reiffel,2016
+336494,Mohali,2016-04-07,Glenn Maxwell,Punjab Cricket Association IS Bindra Stadium,0,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,runs,71,N,,Ian Gould,Nitin Menon,2016
+336493,Mumbai,2016-04-10,MS Dhoni,Wankhede Stadium,0,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Mumbai Indians,runs,77,N,,Kumar Dharmasena,S Ravi,2016
+336460,Chennai,2016-04-11,Hardik Pandya,MA Chidambaram Stadium,0,Delhi Capitals,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,wickets,6,N,,Kumar Dharmasena,S Ravi,2016
+336459,Sharjah,2016-04-12,Jason Roy,Sharjah Cricket Stadium,0,Punjab Kings,Kolkata Knight Riders,Punjab Kings,field,Kolkata Knight Riders,runs,15,N,,Sundaram Ravi,Rod Tucker,2016
+336495,Jaipur,2016-04-13,Hardik Pandya,Sawai Mansingh Stadium,0,Chennai Super Kings,Delhi Capitals,Chennai Super Kings,bat,Delhi Capitals,wickets,7,N,,Sundaram Ravi,CB Gaffaney,2016
+336468,Sharjah,2016-04-14,Sanju Samson,Sharjah Cricket Stadium,0,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,runs,79,N,,VK Sharma,S Ravi,2016
+336447,Delhi,2016-04-16,Jos Buttler,Feroz Shah Kotla,0,Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,runs,36,N,,Kumar Dharmasena,Sundaram Ravi,2016
+336445,Hyderabad,2016-04-17,Rohit Sharma,Rajiv Gandhi International Cricket Stadium,0,Royal Challengers Bangalore,Punjab Kings,Punjab Kings,bat,Royal Challengers Bangalore,runs,56,N,,Paul Reiffel,Nitin Menon,2016
+336449,Sharjah,2016-04-18,Ruturaj Gaikwad,Sharjah Cricket Stadium,0,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,field,Kolkata Knight Riders,wickets,6,N,,Ian Gould,Paul Reiffel,2016
+336466,Kolkata,2016-04-19,Sanju Samson,Eden Gardens,0,Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Sunrisers Hyderabad,runs,61,N,,Paul Reiffel,Kumar Dharmasena,2016
+336450,Dubai,2016-04-20,Shubman Gill,Dubai International Cricket Stadium,0,Chennai Super Kings,Mumbai Indians,Mumbai Indians,bat,Chennai Super Kings,runs,64,N,,AK Chaudhary,K Ananthapadmanabhan,2016
+336470,Jaipur,2016-04-23,Trent Boult,Sawai Mansingh Stadium,0,Delhi Capitals,Rising Pune Supergiants,Delhi Capitals,bat,Delhi Capitals,wickets,5,N,,Rod Tucker,K Ananthapadmanabhan,2016
+336483,Delhi,2016-04-24,Lasith Malinga,Arun Jaitley Stadium,0,Punjab Kings,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,wickets,6,N,,VK Sharma,Nitin Menon,2016
+336492,Mohali,2016-04-25,KL Rahul,Punjab Cricket Association IS Bindra Stadium,0,Punjab Kings,Sunrisers Hyderabad,Punjab Kings,field,Sunrisers Hyderabad,wickets,8,N,,Kumar Dharmasena,S Ravi,2016
+336478,Kolkata,2016-04-26,KL Rahul,Eden Gardens,0,Rising Pune Supergiants,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,wickets,7,N,,CB Gaffaney,AK Chaudhary,2016
+336485,Mohali,2016-04-27,Andre Russell,Punjab Cricket Association IS Bindra Stadium,0,Delhi Capitals,Royal Challengers Bangalore,Delhi Capitals,field,Royal Challengers Bangalore,wickets,5,N,,VK Sharma,Rod Tucker,2016
+336452,Dubai,2016-04-28,Washington Sundar,Dubai International Cricket Stadium,0,Mumbai Indians,Punjab Kings,Mumbai Indians,field,Punjab Kings,wickets,1,N,,Sundaram Ravi,Nitin Menon,2016
+336457,Bengaluru,2016-04-29,Yuzvendra Chahal,M. Chinnaswamy Stadium,0,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,field,Sunrisers Hyderabad,runs,63,N,,AK Chaudhary,K Ananthapadmanabhan,2016
+336496,Hyderabad,2016-04-30,Deepak Chahar,Rajiv Gandhi International Cricket Stadium,0,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,field,Chennai Super Kings,runs,50,N,,AK Chaudhary,VK Sharma,2016
+336475,Dubai,2016-05-01,Deepak Chahar,Dubai International Cricket Stadium,0,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,field,Sunrisers Hyderabad,runs,47,N,,Kumar Dharmasena,AK Chaudhary,2016
+336463,Chennai,2016-05-02,Virat Kohli,MA Chidambaram Stadium,0,Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Kolkata Knight Riders,runs,76,N,,Kumar Dharmasena,Ian Gould,2016
+336489,Abu Dhabi,2016-05-04,Suresh Raina,Sheikh Zayed Stadium,0,Mumbai Indians,Delhi Capitals,Mumbai Indians,field,Delhi Capitals,wickets,5,N,,Kumar Dharmasena,S Ravi,2016
+336491,Sharjah,2016-05-06,Rashid Khan,Sharjah Cricket Stadium,0,Punjab Kings,Rising Pune Supergiants,Rising Pune Supergiants,bat,Rising Pune Supergiants,runs,16,N,,Nitin Menon,Paul Reiffel,2016
+336465,Dubai,2016-05-07,Sunil Narine,Dubai International Cricket Stadium,0,Delhi Capitals,Chennai Super Kings,Chennai Super Kings,bat,Chennai Super Kings,runs,37,N,,S Ravi,AK Chaudhary,2016
+336442,Sharjah,2016-05-08,Ravindra Jadeja,Sharjah Cricket Stadium,0,Rising Pune Supergiants,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Rising Pune Supergiants,wickets,4,N,,K Ananthapadmanabhan,VK Sharma,2016
+336488,Lucknow,2016-05-09,Harbhajan Singh,BRSABV Ekana Cricket Stadium,0,Punjab Kings,Delhi Capitals,Delhi Capitals,bat,Delhi Capitals,runs,75,N,,AK Chaudhary,CB Gaffaney,2016
+336477,Mumbai,2016-05-10,Pat Cummins,Wankhede Stadium,0,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,field,Kolkata Knight Riders,runs,31,N,,Paul Reiffel,CB Gaffaney,2016
+336482,Dharamsala,2016-05-11,Jasprit Bumrah,HPCA Stadium,0,Mumbai Indians,Rising Pune Supergiants,Mumbai Indians,bat,Rising Pune Supergiants,runs,81,N,,Nitin Menon,Rod Tucker,2016
+336454,Bengaluru,2016-05-12,Jos Buttler,M. Chinnaswamy Stadium,0,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,field,Mumbai Indians,runs,75,N,,AK Chaudhary,Ian Gould,2016
+336462,Visakhapatnam,2016-05-13,David Warner,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Rising Pune Supergiants,Punjab Kings,Rising Pune Supergiants,bat,Rising Pune Supergiants,wickets,2,N,,AK Chaudhary,Nitin Menon,2016
+336471,Chennai,2016-05-15,Cameron Green,MA Chidambaram Stadium,0,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,field,Chennai Super Kings,wickets,5,N,,CB Gaffaney,S Ravi,2016
+336467,Pune,2016-05-16,Cameron Green,Maharashtra Cricket Association Stadium,0,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,field,Mumbai Indians,runs,86,N,,CB Gaffaney,S Ravi,2016
+336444,Pune,2016-05-17,Shane Watson,Maharashtra Cricket Association Stadium,0,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,bat,Mumbai Indians,wickets,3,N,,Paul Reiffel,AK Chaudhary,2016
+336481,Sharjah,2016-05-18,Ravindra Jadeja,Sharjah Cricket Stadium,0,Sunrisers Hyderabad,Rising Pune Supergiants,Rising Pune Supergiants,bat,Rising Pune Supergiants,runs,37,N,,Nitin Menon,Ian Gould,2016
+336484,Sharjah,2016-05-19,Hardik Pandya,Sharjah Cricket Stadium,0,Rising Pune Supergiants,Delhi Capitals,Rising Pune Supergiants,bat,Rising Pune Supergiants,runs,35,N,,Rod Tucker,Ian Gould,2016
+336469,Hyderabad,2016-05-20,Dwayne Bravo,Rajiv Gandhi International Cricket Stadium,0,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,field,Delhi Capitals,wickets,2,N,,Ian Gould,AK Chaudhary,2016
+336455,Dharamsala,2016-05-21,Washington Sundar,HPCA Stadium,0,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,bat,Mumbai Indians,wickets,5,N,,Rod Tucker,Paul Reiffel,2016
+336490,Hyderabad,2016-05-23,Deepak Chahar,Rajiv Gandhi International Cricket Stadium,0,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,bat,Delhi Capitals,wickets,1,N,,AK Chaudhary,CB Gaffaney,2016
+336473,Kolkata,2016-05-24,Andre Russell,Eden Gardens,0,Punjab Kings,Royal Challengers Bangalore,Punjab Kings,field,Punjab Kings,runs,50,N,,Ian Gould,Paul Reiffel,2016
+336448,Jaipur,2016-05-25,Lasith Malinga,Sawai Mansingh Stadium,0,Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad,bat,Mumbai Indians,runs,37,N,,K Ananthapadmanabhan,S Ravi,2016
+336446,Chennai,2016-05-26,KL Rahul,MA Chidambaram Stadium,0,Rising Pune Supergiants,Kolkata Knight Riders,Rising Pune Supergiants,field,Rising Pune Supergiants,wickets,1,N,,Nitin Menon,VK Sharma,2016
+336541,Sharjah,2017-03-22,Devon Conway,Sharjah Cricket Stadium,0,Sunrisers Hyderabad,Rising Pune Supergiants,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,runs,63,N,,K Ananthapadmanabhan,Nitin Menon,2017
+336550,Abu Dhabi,2017-03-23,Virat Kohli,Sheikh Zayed Stadium,0,Delhi Capitals,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,runs,44,N,,Rod Tucker,K Ananthapadmanabhan,2017
+336499,Mumbai,2017-03-24,Devon Conway,Wankhede Stadium,0,Rising Pune Supergiants,Royal Challengers Bangalore,Rising Pune Supergiants,bat,Rising Pune Supergiants,runs,89,N,,Sundaram Ravi,VK Sharma,2017
+336534,Chennai,2017-03-25,Sunil Narine,MA Chidambaram Stadium,0,Chennai Super Kings,Punjab Kings,Punjab Kings,bat,Chennai Super Kings,wickets,6,N,,Ian Gould,Nitin Menon,2017
+336549,Dharamsala,2017-03-26,Pat Cummins,HPCA Stadium,0,Delhi Capitals,Royal Challengers Bangalore,Delhi Capitals,bat,Delhi Capitals,runs,8,N,,VK Sharma,Ian Gould,2017
+336532,Sharjah,2017-03-27,Quinton de Kock,Sharjah Cricket Stadium,0,Rising Pune Supergiants,Chennai Super Kings,Chennai Super Kings,field,Rising Pune Supergiants,wickets,9,N,,Ian Gould,AK Chaudhary,2017
+336503,Pune,2017-03-28,Glenn Maxwell,Maharashtra Cricket Association Stadium,0,Punjab Kings,Delhi Capitals,Punjab Kings,field,Delhi Capitals,runs,75,N,,K Ananthapadmanabhan,AK Chaudhary,2017
+336538,Sharjah,2017-03-29,Jos Buttler,Sharjah Cricket Stadium,0,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,runs,28,N,,K Ananthapadmanabhan,AK Chaudhary,2017
+336528,Chennai,2017-03-30,Deepak Chahar,MA Chidambaram Stadium,0,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,runs,49,N,,VK Sharma,CB Gaffaney,2017
+336514,Ahmedabad,2017-04-01,Nicholas Pooran,Sardar Patel Stadium,0,Rising Pune Supergiants,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,wickets,9,N,,Paul Reiffel,CB Gaffaney,2017
+336536,Jaipur,2017-04-03,Dwayne Bravo,Sawai Mansingh Stadium,0,Delhi Capitals,Punjab Kings,Punjab Kings,field,Delhi Capitals,runs,65,N,,CB Gaffaney,Kumar Dharmasena,2017
+336511,Chennai,2017-04-04,KL Rahul,MA Chidambaram Stadium,0,Rising Pune Supergiants,Delhi Capitals,Delhi Capitals,bat,Delhi Capitals,runs,79,N,,K Ananthapadmanabhan,S Ravi,2017
+336533,Bengaluru,2017-04-05,Pat Cummins,M. Chinnaswamy Stadium,0,Mumbai Indians,Rising Pune Supergiants,Rising Pune Supergiants,bat,Mumbai Indians,runs,20,N,,Ian Gould,CB Gaffaney,2017
+336512,Mohali,2017-04-06,KL Rahul,Punjab Cricket Association IS Bindra Stadium,0,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,field,Kolkata Knight Riders,runs,64,N,,CB Gaffaney,Kumar Dharmasena,2017
+336508,Delhi,2017-04-07,Pat Cummins,Arun Jaitley Stadium,0,Mumbai Indians,Chennai Super Kings,Mumbai Indians,field,Mumbai Indians,wickets,8,N,,Paul Reiffel,Sundaram Ravi,2017
+336513,Bengaluru,2017-04-08,Faf du Plessis,M. Chinnaswamy Stadium,0,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,wickets,8,N,,AK Chaudhary,K Ananthapadmanabhan,2017
+336527,Dubai,2017-04-09,MS Dhoni,Dubai International Cricket Stadium,0,Royal Challengers Bangalore,Rising Pune Supergiants,Rising Pune Supergiants,field,Royal Challengers Bangalore,runs,63,N,,Nitin Menon,K Ananthapadmanabhan,2017
+336539,Kolkata,2017-04-11,Rishabh Pant,Eden Gardens,0,Punjab Kings,Sunrisers Hyderabad,Punjab Kings,field,Sunrisers Hyderabad,runs,72,N,,Ian Gould,Paul Reiffel,2017
+336502,Hyderabad,2017-04-12,Ravindra Jadeja,Rajiv Gandhi International Cricket Stadium,0,Mumbai Indians,Punjab Kings,Punjab Kings,field,Mumbai Indians,wickets,4,N,,AK Chaudhary,VK Sharma,2017
+336531,Mumbai,2017-04-14,Kagiso Rabada,Wankhede Stadium,0,Rising Pune Supergiants,Mumbai Indians,Rising Pune Supergiants,bat,Mumbai Indians,runs,75,N,,Nitin Menon,K Ananthapadmanabhan,2017
+336506,Sharjah,2017-04-15,Faf du Plessis,Sharjah Cricket Stadium,0,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,bat,Chennai Super Kings,runs,88,N,,VK Sharma,Rod Tucker,2017
+336535,Jaipur,2017-04-16,Trent Boult,Sawai Mansingh Stadium,0,Royal Challengers Bangalore,Punjab Kings,Punjab Kings,field,Punjab Kings,wickets,6,N,,K Ananthapadmanabhan,Ian Gould,2017
+336518,Abu Dhabi,2017-04-17,Faf du Plessis,Sheikh Zayed Stadium,0,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,bat,Delhi Capitals,wickets,9,N,,Ian Gould,CB Gaffaney,2017
+336525,Abu Dhabi,2017-04-18,Glenn Maxwell,Sheikh Zayed Stadium,0,Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore,bat,Mumbai Indians,wickets,2,N,,Ian Gould,Nitin Menon,2017
+336547,Dubai,2017-04-19,Virat Kohli,Dubai International Cricket Stadium,0,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,bat,Kolkata Knight Riders,wickets,2,N,,Rod Tucker,Ian Gould,2017
+336510,Bengaluru,2017-04-20,Cameron Green,M. Chinnaswamy Stadium,0,Punjab Kings,Rising Pune Supergiants,Rising Pune Supergiants,field,Rising Pune Supergiants,runs,6,N,,AK Chaudhary,CB Gaffaney,2017
+336553,Chennai,2017-04-21,David Warner,MA Chidambaram Stadium,0,Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians,bat,Mumbai Indians,runs,26,N,,Kumar Dharmasena,Paul Reiffel,2017
+336537,Dubai,2017-04-22,Hardik Pandya,Dubai International Cricket Stadium,0,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,bat,Sunrisers Hyderabad,runs,80,N,,Sundaram Ravi,CB Gaffaney,2017
+336545,Abu Dhabi,2017-04-23,Rishabh Pant,Sheikh Zayed Stadium,0,Chennai Super Kings,Mumbai Indians,Mumbai Indians,bat,Mumbai Indians,wickets,7,N,,Nitin Menon,K Ananthapadmanabhan,2017
+336505,Dubai,2017-04-25,Sanju Samson,Dubai International Cricket Stadium,0,Kolkata Knight Riders,Rising Pune Supergiants,Kolkata Knight Riders,field,Rising Pune Supergiants,runs,58,N,,S Ravi,CB Gaffaney,2017
+336543,Visakhapatnam,2017-04-26,Shubman Gill,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,field,Sunrisers Hyderabad,wickets,8,N,,S Ravi,AK Chaudhary,2017
+336519,Mohali,2017-04-27,Tim David,Punjab Cricket Association IS Bindra Stadium,0,Delhi Capitals,Rising Pune Supergiants,Rising Pune Supergiants,field,Rising Pune Supergiants,wickets,1,N,,VK Sharma,AK Chaudhary,2017
+336507,Dharamsala,2017-04-28,Dwayne Bravo,HPCA Stadium,0,Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,field,Delhi Capitals,runs,80,N,,AK Chaudhary,Nitin Menon,2017
+336500,Visakhapatnam,2017-04-29,Virat Kohli,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,bat,Royal Challengers Bangalore,wickets,2,N,,Paul Reiffel,S Ravi,2017
+336552,Dubai,2017-04-30,Hardik Pandya,Dubai International Cricket Stadium,0,Delhi Capitals,Mumbai Indians,Mumbai Indians,bat,Delhi Capitals,wickets,6,N,,Kumar Dharmasena,S Ravi,2017
+336540,Pune,2017-05-01,Dwayne Bravo,Maharashtra Cricket Association Stadium,0,Rising Pune Supergiants,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Rising Pune Supergiants,runs,44,N,,Rod Tucker,VK Sharma,2017
+336522,Mohali,2017-05-02,Chris Gayle,Punjab Cricket Association IS Bindra Stadium,0,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,bat,Delhi Capitals,wickets,7,N,,Nitin Menon,S Ravi,2017
+336548,Ahmedabad,2017-05-03,Faf du Plessis,Narendra Modi Stadium,0,Chennai Super Kings,Rising Pune Supergiants,Chennai Super Kings,field,Chennai Super Kings,wickets,1,N,,K Ananthapadmanabhan,Paul Reiffel,2017
+336509,Ahmedabad,2017-05-06,David Warner,Sardar Patel Stadium,0,Sunrisers Hyderabad,Royal Challengers Bangalore,Sunrisers Hyderabad,bat,Royal Challengers Bangalore,runs,5,N,,Kumar Dharmasena,Ian Gould,2017
+336546,Chennai,2017-05-07,MS Dhoni,MA Chidambaram Stadium,0,Punjab Kings,Mumbai Indians,Punjab Kings,field,Mumbai Indians,runs,41,N,,Ian Gould,Paul Reiffel,2017
+336526,Lucknow,2017-05-08,Hardik Pandya,BRSABV Ekana Cricket Stadium,0,Punjab Kings,Royal Challengers Bangalore,Punjab Kings,bat,Punjab Kings,runs,39,N,,Rod Tucker,S Ravi,2017
+336542,Visakhapatnam,2017-05-09,Kagiso Rabada,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Punjab Kings,Kolkata Knight Riders,Punjab Kings,bat,Punjab Kings,wickets,4,N,,S Ravi,Paul Reiffel,2017
+336530,Pune,2017-05-11,Jason Roy,Maharashtra Cricket Association Stadium,0,Mumbai Indians,Delhi Capitals,Delhi Capitals,field,Delhi Capitals,runs,4,N,,Sundaram Ravi,AK Chaudhary,2017
+336516,Delhi,2017-05-12,Shane Watson,Feroz Shah Kotla,0,Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,field,Chennai Super Kings,runs,83,N,,VK Sharma,S Ravi,2017
+336515,Dubai,2017-05-13,David Warner,Dubai International Cricket Stadium,0,Sunrisers Hyderabad,Punjab Kings,Punjab Kings,bat,Sunrisers Hyderabad,runs,67,N,,Nitin Menon,Kumar Dharmasena,2017
+336517,Dharamsala,2017-05-14,Mitchell Starc,HPCA Stadium,0,Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Kolkata Knight Riders,wickets,9,N,,CB Gaffaney,Ian Gould,2017
+336520,Bengaluru,2017-05-15,Suresh Raina,M. Chinnaswamy Stadium,0,Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,wickets,1,N,,Rod Tucker,AK Chaudhary,2017
+336524,Sharjah,2017-05-17,Yusuf Pathan,Sharjah Cricket Stadium,0,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,bat,Mumbai Indians,runs,59,N,,K Ananthapadmanabhan,Sundaram Ravi,2017
+336498,Ahmedabad,2017-05-18,Sunil Narine,Sardar Patel Stadium,0,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,bat,Kolkata Knight Riders,runs,78,N,,Sundaram Ravi,Nitin Menon,2017
+336521,Pune,2017-05-19,Yusuf Pathan,Maharashtra Cricket Association Stadium,0,Punjab Kings,Chennai Super Kings,Punjab Kings,field,Punjab Kings,runs,74,N,,Ian Gould,K Ananthapadmanabhan,2017
+336523,Mohali,2017-05-21,Marco Jansen,Punjab Cricket Association IS Bindra Stadium,0,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,field,Kolkata Knight Riders,wickets,9,N,,Ian Gould,AK Chaudhary,2017
+336501,Hyderabad,2017-05-22,Deepak Chahar,Rajiv Gandhi International Cricket Stadium,0,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Mumbai Indians,runs,19,N,,Ian Gould,S Ravi,2017
+336504,Dharamsala,2017-05-23,Jason Roy,HPCA Stadium,0,Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,runs,55,N,,Kumar Dharmasena,K Ananthapadmanabhan,2017
+336544,Delhi,2017-05-24,Sunil Narine,Arun Jaitley Stadium,0,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,bat,Delhi Capitals,runs,17,N,,VK Sharma,Paul Reiffel,2017
+336529,Abu Dhabi,2017-05-25,Mitchell Starc,Sheikh Zayed Stadium,0,Rising Pune Supergiants,Punjab Kings,Punjab Kings,bat,Punjab Kings,wickets,10,N,,Ian Gould,Sundaram Ravi,2017
+336551,Ahmedabad,2017-05-26,Yusuf Pathan,Sardar Patel Stadium,0,Chennai Super Kings,Delhi Capitals,Delhi Capitals,field,Delhi Capitals,wickets,4,N,,S Ravi,Sundaram Ravi,2017
+336604,Chennai,2018-03-22,Washington Sundar,MA Chidambaram Stadium,0,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,runs,35,N,,Rod Tucker,Kumar Dharmasena,2018
+336588,Jaipur,2018-03-23,Mitchell Starc,Sawai Mansingh Stadium,0,Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore,field,Royal Challengers Bangalore,wickets,4,N,,Nitin Menon,S Ravi,2018
+336609,Delhi,2018-03-25,Suresh Raina,Feroz Shah Kotla,0,Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Punjab Kings,wickets,8,N,,Sundaram Ravi,CB Gaffaney,2018
+336557,Mohali,2018-03-27,Yusuf Pathan,Punjab Cricket Association IS Bindra Stadium,0,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,field,Chennai Super Kings,runs,36,N,,K Ananthapadmanabhan,VK Sharma,2018
+336582,Bengaluru,2018-03-28,Ravindra Jadeja,M. Chinnaswamy Stadium,0,Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Kolkata Knight Riders,wickets,7,N,,Paul Reiffel,Kumar Dharmasena,2018
+336598,Dharamsala,2018-03-29,Virat Kohli,HPCA Stadium,0,Mumbai Indians,Chennai Super Kings,Mumbai Indians,bat,Mumbai Indians,runs,47,N,,Sundaram Ravi,CB Gaffaney,2018
+336556,Bengaluru,2018-03-30,Quinton de Kock,M. Chinnaswamy Stadium,0,Mumbai Indians,Delhi Capitals,Mumbai Indians,bat,Mumbai Indians,wickets,6,N,,VK Sharma,Ian Gould,2018
+336561,Hyderabad,2018-04-01,Trent Boult,Rajiv Gandhi International Cricket Stadium,0,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,wickets,1,N,,K Ananthapadmanabhan,VK Sharma,2018
+336583,Mumbai,2018-04-02,Jasprit Bumrah,Wankhede Stadium,0,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,bat,Delhi Capitals,wickets,2,N,,Nitin Menon,CB Gaffaney,2018
+336584,Pune,2018-04-04,Suresh Raina,Maharashtra Cricket Association Stadium,0,Sunrisers Hyderabad,Royal Challengers Bangalore,Sunrisers Hyderabad,bat,Royal Challengers Bangalore,wickets,7,N,,Paul Reiffel,Sundaram Ravi,2018
+336555,Pune,2018-04-05,Lasith Malinga,Maharashtra Cricket Association Stadium,0,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,field,Sunrisers Hyderabad,runs,85,N,,K Ananthapadmanabhan,VK Sharma,2018
+336564,Kolkata,2018-04-06,Pat Cummins,Eden Gardens,0,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,bat,Rajasthan Royals,runs,33,N,,Sundaram Ravi,AK Chaudhary,2018
+336608,Sharjah,2018-04-07,Deepak Chahar,Sharjah Cricket Stadium,0,Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,field,Royal Challengers Bangalore,wickets,2,N,,Sundaram Ravi,K Ananthapadmanabhan,2018
+336565,Ahmedabad,2018-04-08,Devon Conway,Narendra Modi Stadium,0,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,runs,52,N,,VK Sharma,S Ravi,2018
+336599,Ahmedabad,2018-04-09,Devon Conway,Narendra Modi Stadium,0,Punjab Kings,Kolkata Knight Riders,Punjab Kings,bat,Punjab Kings,wickets,7,N,,VK Sharma,Nitin Menon,2018
+336577,Ahmedabad,2018-04-11,Suresh Raina,Sardar Patel Stadium,0,Rajasthan Royals,Royal Challengers Bangalore,Rajasthan Royals,bat,Royal Challengers Bangalore,wickets,9,N,,Kumar Dharmasena,Nitin Menon,2018
+336571,Bengaluru,2018-04-12,Hardik Pandya,M. Chinnaswamy Stadium,0,Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad,field,Sunrisers Hyderabad,wickets,7,N,,Paul Reiffel,Sundaram Ravi,2018
+336595,Ahmedabad,2018-04-13,Deepak Chahar,Sardar Patel Stadium,0,Rajasthan Royals,Punjab Kings,Punjab Kings,field,Rajasthan Royals,wickets,10,N,,Nitin Menon,Kumar Dharmasena,2018
+336591,Abu Dhabi,2018-04-14,Dwayne Bravo,Sheikh Zayed Stadium,0,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,field,Kolkata Knight Riders,wickets,3,N,,CB Gaffaney,Nitin Menon,2018
+336579,Dharamsala,2018-04-15,Trent Boult,HPCA Stadium,0,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,field,Royal Challengers Bangalore,runs,42,N,,Rod Tucker,Sundaram Ravi,2018
+336560,Abu Dhabi,2018-04-16,Lasith Malinga,Sheikh Zayed Stadium,0,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Mumbai Indians,runs,74,N,,Kumar Dharmasena,AK Chaudhary,2018
+336558,Kolkata,2018-04-17,Yuzvendra Chahal,Eden Gardens,0,Royal Challengers Bangalore,Chennai Super Kings,Royal Challengers Bangalore,bat,Chennai Super Kings,runs,83,N,,Kumar Dharmasena,Rod Tucker,2018
+336586,Dubai,2018-04-18,Lasith Malinga,Dubai International Cricket Stadium,0,Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,bat,Rajasthan Royals,runs,73,N,,AK Chaudhary,Nitin Menon,2018
+336554,Ahmedabad,2018-04-19,KL Rahul,Narendra Modi Stadium,0,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Mumbai Indians,wickets,5,N,,S Ravi,CB Gaffaney,2018
+336563,Ahmedabad,2018-04-20,Chris Gayle,Narendra Modi Stadium,0,Punjab Kings,Rajasthan Royals,Rajasthan Royals,bat,Punjab Kings,runs,70,N,,AK Chaudhary,Paul Reiffel,2018
+336592,Kolkata,2018-04-21,Harbhajan Singh,Eden Gardens,0,Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians,field,Sunrisers Hyderabad,wickets,7,N,,VK Sharma,Paul Reiffel,2018
+336576,Delhi,2018-04-22,KL Rahul,Feroz Shah Kotla,0,Delhi Capitals,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,wickets,10,N,,Ian Gould,S Ravi,2018
+336600,Lucknow,2018-04-23,KL Rahul,BRSABV Ekana Cricket Stadium,0,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,runs,12,N,,Sundaram Ravi,VK Sharma,2018
+336601,Mohali,2018-04-25,KL Rahul,Punjab Cricket Association IS Bindra Stadium,0,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,bat,Delhi Capitals,runs,1,N,,Nitin Menon,Ian Gould,2018
+336606,Jaipur,2018-04-26,Quinton de Kock,Sawai Mansingh Stadium,0,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Chennai Super Kings,runs,1,N,,S Ravi,Kumar Dharmasena,2018
+336593,Abu Dhabi,2018-04-27,Ruturaj Gaikwad,Sheikh Zayed Stadium,0,Rajasthan Royals,Mumbai Indians,Mumbai Indians,field,Rajasthan Royals,runs,51,N,,CB Gaffaney,Rod Tucker,2018
+336603,Kolkata,2018-04-28,Deepak Chahar,Eden Gardens,0,Punjab Kings,Chennai Super Kings,Punjab Kings,field,Punjab Kings,wickets,4,N,,Rod Tucker,Nitin Menon,2018
+336597,Kolkata,2018-04-30,Sanju Samson,Eden Gardens,0,Delhi Capitals,Punjab Kings,Delhi Capitals,bat,Delhi Capitals,runs,25,N,,AK Chaudhary,Kumar Dharmasena,2018
+336590,Chennai,2018-05-01,Andre Russell,MA Chidambaram Stadium,0,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,bat,Rajasthan Royals,runs,44,N,,Paul Reiffel,K Ananthapadmanabhan,2018
+336578,Dubai,2018-05-02,David Warner,Dubai International Cricket Stadium,0,Delhi Capitals,Mumbai Indians,Delhi Capitals,field,Delhi Capitals,wickets,1,N,,Sundaram Ravi,Rod Tucker,2018
+336567,Kolkata,2018-05-04,Kagiso Rabada,Eden Gardens,0,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,field,Sunrisers Hyderabad,runs,27,N,,Rod Tucker,K Ananthapadmanabhan,2018
+336607,Dubai,2018-05-05,Marco Jansen,Dubai International Cricket Stadium,0,Punjab Kings,Mumbai Indians,Punjab Kings,field,Punjab Kings,wickets,3,N,,VK Sharma,K Ananthapadmanabhan,2018
+336585,Pune,2018-05-06,Trent Boult,Maharashtra Cricket Association Stadium,0,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,field,Kolkata Knight Riders,wickets,4,N,,Paul Reiffel,Nitin Menon,2018
+336605,Dharamsala,2018-05-07,Trent Boult,HPCA Stadium,0,Delhi Capitals,Royal Challengers Bangalore,Delhi Capitals,field,Royal Challengers Bangalore,runs,1,N,,Ian Gould,CB Gaffaney,2018
+336568,Hyderabad,2018-05-08,Faf du Plessis,Rajiv Gandhi International Cricket Stadium,0,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,bat,Chennai Super Kings,runs,46,N,,Paul Reiffel,Ian Gould,2018
+336570,Mohali,2018-05-09,Kagiso Rabada,Punjab Cricket Association IS Bindra Stadium,0,Punjab Kings,Delhi Capitals,Punjab Kings,field,Punjab Kings,wickets,10,N,,Sundaram Ravi,AK Chaudhary,2018
+336587,Hyderabad,2018-05-10,Faf du Plessis,Rajiv Gandhi International Cricket Stadium,0,Chennai Super Kings,Delhi Capitals,Chennai Super Kings,field,Delhi Capitals,runs,9,N,,S Ravi,VK Sharma,2018
+336581,Delhi,2018-05-11,Rohit Sharma,Arun Jaitley Stadium,0,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,field,Delhi Capitals,wickets,4,N,,Sundaram Ravi,K Ananthapadmanabhan,2018
+336569,Lucknow,2018-05-12,Jason Roy,BRSABV Ekana Cricket Stadium,0,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,bat,Punjab Kings,wickets,6,N,,Sundaram Ravi,VK Sharma,2018
+336573,Sharjah,2018-05-14,Deepak Chahar,Sharjah Cricket Stadium,0,Punjab Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Punjab Kings,wickets,7,N,,CB Gaffaney,VK Sharma,2018
+336562,Abu Dhabi,2018-05-15,Ruturaj Gaikwad,Sheikh Zayed Stadium,0,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,field,Mumbai Indians,runs,35,N,,S Ravi,CB Gaffaney,2018
+336594,Hyderabad,2018-05-16,Glenn Maxwell,Rajiv Gandhi International Cricket Stadium,0,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,field,Royal Challengers Bangalore,wickets,5,N,,K Ananthapadmanabhan,CB Gaffaney,2018
+336580,Hyderabad,2018-05-17,Harbhajan Singh,Rajiv Gandhi International Cricket Stadium,0,Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Chennai Super Kings,wickets,2,N,,AK Chaudhary,Nitin Menon,2018
+336602,Mohali,2018-05-18,Sunil Narine,Punjab Cricket Association IS Bindra Stadium,0,Chennai Super Kings,Punjab Kings,Chennai Super Kings,bat,Punjab Kings,runs,25,N,,Ian Gould,Rod Tucker,2018
+336572,Chennai,2018-05-19,Lasith Malinga,MA Chidambaram Stadium,0,Delhi Capitals,Rajasthan Royals,Delhi Capitals,bat,Delhi Capitals,runs,51,N,,Nitin Menon,CB Gaffaney,2018
+336559,Delhi,2018-05-20,Jos Buttler,Feroz Shah Kotla,0,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,field,Delhi Capitals,runs,35,N,,Ian Gould,VK Sharma,2018
+336596,Mohali,2018-05-21,Washington Sundar,Punjab Cricket Association IS Bindra Stadium,0,Rajasthan Royals,Delhi Capitals,Rajasthan Royals,bat,Rajasthan Royals,runs,48,N,,Ian Gould,Sundaram Ravi,2018
+336575,Abu Dhabi,2018-05-23,Rashid Khan,Sheikh Zayed Stadium,0,Mumbai Indians,Punjab Kings,Mumbai Indians,bat,Mumbai Indians,runs,59,N,,AK Chaudhary,Ian Gould,2018
+336589,Lucknow,2018-05-24,Kagiso Rabada,BRSABV Ekana Cricket Stadium,0,Royal Challengers Bangalore,Punjab Kings,Royal Challengers Bangalore,field,Royal Challengers Bangalore,wickets,10,N,,Kumar Dharmasena,CB Gaffaney,2018
+336574,Abu Dhabi,2018-05-25,Glenn Maxwell,Sheikh Zayed Stadium,0,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,bat,Rajasthan Royals,wickets,7,N,,Paul Reiffel,K Ananthapadmanabhan,2018
+336566,Hyderabad,2018-05-26,Marco Jansen,Rajiv Gandhi International Cricket Stadium,0,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,bat,Rajasthan Royals,wickets,4,N,,VK Sharma,K Ananthapadmanabhan,2018
+336648,Chennai,2019-03-22,Sanju Samson,MA Chidambaram Stadium,0,Punjab Kings,Royal Challengers Bangalore,Punjab Kings,field,Punjab Kings,runs,13,N,,CB Gaffaney,AK Chaudhary,2019
+336643,Jaipur,2019-03-23,Deepak Chahar,Sawai Mansingh Stadium,0,Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,runs,56,N,,AK Chaudhary,Sundaram Ravi,2019
+336646,Mohali,2019-03-24,Jasprit Bumrah,Punjab Cricket Association IS Bindra Stadium,0,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,field,Kolkata Knight Riders,wickets,4,N,,Kumar Dharmasena,Ian Gould,2019
+336663,Jaipur,2019-03-25,Suresh Raina,Sawai Mansingh Stadium,0,Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians,bat,Sunrisers Hyderabad,wickets,7,N,,Rod Tucker,CB Gaffaney,2019
+336637,Abu Dhabi,2019-03-26,Rashid Khan,Sheikh Zayed Stadium,0,Rajasthan Royals,Punjab Kings,Rajasthan Royals,field,Rajasthan Royals,runs,39,N,,Nitin Menon,S Ravi,2019
+336624,Jaipur,2019-03-27,Glenn Maxwell,Sawai Mansingh Stadium,0,Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,runs,18,N,,K Ananthapadmanabhan,Paul Reiffel,2019
+336612,Delhi,2019-03-28,Virat Kohli,Feroz Shah Kotla,0,Delhi Capitals,Punjab Kings,Punjab Kings,field,Punjab Kings,runs,21,N,,K Ananthapadmanabhan,Ian Gould,2019
+336647,Dubai,2019-03-29,Nicholas Pooran,Dubai International Cricket Stadium,0,Delhi Capitals,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Delhi Capitals,wickets,6,N,,Paul Reiffel,Kumar Dharmasena,2019
+336620,Delhi,2019-03-30,Washington Sundar,Feroz Shah Kotla,0,Mumbai Indians,Chennai Super Kings,Mumbai Indians,field,Chennai Super Kings,runs,68,N,,Nitin Menon,K Ananthapadmanabhan,2019
+336625,Ahmedabad,2019-03-31,Sanju Samson,Sardar Patel Stadium,0,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,bat,Sunrisers Hyderabad,wickets,5,N,,CB Gaffaney,K Ananthapadmanabhan,2019
+336644,Dubai,2019-04-01,Andre Russell,Dubai International Cricket Stadium,0,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,bat,Kolkata Knight Riders,runs,34,N,,Sundaram Ravi,Ian Gould,2019
+336616,Visakhapatnam,2019-04-03,Jos Buttler,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Punjab Kings,Kolkata Knight Riders,Punjab Kings,bat,Punjab Kings,runs,44,N,,Ian Gould,CB Gaffaney,2019
+336640,Abu Dhabi,2019-04-04,Ravindra Jadeja,Sheikh Zayed Stadium,0,Rajasthan Royals,Delhi Capitals,Rajasthan Royals,bat,Rajasthan Royals,wickets,6,N,,Nitin Menon,Paul Reiffel,2019
+336627,Dubai,2019-04-05,Shane Watson,Dubai International Cricket Stadium,0,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,bat,Sunrisers Hyderabad,wickets,5,N,,Paul Reiffel,AK Chaudhary,2019
+336611,Ahmedabad,2019-04-06,Faf du Plessis,Sardar Patel Stadium,0,Kolkata Knight Riders,Delhi Capitals,Kolkata Knight Riders,field,Kolkata Knight Riders,runs,8,N,,CB Gaffaney,Paul Reiffel,2019
+336614,Pune,2019-04-07,Deepak Chahar,Maharashtra Cricket Association Stadium,0,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,runs,57,N,,AK Chaudhary,CB Gaffaney,2019
+336641,Dharamsala,2019-04-08,Rishabh Pant,HPCA Stadium,0,Delhi Capitals,Mumbai Indians,Mumbai Indians,bat,Delhi Capitals,wickets,8,N,,Nitin Menon,Ian Gould,2019
+336656,Ahmedabad,2019-04-09,Tim David,Narendra Modi Stadium,0,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,wickets,4,N,,Nitin Menon,S Ravi,2019
+336622,Kolkata,2019-04-11,Tim David,Eden Gardens,0,Punjab Kings,Chennai Super Kings,Punjab Kings,bat,Chennai Super Kings,runs,47,N,,CB Gaffaney,Ian Gould,2019
+336633,Chennai,2019-04-12,Yuzvendra Chahal,MA Chidambaram Stadium,0,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,wickets,7,N,,CB Gaffaney,Rod Tucker,2019
+336658,Ahmedabad,2019-04-13,Cameron Green,Narendra Modi Stadium,0,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,field,Mumbai Indians,wickets,10,N,,Paul Reiffel,Rod Tucker,2019
+336638,Dharamsala,2019-04-14,Yuzvendra Chahal,HPCA Stadium,0,Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians,bat,Mumbai Indians,wickets,9,N,,CB Gaffaney,Ian Gould,2019
+336651,Abu Dhabi,2019-04-15,Tim David,Sheikh Zayed Stadium,0,Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings,field,Chennai Super Kings,runs,26,N,,CB Gaffaney,S Ravi,2019
+336662,Hyderabad,2019-04-16,AB de Villiers,Rajiv Gandhi International Cricket Stadium,0,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,bat,Chennai Super Kings,runs,32,N,,K Ananthapadmanabhan,AK Chaudhary,2019
+336621,Bengaluru,2019-04-17,Rohit Sharma,M. Chinnaswamy Stadium,0,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,bat,Sunrisers Hyderabad,runs,16,N,,CB Gaffaney,VK Sharma,2019
+336615,Mohali,2019-04-18,Ruturaj Gaikwad,Punjab Cricket Association IS Bindra Stadium,0,Mumbai Indians,Delhi Capitals,Delhi Capitals,bat,Delhi Capitals,runs,19,N,,Ian Gould,CB Gaffaney,2019
+336628,Dharamsala,2019-04-19,Washington Sundar,HPCA Stadium,0,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,bat,Kolkata Knight Riders,runs,76,N,,Nitin Menon,K Ananthapadmanabhan,2019
+336632,Lucknow,2019-04-20,Chris Gayle,BRSABV Ekana Cricket Stadium,0,Sunrisers Hyderabad,Punjab Kings,Punjab Kings,field,Punjab Kings,runs,82,N,,Nitin Menon,Paul Reiffel,2019
+336650,Ahmedabad,2019-04-21,Suresh Raina,Narendra Modi Stadium,0,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,bat,Mumbai Indians,wickets,10,N,,S Ravi,VK Sharma,2019
+336617,Chennai,2019-04-22,Ruturaj Gaikwad,MA Chidambaram Stadium,0,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,field,Kolkata Knight Riders,runs,23,N,,Sundaram Ravi,Nitin Menon,2019
+336626,Mohali,2019-04-25,Ruturaj Gaikwad,Punjab Cricket Association IS Bindra Stadium,0,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,field,Rajasthan Royals,wickets,7,N,,S Ravi,VK Sharma,2019
+336619,Bengaluru,2019-04-26,Jason Roy,M. Chinnaswamy Stadium,0,Rajasthan Royals,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,runs,39,N,,CB Gaffaney,Nitin Menon,2019
+336629,Ahmedabad,2019-04-27,Rashid Khan,Narendra Modi Stadium,0,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,bat,Delhi Capitals,runs,24,N,,Sundaram Ravi,K Ananthapadmanabhan,2019
+336610,Jaipur,2019-04-28,Glenn Maxwell,Sawai Mansingh Stadium,0,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,bat,Kolkata Knight Riders,wickets,1,N,,Kumar Dharmasena,AK Chaudhary,2019
+336623,Chennai,2019-04-29,Rashid Khan,MA Chidambaram Stadium,0,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,bat,Kolkata Knight Riders,runs,67,N,,VK Sharma,K Ananthapadmanabhan,2019
+336660,Delhi,2019-04-30,Trent Boult,Arun Jaitley Stadium,0,Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Punjab Kings,wickets,4,N,,Sundaram Ravi,Ian Gould,2019
+336657,Kolkata,2019-05-02,MS Dhoni,Eden Gardens,0,Chennai Super Kings,Punjab Kings,Chennai Super Kings,field,Punjab Kings,wickets,1,N,,Kumar Dharmasena,Paul Reiffel,2019
+336665,Delhi,2019-05-03,Rishabh Pant,Feroz Shah Kotla,0,Chennai Super Kings,Delhi Capitals,Chennai Super Kings,field,Delhi Capitals,wickets,2,N,,Rod Tucker,Kumar Dharmasena,2019
+336636,Jaipur,2019-05-04,Jason Roy,Sawai Mansingh Stadium,0,Punjab Kings,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,wickets,1,N,,Ian Gould,Paul Reiffel,2019
+336664,Kolkata,2019-05-06,Glenn Maxwell,Eden Gardens,0,Punjab Kings,Delhi Capitals,Punjab Kings,field,Delhi Capitals,runs,6,N,,CB Gaffaney,Sundaram Ravi,2019
+336649,Pune,2019-05-07,Faf du Plessis,Maharashtra Cricket Association Stadium,0,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,bat,Mumbai Indians,runs,17,N,,Kumar Dharmasena,Sundaram Ravi,2019
+336631,Jaipur,2019-05-08,Yuzvendra Chahal,Sawai Mansingh Stadium,0,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Mumbai Indians,wickets,8,N,,AK Chaudhary,Sundaram Ravi,2019
+336618,Ahmedabad,2019-05-09,Yuzvendra Chahal,Sardar Patel Stadium,0,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Rajasthan Royals,wickets,8,N,,Paul Reiffel,S Ravi,2019
+336661,Mumbai,2019-05-10,Shane Watson,Wankhede Stadium,0,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,runs,35,N,,Sundaram Ravi,VK Sharma,2019
+336659,Hyderabad,2019-05-11,Washington Sundar,Rajiv Gandhi International Cricket Stadium,0,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,field,Sunrisers Hyderabad,runs,12,N,,CB Gaffaney,Rod Tucker,2019
+336630,Sharjah,2019-05-12,Yusuf Pathan,Sharjah Cricket Stadium,0,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,runs,85,N,,CB Gaffaney,Ian Gould,2019
+336652,Ahmedabad,2019-05-14,David Warner,Sardar Patel Stadium,0,Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,wickets,7,N,,Rod Tucker,Ian Gould,2019
+336613,Sharjah,2019-05-15,Ravindra Jadeja,Sharjah Cricket Stadium,0,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,field,Royal Challengers Bangalore,runs,37,N,,K Ananthapadmanabhan,Ian Gould,2019
+336654,Dharamsala,2019-05-17,Dwayne Bravo,HPCA Stadium,0,Delhi Capitals,Chennai Super Kings,Chennai Super Kings,field,Delhi Capitals,wickets,10,N,,VK Sharma,S Ravi,2019
+336635,Delhi,2019-05-18,AB de Villiers,Arun Jaitley Stadium,0,Mumbai Indians,Rajasthan Royals,Mumbai Indians,bat,Mumbai Indians,wickets,6,N,,Ian Gould,Rod Tucker,2019
+336655,Ahmedabad,2019-05-19,Jasprit Bumrah,Sardar Patel Stadium,0,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,field,Chennai Super Kings,runs,22,N,,S Ravi,K Ananthapadmanabhan,2019
+336645,Bengaluru,2019-05-21,Rishabh Pant,M. Chinnaswamy Stadium,0,Punjab Kings,Rajasthan Royals,Punjab Kings,bat,Punjab Kings,wickets,1,N,,Paul Reiffel,CB Gaffaney,2019
+336639,Mumbai,2019-05-23,Sanju Samson,Wankhede Stadium,0,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,bat,Kolkata Knight Riders,wickets,6,N,,CB Gaffaney,K Ananthapadmanabhan,2019
+336642,Hyderabad,2019-05-24,Yusuf Pathan,Rajiv Gandhi International Cricket Stadium,0,Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,field,Royal Challengers Bangalore,runs,3,N,,CB Gaffaney,Kumar Dharmasena,2019
+336653,Mumbai,2019-05-25,Ravindra Jadeja,Wankhede Stadium,0,Royal Challengers Bangalore,Punjab Kings,Punjab Kings,bat,Royal Challengers Bangalore,runs,8,N,,Ian Gould,Rod Tucker,2019
+336634,Bengaluru,2019-05-26,Tim David,M. Chinnaswamy Stadium,0,Mumbai Indians,Punjab Kings,Mumbai Indians,bat,Punjab Kings,runs,55,N,,Kumar Dharmasena,Paul Reiffel,2019
+336712,Pune,2020-03-23,Cameron Green,Maharashtra Cricket Association Stadium,0,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Kolkata Knight Riders,runs,30,N,,Nitin Menon,Ian Gould,2020
+336666,Visakhapatnam,2020-03-24,Hardik Pandya,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,wickets,3,N,,Rod Tucker,CB Gaffaney,2020
+336701,Hyderabad,2020-03-25,Ravindra Jadeja,Rajiv Gandhi International Cricket Stadium,0,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,bat,Chennai Super Kings,runs,39,N,,K Ananthapadmanabhan,Paul Reiffel,2020
+336691,Mohali,2020-03-26,Ravindra Jadeja,Punjab Cricket Association IS Bindra Stadium,0,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,bat,Delhi Capitals,wickets,4,N,,Sundaram Ravi,VK Sharma,2020
+336718,Bengaluru,2020-03-27,Rishabh Pant,M. Chinnaswamy Stadium,0,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,bat,Rajasthan Royals,runs,49,N,,CB Gaffaney,Sundaram Ravi,2020
+336668,Bengaluru,2020-03-28,Andre Russell,M. Chinnaswamy Stadium,0,Punjab Kings,Chennai Super Kings,Chennai Super Kings,bat,Punjab Kings,wickets,2,N,,Nitin Menon,S Ravi,2020
+336670,Chennai,2020-03-29,Cameron Green,MA Chidambaram Stadium,0,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,wickets,8,N,,AK Chaudhary,VK Sharma,2020
+336685,Pune,2020-03-30,Trent Boult,Maharashtra Cricket Association Stadium,0,Chennai Super Kings,Delhi Capitals,Delhi Capitals,bat,Delhi Capitals,runs,36,N,,S Ravi,K Ananthapadmanabhan,2020
+336713,Dubai,2020-03-31,Washington Sundar,Dubai International Cricket Stadium,0,Royal Challengers Bangalore,Punjab Kings,Punjab Kings,field,Royal Challengers Bangalore,wickets,8,N,,S Ravi,AK Chaudhary,2020
+336707,Hyderabad,2020-04-01,Hardik Pandya,Rajiv Gandhi International Cricket Stadium,0,Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Sunrisers Hyderabad,wickets,9,N,,Rod Tucker,Sundaram Ravi,2020
+336700,Kolkata,2020-04-02,Mitchell Starc,Eden Gardens,0,Punjab Kings,Delhi Capitals,Delhi Capitals,bat,Delhi Capitals,runs,4,N,,K Ananthapadmanabhan,Nitin Menon,2020
+336695,Abu Dhabi,2020-04-03,Ruturaj Gaikwad,Sheikh Zayed Stadium,0,Rajasthan Royals,Delhi Capitals,Delhi Capitals,field,Rajasthan Royals,runs,71,N,,Nitin Menon,Paul Reiffel,2020
+336674,Kolkata,2020-04-04,Andre Russell,Eden Gardens,0,Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings,field,Chennai Super Kings,wickets,1,N,,AK Chaudhary,Nitin Menon,2020
+336711,Delhi,2020-04-05,Shubman Gill,Feroz Shah Kotla,0,Delhi Capitals,Punjab Kings,Punjab Kings,bat,Delhi Capitals,wickets,6,N,,CB Gaffaney,Kumar Dharmasena,2020
+336696,Visakhapatnam,2020-04-06,Yuzvendra Chahal,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Mumbai Indians,Delhi Capitals,Delhi Capitals,field,Mumbai Indians,wickets,4,N,,AK Chaudhary,Sundaram Ravi,2020
+336719,Pune,2020-04-07,Jason Roy,Maharashtra Cricket Association Stadium,0,Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,field,Delhi Capitals,runs,31,N,,Rod Tucker,Sundaram Ravi,2020
+336717,Bengaluru,2020-04-08,Tim David,M. Chinnaswamy Stadium,0,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,bat,Sunrisers Hyderabad,wickets,6,N,,S Ravi,Sundaram Ravi,2020
+336690,Sharjah,2020-04-09,Yusuf Pathan,Sharjah Cricket Stadium,0,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,field,Chennai Super Kings,runs,58,N,,Sundaram Ravi,Rod Tucker,2020
+336669,Delhi,2020-04-10,MS Dhoni,Feroz Shah Kotla,0,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,field,Mumbai Indians,runs,57,N,,AK Chaudhary,Nitin Menon,2020
+336678,Pune,2020-04-11,Rohit Sharma,Maharashtra Cricket Association Stadium,0,Mumbai Indians,Rajasthan Royals,Mumbai Indians,field,Mumbai Indians,runs,56,N,,Sundaram Ravi,Ian Gould,2020
+336709,Mohali,2020-04-12,Mitchell Starc,Punjab Cricket Association IS Bindra Stadium,0,Mumbai Indians,Punjab Kings,Punjab Kings,field,Mumbai Indians,runs,41,N,,Nitin Menon,VK Sharma,2020
+336705,Chennai,2020-04-13,MS Dhoni,MA Chidambaram Stadium,0,Chennai Super Kings,Punjab Kings,Punjab Kings,field,Chennai Super Kings,runs,70,N,,CB Gaffaney,K Ananthapadmanabhan,2020
+336703,Kolkata,2020-04-14,Washington Sundar,Eden Gardens,0,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,wickets,2,N,,S Ravi,Ian Gould,2020
+336706,Mumbai,2020-04-15,Virat Kohli,Wankhede Stadium,0,Punjab Kings,Rajasthan Royals,Punjab Kings,bat,Rajasthan Royals,wickets,4,N,,Kumar Dharmasena,CB Gaffaney,2020
+336710,Visakhapatnam,2020-04-16,Sunil Narine,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders,field,Kolkata Knight Riders,wickets,9,N,,VK Sharma,Ian Gould,2020
+336679,Kolkata,2020-04-17,Cameron Green,Eden Gardens,0,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,bat,Mumbai Indians,wickets,5,N,,Nitin Menon,Rod Tucker,2020
+336687,Mumbai,2020-04-18,Rishabh Pant,Wankhede Stadium,0,Punjab Kings,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,wickets,2,N,,Ian Gould,Nitin Menon,2020
+336672,Dharamsala,2020-04-19,Ruturaj Gaikwad,HPCA Stadium,0,Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore,field,Mumbai Indians,runs,52,N,,CB Gaffaney,S Ravi,2020
+336699,Bengaluru,2020-04-20,Cameron Green,M. Chinnaswamy Stadium,0,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,field,Sunrisers Hyderabad,runs,34,N,,CB Gaffaney,Kumar Dharmasena,2020
+336697,Mumbai,2020-04-21,Glenn Maxwell,Wankhede Stadium,0,Punjab Kings,Sunrisers Hyderabad,Punjab Kings,bat,Punjab Kings,runs,67,N,,Kumar Dharmasena,Sundaram Ravi,2020
+336683,Mumbai,2020-04-22,Jasprit Bumrah,Wankhede Stadium,0,Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad,field,Sunrisers Hyderabad,runs,10,N,,Ian Gould,Rod Tucker,2020
+336681,Sharjah,2020-04-24,Rohit Sharma,Sharjah Cricket Stadium,0,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,bat,Chennai Super Kings,runs,63,N,,Kumar Dharmasena,AK Chaudhary,2020
+336702,Kolkata,2020-04-26,KL Rahul,Eden Gardens,0,Delhi Capitals,Royal Challengers Bangalore,Delhi Capitals,bat,Delhi Capitals,runs,16,N,,CB Gaffaney,AK Chaudhary,2020
+336694,Dubai,2020-04-27,Mitchell Starc,Dubai International Cricket Stadium,0,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,bat,Kolkata Knight Riders,wickets,1,N,,Ian Gould,Nitin Menon,2020
+336720,Kolkata,2020-04-28,AB de Villiers,Eden Gardens,0,Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad,bat,Punjab Kings,wickets,8,N,,Paul Reiffel,S Ravi,2020
+336671,Jaipur,2020-04-30,Dwayne Bravo,Sawai Mansingh Stadium,0,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,field,Sunrisers Hyderabad,runs,17,N,,Ian Gould,VK Sharma,2020
+336676,Dharamsala,2020-05-01,KL Rahul,HPCA Stadium,0,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,bat,Kolkata Knight Riders,runs,65,N,,K Ananthapadmanabhan,CB Gaffaney,2020
+336714,Dharamsala,2020-05-02,MS Dhoni,HPCA Stadium,0,Delhi Capitals,Chennai Super Kings,Delhi Capitals,field,Delhi Capitals,runs,74,N,,Rod Tucker,AK Chaudhary,2020
+336684,Abu Dhabi,2020-05-05,Sanju Samson,Sheikh Zayed Stadium,0,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Rajasthan Royals,runs,51,N,,Paul Reiffel,Ian Gould,2020
+336693,Visakhapatnam,2020-05-06,Harbhajan Singh,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,bat,Rajasthan Royals,runs,48,N,,K Ananthapadmanabhan,VK Sharma,2020
+336692,Visakhapatnam,2020-05-08,Washington Sundar,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,runs,90,N,,Sundaram Ravi,Rod Tucker,2020
+336677,Sharjah,2020-05-09,Chris Gayle,Sharjah Cricket Stadium,0,Rajasthan Royals,Punjab Kings,Punjab Kings,bat,Rajasthan Royals,runs,81,N,,Paul Reiffel,Sundaram Ravi,2020
+336698,Mohali,2020-05-11,Devon Conway,Punjab Cricket Association IS Bindra Stadium,0,Delhi Capitals,Rajasthan Royals,Delhi Capitals,field,Delhi Capitals,runs,23,N,,Kumar Dharmasena,K Ananthapadmanabhan,2020
+336715,Chennai,2020-05-12,Pat Cummins,MA Chidambaram Stadium,0,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,bat,Sunrisers Hyderabad,wickets,7,N,,AK Chaudhary,Kumar Dharmasena,2020
+336682,Hyderabad,2020-05-13,Kagiso Rabada,Rajiv Gandhi International Cricket Stadium,0,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,field,Mumbai Indians,runs,65,N,,AK Chaudhary,S Ravi,2020
+336667,Jaipur,2020-05-14,Ruturaj Gaikwad,Sawai Mansingh Stadium,0,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,bat,Kolkata Knight Riders,wickets,3,N,,S Ravi,Ian Gould,2020
+336673,Mohali,2020-05-15,Virat Kohli,Punjab Cricket Association IS Bindra Stadium,0,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,bat,Kolkata Knight Riders,runs,43,N,,Paul Reiffel,AK Chaudhary,2020
+336689,Visakhapatnam,2020-05-16,Shane Watson,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Punjab Kings,Kolkata Knight Riders,Punjab Kings,bat,Punjab Kings,runs,79,N,,Kumar Dharmasena,Sundaram Ravi,2020
+336688,Dubai,2020-05-18,Faf du Plessis,Dubai International Cricket Stadium,0,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,wickets,7,N,,AK Chaudhary,CB Gaffaney,2020
+336680,Pune,2020-05-19,Chris Gayle,Maharashtra Cricket Association Stadium,0,Delhi Capitals,Mumbai Indians,Mumbai Indians,bat,Delhi Capitals,runs,46,N,,Nitin Menon,CB Gaffaney,2020
+336721,Dharamsala,2020-05-20,Yuzvendra Chahal,HPCA Stadium,0,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Delhi Capitals,runs,68,N,,Kumar Dharmasena,AK Chaudhary,2020
+336686,Hyderabad,2020-05-21,Shubman Gill,Rajiv Gandhi International Cricket Stadium,0,Punjab Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,runs,8,N,,Ian Gould,Rod Tucker,2020
+336675,Chennai,2020-05-22,Hardik Pandya,MA Chidambaram Stadium,0,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,bat,Chennai Super Kings,wickets,6,N,,Ian Gould,K Ananthapadmanabhan,2020
+336704,Kolkata,2020-05-23,Lasith Malinga,Eden Gardens,0,Chennai Super Kings,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,runs,58,N,,CB Gaffaney,AK Chaudhary,2020
+336716,Chennai,2020-05-24,Shubman Gill,MA Chidambaram Stadium,0,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,runs,16,N,,VK Sharma,Nitin Menon,2020
+336708,Dharamsala,2020-05-26,Devon Conway,HPCA Stadium,0,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Mumbai Indians,runs,36,N,,Nitin Menon,VK Sharma,2020
+336766,Jaipur,2021-03-23,Quinton de Kock,Sawai Mansingh Stadium,0,Rajasthan Royals,Royal Challengers Bangalore,Rajasthan Royals,bat,Rajasthan Royals,wickets,1,N,,Kumar Dharmasena,VK Sharma,2021
+336764,Sharjah,2021-03-24,Cameron Green,Sharjah Cricket Stadium,0,Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,wickets,7,N,,CB Gaffaney,Nitin Menon,2021
+336745,Abu Dhabi,2021-03-25,Andre Russell,Sheikh Zayed Stadium,0,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,bat,Mumbai Indians,runs,24,N,,K Ananthapadmanabhan,AK Chaudhary,2021
+336762,Visakhapatnam,2021-03-26,Rishabh Pant,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,bat,Kolkata Knight Riders,runs,17,N,,S Ravi,Nitin Menon,2021
+336752,Mumbai,2021-03-27,Deepak Chahar,Wankhede Stadium,0,Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad,bat,Mumbai Indians,runs,87,N,,Kumar Dharmasena,Paul Reiffel,2021
+336735,Sharjah,2021-03-28,Sunil Narine,Sharjah Cricket Stadium,0,Chennai Super Kings,Delhi Capitals,Chennai Super Kings,field,Chennai Super Kings,runs,7,N,,CB Gaffaney,Kumar Dharmasena,2021
+336776,Ahmedabad,2021-03-29,Rashid Khan,Sardar Patel Stadium,0,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,field,Rajasthan Royals,wickets,4,N,,Nitin Menon,Sundaram Ravi,2021
+336750,Delhi,2021-03-30,Rishabh Pant,Arun Jaitley Stadium,0,Delhi Capitals,Punjab Kings,Punjab Kings,field,Delhi Capitals,runs,18,N,,Sundaram Ravi,AK Chaudhary,2021
+336758,Kolkata,2021-03-31,Tim David,Eden Gardens,0,Chennai Super Kings,Punjab Kings,Punjab Kings,bat,Chennai Super Kings,wickets,10,N,,Kumar Dharmasena,S Ravi,2021
+336742,Chennai,2021-04-01,Deepak Chahar,MA Chidambaram Stadium,0,Punjab Kings,Delhi Capitals,Punjab Kings,field,Delhi Capitals,runs,73,N,,Kumar Dharmasena,S Ravi,2021
+336724,Ahmedabad,2021-04-03,Washington Sundar,Narendra Modi Stadium,0,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Mumbai Indians,wickets,5,N,,Paul Reiffel,CB Gaffaney,2021
+336723,Chennai,2021-04-04,Rishabh Pant,MA Chidambaram Stadium,0,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,bat,Mumbai Indians,runs,74,N,,Paul Reiffel,Nitin Menon,2021
+336728,Chennai,2021-04-05,KL Rahul,MA Chidambaram Stadium,0,Punjab Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,wickets,3,N,,Nitin Menon,AK Chaudhary,2021
+336733,Dubai,2021-04-06,Trent Boult,Dubai International Cricket Stadium,0,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Kolkata Knight Riders,wickets,3,N,,Sundaram Ravi,CB Gaffaney,2021
+336767,Dharamsala,2021-04-07,Washington Sundar,HPCA Stadium,0,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,runs,27,N,,Kumar Dharmasena,Paul Reiffel,2021
+336749,Abu Dhabi,2021-04-08,Dwayne Bravo,Sheikh Zayed Stadium,0,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,bat,Delhi Capitals,wickets,9,N,,Kumar Dharmasena,K Ananthapadmanabhan,2021
+336746,Mumbai,2021-04-09,Ravindra Jadeja,Wankhede Stadium,0,Delhi Capitals,Mumbai Indians,Delhi Capitals,bat,Delhi Capitals,runs,70,N,,Rod Tucker,Sundaram Ravi,2021
+336727,Ahmedabad,2021-04-13,MS Dhoni,Narendra Modi Stadium,0,Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore,bat,Rajasthan Royals,runs,75,N,,Rod Tucker,Paul Reiffel,2021
+336739,Dharamsala,2021-04-14,Rashid Khan,HPCA Stadium,0,Mumbai Indians,Rajasthan Royals,Mumbai Indians,bat,Mumbai Indians,runs,65,N,,Rod Tucker,Kumar Dharmasena,2021
+336757,Mohali,2021-04-15,David Warner,Punjab Cricket Association IS Bindra Stadium,0,Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,runs,18,N,,Rod Tucker,Ian Gould,2021
+336761,Pune,2021-04-16,AB de Villiers,Maharashtra Cricket Association Stadium,0,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,bat,Mumbai Indians,runs,85,N,,Paul Reiffel,Rod Tucker,2021
+336756,Chennai,2021-04-17,Faf du Plessis,MA Chidambaram Stadium,0,Delhi Capitals,Royal Challengers Bangalore,Delhi Capitals,field,Royal Challengers Bangalore,runs,10,N,,CB Gaffaney,K Ananthapadmanabhan,2021
+336763,Visakhapatnam,2021-04-19,Virat Kohli,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,runs,30,N,,S Ravi,Sundaram Ravi,2021
+336775,Delhi,2021-04-20,Kagiso Rabada,Arun Jaitley Stadium,0,Mumbai Indians,Delhi Capitals,Mumbai Indians,bat,Mumbai Indians,wickets,9,N,,VK Sharma,Kumar Dharmasena,2021
+336777,Mohali,2021-04-21,Shane Watson,Punjab Cricket Association IS Bindra Stadium,0,Delhi Capitals,Chennai Super Kings,Chennai Super Kings,field,Delhi Capitals,wickets,5,N,,S Ravi,Kumar Dharmasena,2021
+336741,Visakhapatnam,2021-04-22,MS Dhoni,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,bat,Rajasthan Royals,wickets,7,N,,Rod Tucker,K Ananthapadmanabhan,2021
+336759,Dharamsala,2021-04-23,Andre Russell,HPCA Stadium,0,Punjab Kings,Kolkata Knight Riders,Punjab Kings,bat,Kolkata Knight Riders,wickets,10,N,,K Ananthapadmanabhan,VK Sharma,2021
+336732,Visakhapatnam,2021-04-24,Rohit Sharma,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Kolkata Knight Riders,Punjab Kings,Punjab Kings,field,Punjab Kings,wickets,4,N,,VK Sharma,K Ananthapadmanabhan,2021
+336730,Mumbai,2021-04-25,Virat Kohli,Wankhede Stadium,0,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,wickets,8,N,,Paul Reiffel,VK Sharma,2021
+336769,Kolkata,2021-04-26,Shubman Gill,Eden Gardens,0,Mumbai Indians,Punjab Kings,Mumbai Indians,bat,Mumbai Indians,runs,16,N,,CB Gaffaney,S Ravi,2021
+336755,Jaipur,2021-04-27,Chris Gayle,Sawai Mansingh Stadium,0,Punjab Kings,Mumbai Indians,Punjab Kings,field,Mumbai Indians,runs,25,N,,VK Sharma,S Ravi,2021
+336734,Delhi,2021-04-28,Rohit Sharma,Feroz Shah Kotla,0,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,field,Kolkata Knight Riders,wickets,8,N,,Paul Reiffel,AK Chaudhary,2021
+336768,Visakhapatnam,2021-04-29,AB de Villiers,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,field,Sunrisers Hyderabad,runs,14,N,,Kumar Dharmasena,Ian Gould,2021
+336760,Dharamsala,2021-04-30,Virat Kohli,HPCA Stadium,0,Rajasthan Royals,Delhi Capitals,Rajasthan Royals,field,Delhi Capitals,runs,84,N,,S Ravi,Kumar Dharmasena,2021
+336726,Kolkata,2021-05-01,Deepak Chahar,Eden Gardens,0,Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings,field,Royal Challengers Bangalore,wickets,1,N,,Ian Gould,Kumar Dharmasena,2021
+336754,Bengaluru,2021-05-02,Ravindra Jadeja,M. Chinnaswamy Stadium,0,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,bat,Mumbai Indians,runs,26,N,,AK Chaudhary,Rod Tucker,2021
+336771,Ahmedabad,2021-05-04,AB de Villiers,Narendra Modi Stadium,0,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,field,Kolkata Knight Riders,runs,55,N,,Nitin Menon,K Ananthapadmanabhan,2021
+336725,Lucknow,2021-05-05,Deepak Chahar,BRSABV Ekana Cricket Stadium,0,Royal Challengers Bangalore,Delhi Capitals,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,runs,80,N,,AK Chaudhary,Paul Reiffel,2021
+336774,Sharjah,2021-05-06,Cameron Green,Sharjah Cricket Stadium,0,Rajasthan Royals,Punjab Kings,Punjab Kings,bat,Punjab Kings,wickets,10,N,,Kumar Dharmasena,Nitin Menon,2021
+336731,Mohali,2021-05-07,Tim David,Punjab Cricket Association IS Bindra Stadium,0,Royal Challengers Bangalore,Punjab Kings,Royal Challengers Bangalore,field,Punjab Kings,runs,81,N,,Rod Tucker,K Ananthapadmanabhan,2021
+336765,Visakhapatnam,2021-05-08,Jos Buttler,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,wickets,2,N,,S Ravi,Paul Reiffel,2021
+336722,Dubai,2021-05-09,Glenn Maxwell,Dubai International Cricket Stadium,0,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,bat,Kolkata Knight Riders,runs,68,N,,Rod Tucker,K Ananthapadmanabhan,2021
+336753,Dubai,2021-05-10,Kagiso Rabada,Dubai International Cricket Stadium,0,Punjab Kings,Rajasthan Royals,Punjab Kings,field,Punjab Kings,runs,10,N,,Kumar Dharmasena,VK Sharma,2021
+336773,Chennai,2021-05-11,MS Dhoni,MA Chidambaram Stadium,0,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,runs,78,N,,Nitin Menon,AK Chaudhary,2021
+336772,Ahmedabad,2021-05-15,MS Dhoni,Narendra Modi Stadium,0,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,runs,17,N,,AK Chaudhary,Sundaram Ravi,2021
+336738,Pune,2021-05-16,Pat Cummins,Maharashtra Cricket Association Stadium,0,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,field,Rajasthan Royals,runs,39,N,,Nitin Menon,AK Chaudhary,2021
+336770,Abu Dhabi,2021-05-17,Ruturaj Gaikwad,Sheikh Zayed Stadium,0,Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders,field,Royal Challengers Bangalore,wickets,10,N,,AK Chaudhary,Nitin Menon,2021
+336729,Sharjah,2021-05-18,Pat Cummins,Sharjah Cricket Stadium,0,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,field,Mumbai Indians,runs,46,N,,Kumar Dharmasena,K Ananthapadmanabhan,2021
+336748,Bengaluru,2021-05-19,Mitchell Starc,M. Chinnaswamy Stadium,0,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,field,Chennai Super Kings,runs,85,N,,Rod Tucker,S Ravi,2021
+336740,Dubai,2021-05-20,Chris Gayle,Dubai International Cricket Stadium,0,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,bat,Chennai Super Kings,wickets,7,N,,CB Gaffaney,VK Sharma,2021
+336737,Visakhapatnam,2021-05-21,Pat Cummins,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Punjab Kings,Chennai Super Kings,Chennai Super Kings,field,Punjab Kings,runs,34,N,,VK Sharma,AK Chaudhary,2021
+336751,Dharamsala,2021-05-22,Rashid Khan,HPCA Stadium,0,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,field,Rajasthan Royals,wickets,10,N,,VK Sharma,Sundaram Ravi,2021
+336744,Mohali,2021-05-23,KL Rahul,Punjab Cricket Association IS Bindra Stadium,0,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,runs,67,N,,Paul Reiffel,Sundaram Ravi,2021
+336747,Visakhapatnam,2021-05-24,Sanju Samson,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,wickets,7,N,,CB Gaffaney,S Ravi,2021
+336736,Hyderabad,2021-05-25,Chris Gayle,Rajiv Gandhi International Cricket Stadium,0,Sunrisers Hyderabad,Punjab Kings,Punjab Kings,bat,Punjab Kings,wickets,10,N,,AK Chaudhary,Paul Reiffel,2021
+336743,Chennai,2021-05-26,Shane Watson,MA Chidambaram Stadium,0,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,field,Kolkata Knight Riders,runs,82,N,,AK Chaudhary,Sundaram Ravi,2021
+336808,Ahmedabad,2022-03-22,Trent Boult,Narendra Modi Stadium,0,Delhi Capitals,Gujarat Titans,Gujarat Titans,field,Delhi Capitals,runs,42,N,,Rod Tucker,K Ananthapadmanabhan,2022
+336833,Abu Dhabi,2022-03-24,Glenn Maxwell,Sheikh Zayed Stadium,0,Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Punjab Kings,wickets,6,N,,Kumar Dharmasena,Rod Tucker,2022
+336780,Delhi,2022-03-25,Cameron Green,Arun Jaitley Stadium,0,Gujarat Titans,Punjab Kings,Gujarat Titans,field,Punjab Kings,wickets,7,N,,Paul Reiffel,AK Chaudhary,2022
+336810,Dubai,2022-03-26,Devon Conway,Dubai International Cricket Stadium,0,Chennai Super Kings,Gujarat Titans,Chennai Super Kings,field,Chennai Super Kings,runs,54,N,,S Ravi,AK Chaudhary,2022
+336797,Lucknow,2022-03-27,Suresh Raina,BRSABV Ekana Cricket Stadium,0,Punjab Kings,Mumbai Indians,Mumbai Indians,bat,Mumbai Indians,wickets,4,N,,VK Sharma,Sundaram Ravi,2022
+336818,Hyderabad,2022-03-28,Andre Russell,Rajiv Gandhi International Cricket Stadium,0,Delhi Capitals,Lucknow Super Giants,Lucknow Super Giants,field,Delhi Capitals,runs,16,N,,K Ananthapadmanabhan,Ian Gould,2022
+336789,Pune,2022-03-31,David Warner,Maharashtra Cricket Association Stadium,0,Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Chennai Super Kings,runs,87,N,,Kumar Dharmasena,S Ravi,2022
+336809,Bengaluru,2022-04-01,Suresh Raina,M. Chinnaswamy Stadium,0,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,field,Delhi Capitals,wickets,9,N,,CB Gaffaney,Paul Reiffel,2022
+336804,Jaipur,2022-04-02,Andre Russell,Sawai Mansingh Stadium,0,Gujarat Titans,Chennai Super Kings,Chennai Super Kings,field,Gujarat Titans,runs,65,N,,Ian Gould,S Ravi,2022
+336790,Pune,2022-04-03,Ravindra Jadeja,Maharashtra Cricket Association Stadium,0,Punjab Kings,Rajasthan Royals,Punjab Kings,bat,Punjab Kings,runs,29,N,,AK Chaudhary,Rod Tucker,2022
+336786,Jaipur,2022-04-04,Virat Kohli,Sawai Mansingh Stadium,0,Royal Challengers Bangalore,Chennai Super Kings,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,runs,22,N,,VK Sharma,S Ravi,2022
+336788,Bengaluru,2022-04-05,Suresh Raina,M. Chinnaswamy Stadium,0,Delhi Capitals,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Delhi Capitals,runs,36,N,,Kumar Dharmasena,Nitin Menon,2022
+336824,Chennai,2022-04-06,Mitchell Starc,MA Chidambaram Stadium,0,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,field,Kolkata Knight Riders,runs,25,N,,S Ravi,Kumar Dharmasena,2022
+336798,Mumbai,2022-04-07,Cameron Green,Wankhede Stadium,0,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,bat,Kolkata Knight Riders,wickets,6,N,,Nitin Menon,S Ravi,2022
+336831,Abu Dhabi,2022-04-08,KL Rahul,Sheikh Zayed Stadium,0,Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,runs,42,N,,Sundaram Ravi,Kumar Dharmasena,2022
+336834,Visakhapatnam,2022-04-09,Harbhajan Singh,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Mumbai Indians,runs,26,N,,AK Chaudhary,Sundaram Ravi,2022
+336816,Bengaluru,2022-04-10,Jos Buttler,M. Chinnaswamy Stadium,0,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Rajasthan Royals,wickets,9,N,,Sundaram Ravi,Ian Gould,2022
+336832,Dubai,2022-04-11,Pat Cummins,Dubai International Cricket Stadium,0,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,wickets,6,N,,CB Gaffaney,Rod Tucker,2022
+336825,Visakhapatnam,2022-04-12,Ravindra Jadeja,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Punjab Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,runs,9,N,,K Ananthapadmanabhan,CB Gaffaney,2022
+336823,Sharjah,2022-04-13,Harbhajan Singh,Sharjah Cricket Stadium,0,Gujarat Titans,Delhi Capitals,Gujarat Titans,field,Gujarat Titans,runs,20,N,,CB Gaffaney,Nitin Menon,2022
+336827,Kolkata,2022-04-14,Shubman Gill,Eden Gardens,0,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,bat,Rajasthan Royals,runs,28,N,,Rod Tucker,Nitin Menon,2022
+336787,Mumbai,2022-04-15,Sanju Samson,Wankhede Stadium,0,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,field,Rajasthan Royals,runs,74,N,,Rod Tucker,K Ananthapadmanabhan,2022
+336826,Dubai,2022-04-16,Trent Boult,Dubai International Cricket Stadium,0,Royal Challengers Bangalore,Gujarat Titans,Royal Challengers Bangalore,field,Royal Challengers Bangalore,wickets,6,N,,VK Sharma,Nitin Menon,2022
+336792,Delhi,2022-04-17,Rashid Khan,Arun Jaitley Stadium,0,Sunrisers Hyderabad,Gujarat Titans,Gujarat Titans,field,Gujarat Titans,runs,31,N,,Rod Tucker,K Ananthapadmanabhan,2022
+336821,Mohali,2022-04-18,Kagiso Rabada,Punjab Cricket Association IS Bindra Stadium,0,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,runs,26,N,,Kumar Dharmasena,K Ananthapadmanabhan,2022
+336794,Bengaluru,2022-04-19,Harbhajan Singh,M. Chinnaswamy Stadium,0,Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians,field,Sunrisers Hyderabad,runs,15,N,,Rod Tucker,Kumar Dharmasena,2022
+336801,Jaipur,2022-04-20,Yusuf Pathan,Sawai Mansingh Stadium,0,Lucknow Super Giants,Kolkata Knight Riders,Kolkata Knight Riders,bat,Kolkata Knight Riders,wickets,7,N,,AK Chaudhary,Nitin Menon,2022
+336835,Mohali,2022-04-21,MS Dhoni,Punjab Cricket Association IS Bindra Stadium,0,Gujarat Titans,Royal Challengers Bangalore,Gujarat Titans,bat,Gujarat Titans,runs,48,N,,Rod Tucker,CB Gaffaney,2022
+336800,Mumbai,2022-04-22,Lasith Malinga,Wankhede Stadium,0,Punjab Kings,Delhi Capitals,Punjab Kings,bat,Delhi Capitals,runs,6,N,,AK Chaudhary,Sundaram Ravi,2022
+336812,Sharjah,2022-04-23,Lasith Malinga,Sharjah Cricket Stadium,0,Mumbai Indians,Gujarat Titans,Mumbai Indians,field,Gujarat Titans,runs,18,N,,K Ananthapadmanabhan,Rod Tucker,2022
+336829,Abu Dhabi,2022-04-24,Kagiso Rabada,Sheikh Zayed Stadium,0,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,field,Kolkata Knight Riders,wickets,9,N,,Sundaram Ravi,CB Gaffaney,2022
+336830,Kolkata,2022-04-25,Marco Jansen,Eden Gardens,0,Gujarat Titans,Lucknow Super Giants,Lucknow Super Giants,bat,Gujarat Titans,wickets,2,N,,Sundaram Ravi,CB Gaffaney,2022
+336815,Lucknow,2022-04-26,Cameron Green,BRSABV Ekana Cricket Stadium,0,Mumbai Indians,Delhi Capitals,Delhi Capitals,field,Delhi Capitals,wickets,5,N,,K Ananthapadmanabhan,Paul Reiffel,2022
+336778,Pune,2022-04-27,Jason Roy,Maharashtra Cricket Association Stadium,0,Rajasthan Royals,Gujarat Titans,Rajasthan Royals,bat,Rajasthan Royals,runs,19,N,,Rod Tucker,Paul Reiffel,2022
+336782,Sharjah,2022-04-28,Shubman Gill,Sharjah Cricket Stadium,0,Rajasthan Royals,Punjab Kings,Rajasthan Royals,bat,Rajasthan Royals,wickets,10,N,,Sundaram Ravi,Rod Tucker,2022
+336793,Jaipur,2022-04-29,Tim David,Sawai Mansingh Stadium,0,Punjab Kings,Lucknow Super Giants,Lucknow Super Giants,field,Lucknow Super Giants,wickets,6,N,,Rod Tucker,AK Chaudhary,2022
+336806,Pune,2022-04-30,Jos Buttler,Maharashtra Cricket Association Stadium,0,Delhi Capitals,Mumbai Indians,Delhi Capitals,bat,Mumbai Indians,wickets,8,N,,Paul Reiffel,Nitin Menon,2022
+336785,Bengaluru,2022-05-01,Jasprit Bumrah,M. Chinnaswamy Stadium,0,Lucknow Super Giants,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Lucknow Super Giants,wickets,8,N,,CB Gaffaney,AK Chaudhary,2022
+336783,Abu Dhabi,2022-05-02,Jason Roy,Sheikh Zayed Stadium,0,Gujarat Titans,Rajasthan Royals,Rajasthan Royals,bat,Gujarat Titans,runs,7,N,,K Ananthapadmanabhan,Sundaram Ravi,2022
+336814,Bengaluru,2022-05-03,Rashid Khan,M. Chinnaswamy Stadium,0,Gujarat Titans,Kolkata Knight Riders,Kolkata Knight Riders,bat,Gujarat Titans,runs,29,N,,Sundaram Ravi,S Ravi,2022
+336781,Pune,2022-05-04,Nicholas Pooran,Maharashtra Cricket Association Stadium,0,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,bat,Sunrisers Hyderabad,wickets,8,N,,Sundaram Ravi,Rod Tucker,2022
+336795,Dharamsala,2022-05-05,Hardik Pandya,HPCA Stadium,0,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,field,Royal Challengers Bangalore,runs,4,N,,AK Chaudhary,K Ananthapadmanabhan,2022
+336799,Mohali,2022-05-07,Faf du Plessis,Punjab Cricket Association IS Bindra Stadium,0,Lucknow Super Giants,Rajasthan Royals,Rajasthan Royals,bat,Lucknow Super Giants,wickets,6,N,,Ian Gould,Paul Reiffel,2022
+336822,Ahmedabad,2022-05-08,Rohit Sharma,Narendra Modi Stadium,0,Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,bat,Delhi Capitals,runs,51,N,,AK Chaudhary,Sundaram Ravi,2022
+336828,Lucknow,2022-05-09,Rishabh Pant,BRSABV Ekana Cricket Stadium,0,Lucknow Super Giants,Mumbai Indians,Mumbai Indians,bat,Mumbai Indians,wickets,4,N,,Paul Reiffel,CB Gaffaney,2022
+336819,Sharjah,2022-05-10,Lasith Malinga,Sharjah Cricket Stadium,0,Gujarat Titans,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,runs,28,N,,Sundaram Ravi,AK Chaudhary,2022
+336805,Visakhapatnam,2022-05-11,Kagiso Rabada,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Lucknow Super Giants,Delhi Capitals,Delhi Capitals,bat,Delhi Capitals,wickets,4,N,,Kumar Dharmasena,Rod Tucker,2022
+336807,Sharjah,2022-05-12,Shane Watson,Sharjah Cricket Stadium,0,Lucknow Super Giants,Chennai Super Kings,Lucknow Super Giants,field,Lucknow Super Giants,wickets,6,N,,S Ravi,Kumar Dharmasena,2022
+336796,Chennai,2022-05-13,Devon Conway,MA Chidambaram Stadium,0,Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,Punjab Kings,runs,55,N,,AK Chaudhary,S Ravi,2022
+336813,Delhi,2022-05-14,Ravindra Jadeja,Arun Jaitley Stadium,0,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,bat,Rajasthan Royals,wickets,4,N,,Nitin Menon,K Ananthapadmanabhan,2022
+336784,Lucknow,2022-05-15,Dwayne Bravo,BRSABV Ekana Cricket Stadium,0,Chennai Super Kings,Lucknow Super Giants,Lucknow Super Giants,field,Lucknow Super Giants,runs,6,N,,Ian Gould,K Ananthapadmanabhan,2022
+336811,Lucknow,2022-05-16,Marco Jansen,BRSABV Ekana Cricket Stadium,0,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,wickets,5,N,,Sundaram Ravi,Paul Reiffel,2022
+336820,Sharjah,2022-05-17,Trent Boult,Sharjah Cricket Stadium,0,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,field,Kolkata Knight Riders,wickets,6,N,,Sundaram Ravi,Kumar Dharmasena,2022
+336779,Mumbai,2022-05-19,KL Rahul,Wankhede Stadium,0,Mumbai Indians,Punjab Kings,Mumbai Indians,field,Mumbai Indians,runs,61,N,,CB Gaffaney,S Ravi,2022
+336836,Jaipur,2022-05-20,Quinton de Kock,Sawai Mansingh Stadium,0,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,bat,Kolkata Knight Riders,runs,52,N,,AK Chaudhary,Ian Gould,2022
+336817,Mohali,2022-05-21,Shane Watson,Punjab Cricket Association IS Bindra Stadium,0,Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore,bat,Rajasthan Royals,wickets,10,N,,CB Gaffaney,Sundaram Ravi,2022
+336791,Delhi,2022-05-23,Dwayne Bravo,Feroz Shah Kotla,0,Punjab Kings,Gujarat Titans,Gujarat Titans,bat,Punjab Kings,runs,67,N,,S Ravi,Ian Gould,2022
+336837,Mohali,2022-05-24,Sanju Samson,Punjab Cricket Association IS Bindra Stadium,0,Rajasthan Royals,Delhi Capitals,Rajasthan Royals,field,Rajasthan Royals,wickets,3,N,,CB Gaffaney,AK Chaudhary,2022
+336802,Dubai,2022-05-25,Ravindra Jadeja,Dubai International Cricket Stadium,0,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,bat,Delhi Capitals,runs,51,N,,VK Sharma,AK Chaudhary,2022
+336803,Mumbai,2022-05-26,Deepak Chahar,Wankhede Stadium,0,Chennai Super Kings,Mumbai Indians,Mumbai Indians,field,Chennai Super Kings,wickets,10,N,,Ian Gould,AK Chaudhary,2022
+336894,Lucknow,2023-03-22,Mitchell Starc,BRSABV Ekana Cricket Stadium,0,Lucknow Super Giants,Punjab Kings,Punjab Kings,field,Lucknow Super Giants,runs,47,N,,Sundaram Ravi,Nitin Menon,2023
+336897,Sharjah,2023-03-23,Devon Conway,Sharjah Cricket Stadium,0,Lucknow Super Giants,Gujarat Titans,Gujarat Titans,bat,Gujarat Titans,runs,74,N,,Rod Tucker,Paul Reiffel,2023
+336854,Mohali,2023-03-25,Harbhajan Singh,Punjab Cricket Association IS Bindra Stadium,0,Royal Challengers Bangalore,Punjab Kings,Punjab Kings,bat,Punjab Kings,wickets,4,N,,Rod Tucker,K Ananthapadmanabhan,2023
+336865,Dharamsala,2023-03-26,Chris Gayle,HPCA Stadium,0,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,bat,Chennai Super Kings,runs,69,N,,S Ravi,Rod Tucker,2023
+336842,Dharamsala,2023-03-27,Yusuf Pathan,HPCA Stadium,0,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,field,Rajasthan Royals,wickets,7,N,,AK Chaudhary,Sundaram Ravi,2023
+336868,Pune,2023-03-28,KL Rahul,Maharashtra Cricket Association Stadium,0,Sunrisers Hyderabad,Lucknow Super Giants,Sunrisers Hyderabad,field,Sunrisers Hyderabad,wickets,4,N,,K Ananthapadmanabhan,VK Sharma,2023
+336891,Mohali,2023-03-29,Marco Jansen,Punjab Cricket Association IS Bindra Stadium,0,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,wickets,3,N,,CB Gaffaney,Sundaram Ravi,2023
+336872,Dubai,2023-03-30,Ravindra Jadeja,Dubai International Cricket Stadium,0,Delhi Capitals,Chennai Super Kings,Delhi Capitals,field,Delhi Capitals,runs,24,N,,Nitin Menon,Paul Reiffel,2023
+336883,Kolkata,2023-03-31,Ravindra Jadeja,Eden Gardens,0,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,bat,Mumbai Indians,runs,84,N,,Nitin Menon,Ian Gould,2023
+336852,Dubai,2023-04-01,Chris Gayle,Dubai International Cricket Stadium,0,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Delhi Capitals,runs,88,N,,Kumar Dharmasena,S Ravi,2023
+336867,Mohali,2023-04-02,Jos Buttler,Punjab Cricket Association IS Bindra Stadium,0,Lucknow Super Giants,Delhi Capitals,Lucknow Super Giants,field,Lucknow Super Giants,wickets,10,N,,Rod Tucker,Sundaram Ravi,2023
+336848,Dharamsala,2023-04-03,Devon Conway,HPCA Stadium,0,Delhi Capitals,Royal Challengers Bangalore,Delhi Capitals,bat,Royal Challengers Bangalore,wickets,3,N,,K Ananthapadmanabhan,Ian Gould,2023
+336895,Jaipur,2023-04-04,Jos Buttler,Sawai Mansingh Stadium,0,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,bat,Kolkata Knight Riders,wickets,8,N,,K Ananthapadmanabhan,Sundaram Ravi,2023
+336838,Visakhapatnam,2023-04-05,Shane Watson,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Punjab Kings,runs,17,N,,Sundaram Ravi,Rod Tucker,2023
+336882,Dubai,2023-04-06,Yuzvendra Chahal,Dubai International Cricket Stadium,0,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,runs,8,N,,Kumar Dharmasena,S Ravi,2023
+336861,Hyderabad,2023-04-07,Jos Buttler,Rajiv Gandhi International Cricket Stadium,0,Mumbai Indians,Lucknow Super Giants,Lucknow Super Giants,field,Lucknow Super Giants,wickets,4,N,,AK Chaudhary,CB Gaffaney,2023
+336876,Abu Dhabi,2023-04-08,Shubman Gill,Sheikh Zayed Stadium,0,Mumbai Indians,Rajasthan Royals,Mumbai Indians,bat,Mumbai Indians,runs,38,N,,S Ravi,Kumar Dharmasena,2023
+336886,Mohali,2023-04-09,Yusuf Pathan,Punjab Cricket Association IS Bindra Stadium,0,Gujarat Titans,Delhi Capitals,Gujarat Titans,bat,Gujarat Titans,runs,6,N,,K Ananthapadmanabhan,Kumar Dharmasena,2023
+336864,Ahmedabad,2023-04-10,MS Dhoni,Narendra Modi Stadium,0,Delhi Capitals,Gujarat Titans,Delhi Capitals,field,Delhi Capitals,runs,82,N,,K Ananthapadmanabhan,Paul Reiffel,2023
+336855,Jaipur,2023-04-11,Marco Jansen,Sawai Mansingh Stadium,0,Mumbai Indians,Chennai Super Kings,Mumbai Indians,bat,Chennai Super Kings,runs,53,N,,Rod Tucker,Ian Gould,2023
+336845,Dharamsala,2023-04-12,Washington Sundar,HPCA Stadium,0,Lucknow Super Giants,Chennai Super Kings,Chennai Super Kings,bat,Chennai Super Kings,runs,11,N,,K Ananthapadmanabhan,Kumar Dharmasena,2023
+336884,Pune,2023-04-14,Ruturaj Gaikwad,Maharashtra Cricket Association Stadium,0,Mumbai Indians,Gujarat Titans,Gujarat Titans,bat,Mumbai Indians,wickets,10,N,,S Ravi,Sundaram Ravi,2023
+336853,Delhi,2023-04-15,Quinton de Kock,Feroz Shah Kotla,0,Lucknow Super Giants,Kolkata Knight Riders,Kolkata Knight Riders,bat,Lucknow Super Giants,runs,26,N,,CB Gaffaney,AK Chaudhary,2023
+336880,Kolkata,2023-04-16,Cameron Green,Eden Gardens,0,Lucknow Super Giants,Rajasthan Royals,Lucknow Super Giants,field,Rajasthan Royals,runs,34,N,,K Ananthapadmanabhan,AK Chaudhary,2023
+336846,Visakhapatnam,2023-04-17,Mitchell Starc,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Mumbai Indians,Delhi Capitals,Delhi Capitals,field,Mumbai Indians,runs,20,N,,VK Sharma,CB Gaffaney,2023
+336849,Dubai,2023-04-18,Quinton de Kock,Dubai International Cricket Stadium,0,Gujarat Titans,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,runs,88,N,,K Ananthapadmanabhan,Sundaram Ravi,2023
+336860,Visakhapatnam,2023-04-19,Deepak Chahar,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,wickets,5,N,,Rod Tucker,AK Chaudhary,2023
+336887,Mohali,2023-04-20,Rashid Khan,Punjab Cricket Association IS Bindra Stadium,0,Chennai Super Kings,Gujarat Titans,Gujarat Titans,bat,Chennai Super Kings,wickets,4,N,,S Ravi,CB Gaffaney,2023
+336866,Jaipur,2023-04-22,Rohit Sharma,Sawai Mansingh Stadium,0,Rajasthan Royals,Delhi Capitals,Rajasthan Royals,bat,Rajasthan Royals,runs,23,N,,VK Sharma,AK Chaudhary,2023
+336841,Lucknow,2023-04-24,Rishabh Pant,BRSABV Ekana Cricket Stadium,0,Punjab Kings,Kolkata Knight Riders,Punjab Kings,field,Kolkata Knight Riders,wickets,7,N,,CB Gaffaney,AK Chaudhary,2023
+336870,Sharjah,2023-04-25,Sunil Narine,Sharjah Cricket Stadium,0,Delhi Capitals,Lucknow Super Giants,Lucknow Super Giants,field,Lucknow Super Giants,runs,39,N,,K Ananthapadmanabhan,Paul Reiffel,2023
+336839,Visakhapatnam,2023-04-26,Shane Watson,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,0,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,field,Sunrisers Hyderabad,wickets,1,N,,VK Sharma,Nitin Menon,2023
+336879,Bengaluru,2023-04-27,Shane Watson,M. Chinnaswamy Stadium,0,Lucknow Super Giants,Sunrisers Hyderabad,Lucknow Super Giants,bat,Lucknow Super Giants,runs,53,N,,CB Gaffaney,VK Sharma,2023
+336859,Abu Dhabi,2023-04-28,Shane Watson,Sheikh Zayed Stadium,0,Gujarat Titans,Lucknow Super Giants,Lucknow Super Giants,field,Lucknow Super Giants,runs,18,N,,K Ananthapadmanabhan,AK Chaudhary,2023
+336869,Mumbai,2023-04-29,Trent Boult,Wankhede Stadium,0,Sunrisers Hyderabad,Gujarat Titans,Sunrisers Hyderabad,field,Gujarat Titans,wickets,10,N,,S Ravi,AK Chaudhary,2023
+336873,Lucknow,2023-04-30,Jason Roy,BRSABV Ekana Cricket Stadium,0,Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Royal Challengers Bangalore,runs,27,N,,Sundaram Ravi,CB Gaffaney,2023
+336843,Bengaluru,2023-05-01,Hardik Pandya,M. Chinnaswamy Stadium,0,Punjab Kings,Royal Challengers Bangalore,Punjab Kings,bat,Royal Challengers Bangalore,wickets,10,N,,VK Sharma,Rod Tucker,2023
+336874,Sharjah,2023-05-02,Shubman Gill,Sharjah Cricket Stadium,0,Rajasthan Royals,Gujarat Titans,Gujarat Titans,bat,Gujarat Titans,runs,39,N,,CB Gaffaney,AK Chaudhary,2023
+336844,Dharamsala,2023-05-03,Shane Watson,HPCA Stadium,0,Punjab Kings,Gujarat Titans,Punjab Kings,field,Punjab Kings,wickets,8,N,,Rod Tucker,Sundaram Ravi,2023
+336858,Hyderabad,2023-05-04,Trent Boult,Rajiv Gandhi International Cricket Stadium,0,Chennai Super Kings,Punjab Kings,Punjab Kings,bat,Chennai Super Kings,wickets,2,N,,Rod Tucker,Paul Reiffel,2023
+336875,Pune,2023-05-06,Devon Conway,Maharashtra Cricket Association Stadium,0,Punjab Kings,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,runs,1,N,,S Ravi,Ian Gould,2023
+336862,Dharamsala,2023-05-07,Quinton de Kock,HPCA Stadium,0,Delhi Capitals,Rajasthan Royals,Delhi Capitals,field,Rajasthan Royals,runs,65,N,,K Ananthapadmanabhan,Kumar Dharmasena,2023
+336896,Hyderabad,2023-05-08,Shane Watson,Rajiv Gandhi International Cricket Stadium,0,Punjab Kings,Lucknow Super Giants,Lucknow Super Giants,bat,Lucknow Super Giants,runs,2,N,,Sundaram Ravi,S Ravi,2023
+336877,Pune,2023-05-09,Lasith Malinga,Maharashtra Cricket Association Stadium,0,Gujarat Titans,Punjab Kings,Gujarat Titans,field,Punjab Kings,wickets,4,N,,Kumar Dharmasena,Rod Tucker,2023
+336878,Sharjah,2023-05-10,Rishabh Pant,Sharjah Cricket Stadium,0,Delhi Capitals,Mumbai Indians,Mumbai Indians,field,Delhi Capitals,wickets,6,N,,K Ananthapadmanabhan,Kumar Dharmasena,2023
+336850,Jaipur,2023-05-11,Harbhajan Singh,Sawai Mansingh Stadium,0,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,field,Kolkata Knight Riders,runs,21,N,,Ian Gould,AK Chaudhary,2023
+336888,Mohali,2023-05-12,Marco Jansen,Punjab Cricket Association IS Bindra Stadium,0,Gujarat Titans,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,Gujarat Titans,wickets,10,N,,Nitin Menon,CB Gaffaney,2023
+336893,Chennai,2023-05-13,Chris Gayle,MA Chidambaram Stadium,0,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,bat,Chennai Super Kings,wickets,4,N,,Ian Gould,Nitin Menon,2023
+336856,Ahmedabad,2023-05-14,Devon Conway,Narendra Modi Stadium,0,Rajasthan Royals,Punjab Kings,Rajasthan Royals,field,Rajasthan Royals,runs,38,N,,S Ravi,Kumar Dharmasena,2023
+336885,Hyderabad,2023-05-15,Jason Roy,Rajiv Gandhi International Cricket Stadium,0,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,field,Kolkata Knight Riders,runs,26,N,,Kumar Dharmasena,VK Sharma,2023
+336847,Dubai,2023-05-16,Yusuf Pathan,Dubai International Cricket Stadium,0,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,wickets,9,N,,Ian Gould,VK Sharma,2023
+336857,Dubai,2023-05-17,Suresh Raina,Dubai International Cricket Stadium,0,Royal Challengers Bangalore,Lucknow Super Giants,Royal Challengers Bangalore,bat,Lucknow Super Giants,runs,75,N,,CB Gaffaney,Kumar Dharmasena,2023
+336881,Mohali,2023-05-18,Sunil Narine,Punjab Cricket Association IS Bindra Stadium,0,Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians,field,Sunrisers Hyderabad,wickets,4,N,,AK Chaudhary,VK Sharma,2023
+336851,Delhi,2023-05-20,Mitchell Starc,Arun Jaitley Stadium,0,Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,wickets,1,N,,Paul Reiffel,CB Gaffaney,2023
+336890,Mumbai,2023-05-21,MS Dhoni,Wankhede Stadium,0,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,bat,Sunrisers Hyderabad,wickets,10,N,,CB Gaffaney,K Ananthapadmanabhan,2023
+336889,Ahmedabad,2023-05-22,KL Rahul,Narendra Modi Stadium,0,Gujarat Titans,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,Gujarat Titans,runs,52,N,,Kumar Dharmasena,Sundaram Ravi,2023
+336863,Delhi,2023-05-23,Faf du Plessis,Feroz Shah Kotla,0,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,field,Sunrisers Hyderabad,wickets,2,N,,Paul Reiffel,AK Chaudhary,2023
+336892,Mohali,2023-05-24,Virat Kohli,Punjab Cricket Association IS Bindra Stadium,0,Kolkata Knight Riders,Punjab Kings,Punjab Kings,field,Punjab Kings,wickets,6,N,,S Ravi,Kumar Dharmasena,2023
+336871,Lucknow,2023-05-25,Deepak Chahar,BRSABV Ekana Cricket Stadium,0,Delhi Capitals,Punjab Kings,Delhi Capitals,bat,Delhi Capitals,wickets,9,N,,Rod Tucker,CB Gaffaney,2023
+336840,Kolkata,2023-05-26,Chris Gayle,Eden Gardens,0,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,field,Mumbai Indians,wickets,5,N,,Ian Gould,Nitin Menon,2023
